@@ -2,13 +2,15 @@
 title: "Trofeos de GTA 6: lista completa y guía del platino"
 description: "GTA 6 tiene 55 trofeos en PS5 con platino y 54 logros en Xbox que suman 1.000 G. La lista completa traducida, los ocultos sin spoilers y qué piden para el 100 %."
 date: 2026-11-18T15:20:00+01:00
-updated: 2026-11-20T16:03:59+00:00
+updated: 2026-12-01T00:04:56+00:00
 category: guias
 tags: [trofeos, logros, platino, ps5, xbox]
 image: /img/oficial/lucia-caminos-2.webp
 imageAlt: "Lucía Caminos, imagen oficial de GTA 6"
 imageCredit: "Rockstar Games"
 sources:
+  - name: "YouTube: Medallas de oro en los 13 retos de carrera de GTA 6"
+    url: "https://www.youtube.com/watch?v=_xsnOm-zf2M"
   - name: "YouTube: Let's Go Bowling: robar los 3 objetos de Kingpin Bowling"
     url: "https://www.youtube.com/watch?v=MQP7zzd5KGo"
   - name: "YouTube: Trofeo «Bad Luck, I Guess» (bronce): cómo conseguirlo"
@@ -40,6 +42,20 @@ sources:
 Los nombres van en inglés, como los ha publicado la prensa. En la versión española del juego pueden aparecer traducidos.
 
 ## Últimos descubrimientos
+
+### Medallas de oro en los 13 retos de carrera de GTA 6
+
+GTA 6 tiene 13 retos de carrera con medalla de oro. Necesitas conseguir el oro en 10 para completar la lista del 100%.
+
+- **Terreno de tierra o barro:** usa la moto de trial Maibatsu Sanchez.
+- **Asfalto:** usa la moto deportiva Nagasaki SFB 1000.
+- Mejora ambas al máximo en su taller de modificaciones y compra el turbo (nitro). Sin eso, muchos retos son casi imposibles de completar con oro.
+
+Los retos aparecen en Progreso > Actividades > Carreras. Puedes hacerlos en cualquier orden. Entre ellos están los de Ambrosia Raceway, Hamlet, Boone Speedway, Gellhorn, Kalaga, Mud Club y Waning Sands.
+
+<figure class="yt-guia" data-id="_xsnOm-zf2M" data-autor="PowerPyx"></figure>
+
+*Descubierto por PowerPyx en [YouTube](https://www.youtube.com/watch?v=_xsnOm-zf2M) · 1 de diciembre · ⚠️ Sin comprobar*
 
 ### Let's Go Bowling: robar los 3 objetos de Kingpin Bowling
 
