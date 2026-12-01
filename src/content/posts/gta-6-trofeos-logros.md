@@ -2,13 +2,15 @@
 title: "Trofeos de GTA 6: lista completa y guía del platino"
 description: "GTA 6 tiene 55 trofeos en PS5 con platino y 54 logros en Xbox que suman 1.000 G. La lista completa traducida, los ocultos sin spoilers y qué piden para el 100 %."
 date: 2026-11-18T15:20:00+01:00
-updated: 2026-12-01T00:04:56+00:00
+updated: 2026-12-01T15:03:18+00:00
 category: guias
 tags: [trofeos, logros, platino, ps5, xbox]
 image: /img/oficial/lucia-caminos-2.webp
 imageAlt: "Lucía Caminos, imagen oficial de GTA 6"
 imageCredit: "Rockstar Games"
 sources:
+  - name: "YouTube: Todas las ubicaciones de los Cocaine Flamingos"
+    url: "https://www.youtube.com/watch?v=qn9vgUh1mwg"
   - name: "YouTube: Medallas de oro en los 13 retos de carrera de GTA 6"
     url: "https://www.youtube.com/watch?v=_xsnOm-zf2M"
   - name: "YouTube: Let's Go Bowling: robar los 3 objetos de Kingpin Bowling"
@@ -42,6 +44,23 @@ sources:
 Los nombres van en inglés, como los ha publicado la prensa. En la versión española del juego pueden aparecer traducidos.
 
 ## Últimos descubrimientos
+
+### Todas las ubicaciones de los Cocaine Flamingos
+
+En GTA 6 hay **125 Cocaine Flamingos** escondidos por el mapa. Para el 100% del juego necesitas encontrar **100** de ellos.
+
+El vídeo los recorre por zonas con marcas de tiempo:
+
+- **Mariana County:** Riquezas Keys, Permit Keys, Mile Zero Air Station, Abismo Key, Key Lento, Corsair Key, Grassrivers, Watson Bay, Capri, Belpoint.
+- **Vice-Dale County:** Hamlet, Bluegrass, Peacock Bay, Southside, Catalan Key, Tequesta, Salton, Little Cuba, Balsero, Rockridge, Crosstown, La Perle, Ocean Beach.
+- **Kelly County:** Buckskin Swamp, Draper Island, Port Gellhorn, Ambrosia.
+- **Leonard County:** Belville, Waning Sands.
+
+La lista completa de posiciones está en la guía de PowerPyx.
+
+<figure class="yt-guia" data-id="qn9vgUh1mwg" data-autor="PowerPyx"></figure>
+
+*Descubierto por PowerPyx en [YouTube](https://www.youtube.com/watch?v=qn9vgUh1mwg) · 1 de diciembre · ✅ Comprobado*
 
 ### Medallas de oro en los 13 retos de carrera de GTA 6
 
