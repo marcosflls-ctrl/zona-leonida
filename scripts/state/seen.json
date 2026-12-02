@@ -1,12 +1,5 @@
 {
  "urls": [
-  "https://www.hobbyconsolas.com/videojuegos/si-buscas-trabajo-tus-suenos-una-compania-te-propone-jugar-gta-6-cobrar-100-euros-por-hora_7054645_0.html",
-  "https://www.gamesradar.com/games/grand-theft-auto/nearly-1-in-3-gamers-plan-to-buy-gta-6-in-the-us-analyst-confirms-a-rare-cultural-and-commercial-moment/",
-  "https://vandal.elespanol.com/noticia/2026301043/gta-6-podria-llegar-a-pc-en-seis-o-siete-meses-segun-michael-pachter/",
-  "https://www.3djuegos.com/recopilacion/noticias/hay-23-videojuegos-que-no-tienen-miedo-gta-6-ocarina-of-time-estos-nuestros-estrenos-destacados-noviembre",
-  "https://as.com/meristation/noticias/asi-es-el-pc-de-13000-euros-en-game-tranquilo-no-necesitaras-uno-asi-para-jugar-a-gta-6-f202610-n/",
-  "https://www.gamesradar.com/games/grand-theft-auto/86-year-old-singer-in-gta-6-has-no-idea-what-grand-theft-auto-is-the-show-is-a-game-show-isnt-it-really-one-of-the-biggest-on-tv/",
-  "https://www.ign.com/articles/appreciate-the-fans-gta-5-cast-tell-jason-and-lucias-actors-the-most-important-things-they-should-know-before-gta-6-launches-them-to-fame",
   "https://www.reddit.com/r/GTA6/comments/1xhumle/rockstar_games_has_recreated_the_vice_city_sign/",
   "https://www.reddit.com/r/GTA6/comments/1xhxeac/the_car_parked_in_front_of_ocean_drive_has_become/",
   "https://www.reddit.com/r/GTA6/comments/1xhzqpj/how_it_feels_to_be_a_miami_resident/",
@@ -2999,13 +2992,16 @@
   "https://www.gamesradar.com/games/grand-theft-auto/rockstar-devs-reportedly-feared-their-gta-6-bonuses-would-be-at-risk-if-union-vote-succeeded-many-saw-this-as-a-choice-between-union-recognition-and-individual-bonuses/",
   "https://rockstarintel.com/gta-online-event-week-gta-vi-fuels-players-december-3rd-9th/",
   "https://rockstarintel.com/gta-vi-devs-spooked-by-rockstar-as-they-reveal-reasons-behind-failed-union-vote/",
-  "https://insider-gaming.com/gta-6-music-reportedly-cost-between-11-and-16-million/"
+  "https://insider-gaming.com/gta-6-music-reportedly-cost-between-11-and-16-million/",
+  "https://insider-gaming.com/arthur-morgans-hat-gta-6/",
+  "https://www.ign.com/articles/gta-6s-music-licensing-costs-have-reportedly-leaked-rockstar-estimated-to-have-spent-as-much-as-16-million-on-songs",
+  "https://www.gamesradar.com/games/grand-theft-auto/gta-6-actor-under-rockstar-nda-records-the-moment-he-finally-gets-to-tell-his-son-hes-in-the-game-ive-been-waiting-5-years-to-tell-him/",
+  "https://rockstarintel.com/gta-vi-music-budget-details-leaked-with-rockstar-spending-over-16-million/",
+  "https://www.ign.com/articles/gta-6-pc-port-purge-intensifies-as-take-two-forces-7900-github-repositories-offline",
+  "https://www.youtube.com/watch?v=OgY79fLQ_5M",
+  "https://www.youtube.com/watch?v=vNQONY15ljE"
  ],
  "titles": [
-  "co mo funcionara gta 6 en ps5 ps5 pro y xbox series rockstar resuelve las dudas te cnicas y desvela las funciones que vera s desde el primer di a",
-  "el peso del lanzamiento de gta 6 en la economi a brita nica ma s de 80 000 di as de vacaciones entre noviembre y diciembre",
-  "gta 6 preload now trailer includes nearly 30 seconds of new footage swat team nightclub dancing and more",
-  "un ex de rockstar revela por que la desarrolladora de gta 6 esta por encima de cualquier otra compan i a",
   "gta 6 confirms xbox cloud gaming support but pc players face a catch",
   "xbox signs 10 year agreement for gta 6 with take two for cloud streaming",
   "gta 6 is the most pre ordered playstation and xbox game ever and sony has a warning",
@@ -4501,13 +4497,13 @@
   "rockstar devs reportedly feared their gta 6 bonuses would be at risk if union vote succeeded",
   "gta online event week gta vi fuels players december 3rd 9th",
   "gta vi devs spooked by rockstar as they reveal reasons behind failed union vote",
-  "gta 6 music reportedly cost between 11 and 16 million"
+  "gta 6 music reportedly cost between 11 and 16 million",
+  "gta 6 s music licensing costs have reportedly leaked rockstar estimated to have spent as much as 16 million on songs",
+  "gta 6 actor under rockstar nda records the moment he finally gets to tell his son he s in the game",
+  "gta vi music budget details leaked with rockstar spending over 16 million",
+  "gta 6 pc port purge intensifies as take two forces 7 900 github repositories offline"
  ],
  "escritos": [
-  {
-   "title": "GTA 6 en Xbox Cloud y Remote Play: pasos para jugar",
-   "url": "/noticias/gta-6-en-xbox-cloud-y-remote-play-pasos-para-jugar/"
-  },
   {
    "title": "GTA 6: dónde están los 3 campos de minigolf y qué dan",
    "url": "/guias/gta-6-donde-estan-los-3-campos-de-minigolf-y-que-dan/"
@@ -4823,6 +4819,10 @@
   {
    "title": "GTA 6 PC: Take-Two menciona su «lanzamiento comercial»",
    "url": "/noticias/gta-6-pc-take-two-menciona-su-lanzamiento-comercial/"
+  },
+  {
+   "title": "GTA 6 PC: Take-Two tumba 7.900 repositorios en GitHub",
+   "url": "/noticias/gta-6-pc-take-two-tumba-7-900-repositorios-en-github/"
   }
  ],
  "feeds_iniciados": [
