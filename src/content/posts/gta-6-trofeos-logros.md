@@ -2,13 +2,15 @@
 title: "Trofeos de GTA 6: lista completa y guía del platino"
 description: "GTA 6 tiene 55 trofeos en PS5 con platino y 54 logros en Xbox que suman 1.000 G. La lista completa traducida, los ocultos sin spoilers y qué piden para el 100 %."
 date: 2026-11-18T15:20:00+01:00
-updated: 2026-12-02T14:04:39+00:00
+updated: 2026-12-02T15:03:00+00:00
 category: guias
 tags: [trofeos, logros, platino, ps5, xbox]
 image: /img/oficial/lucia-caminos-2.webp
 imageAlt: "Lucía Caminos, imagen oficial de GTA 6"
 imageCredit: "Rockstar Games"
 sources:
+  - name: "YouTube: Carreras de drones Top Fun: tiempos par y trofeo"
+    url: "https://www.youtube.com/watch?v=rm4hMPrkiGQ"
   - name: "YouTube: Reto de natación: de Tequesta Retreat a Starfish Island (<15 min)"
     url: "https://www.youtube.com/watch?v=WQQCMad3pU8"
   - name: "YouTube: Reto de carrera a pie: Tip Pier a Waning Sands en menos de 13 min"
@@ -50,6 +52,20 @@ sources:
 Los nombres van en inglés, como los ha publicado la prensa. En la versión española del juego pueden aparecer traducidos.
 
 ## Últimos descubrimientos
+
+### Carreras de drones Top Fun: tiempos par y trofeo
+
+Hay **42 carreras de drones Top Fun** (contrarreloj) repartidas en **14 ubicaciones**, con 3 carreras en cada una. Para completar el juego al 100 % debes terminarlas todas:
+
+- En las dos primeras carreras de cada ubicación debes **superar el tiempo par** (par time), lo que desbloquea la tercera.
+- La tercera carrera puede terminarse con cualquier tiempo.
+- Ganar una sola contrarreloj en cada ubicación desbloquea también el trofeo/logro **Top Fun**.
+
+Las ubicaciones incluyen Hamlet, Watson Bay, Capri, Buckskin Swamp, Balsero, Downtown, Dalton Island, Vice Beach, Waning Sands, Ambrosia, Port Gellhorn, Draper Island, Moreau Sawmill y Millport.
+
+<figure class="yt-guia" data-id="rm4hMPrkiGQ" data-autor="PowerPyx"></figure>
+
+*Descubierto por PowerPyx en [YouTube](https://www.youtube.com/watch?v=rm4hMPrkiGQ) · 2 de diciembre · ✅ Comprobado*
 
 ### Reto de natación: de Tequesta Retreat a Starfish Island (<15 min)
 
