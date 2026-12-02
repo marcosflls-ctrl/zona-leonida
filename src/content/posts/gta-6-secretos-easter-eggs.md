@@ -2,13 +2,15 @@
 title: "Secretos y easter eggs de GTA 6: lo que han descubierto los jugadores"
 description: "Bigfoot, el piso de Dexter, el huevo de la torre de radio, ovnis y guiños a GTA 5 y Red Dead: los secretos de GTA 6 que ya han encontrado los jugadores."
 date: 2026-11-19T14:30:00+01:00
-updated: 2026-12-02T00:03:36+00:00
+updated: 2026-12-02T03:02:47+00:00
 category: descubrimientos
 tags: [secretos, easter-eggs, descubrimientos]
 image: /img/oficial/monte-kalaga-1.webp
 imageAlt: "Parque nacional del monte Kalaga, imagen oficial de GTA 6"
 imageCredit: "Rockstar Games"
 sources:
+  - name: "YouTube: Easter egg de IT (Pennywise) en el edificio Haymarket"
+    url: "https://www.youtube.com/watch?v=Rjv6QvoWq_A"
   - name: "YouTube: Easter egg en Rushwood Logging: aumento permanente de resistencia"
     url: "https://www.youtube.com/watch?v=S94qsR5yYB0"
   - name: "YouTube: Easter egg de la trampa de Saw: fusil de francotirador secreto"
@@ -38,6 +40,18 @@ sources:
 GTA 6 lleva unas horas en la calle y los jugadores ya están encontrando secretos por todo Leonida: criaturas míticas, guiños a otros juegos de Rockstar y escenas que solo salen si haces algo raro. Estos son los que ya están comprobados.
 
 ## Últimos descubrimientos
+
+### Easter egg de IT (Pennywise) en el edificio Haymarket
+
+En el edificio **Haymarket**, en Vice Beach County, hay un guiño a *IT* de Stephen King: un globo rojo escondido y un encuentro terrorífico en el ascensor, con un susto repentino.
+
+- **Dónde:** edificio Haymarket, Vice Beach County.
+- **Cuándo:** hay que visitarlo a una hora concreta del día (el vídeo de IGN indica cuál).
+- **Cómo activarlo:** jugando como **Jason** o como **Lucía**, sigue las indicaciones del vídeo para provocar el encuentro en el ascensor.
+
+<figure class="yt-guia" data-id="Rjv6QvoWq_A" data-autor="IGN"></figure>
+
+*Descubierto por IGN en [YouTube](https://www.youtube.com/watch?v=Rjv6QvoWq_A) · 2 de diciembre · ✅ Comprobado*
 
 ### Easter egg en Rushwood Logging: aumento permanente de resistencia
 
