@@ -2,13 +2,15 @@
 title: "Trofeos de GTA 6: lista completa y guía del platino"
 description: "GTA 6 tiene 55 trofeos en PS5 con platino y 54 logros en Xbox que suman 1.000 G. La lista completa traducida, los ocultos sin spoilers y qué piden para el 100 %."
 date: 2026-11-18T15:20:00+01:00
-updated: 2026-12-01T15:03:18+00:00
+updated: 2026-12-02T13:02:52+00:00
 category: guias
 tags: [trofeos, logros, platino, ps5, xbox]
 image: /img/oficial/lucia-caminos-2.webp
 imageAlt: "Lucía Caminos, imagen oficial de GTA 6"
 imageCredit: "Rockstar Games"
 sources:
+  - name: "YouTube: Reto del Oceanarium: saltar desde un avión al tanque de orcas"
+    url: "https://www.youtube.com/watch?v=uCdY3W69_uM"
   - name: "YouTube: Todas las ubicaciones de los Cocaine Flamingos"
     url: "https://www.youtube.com/watch?v=qn9vgUh1mwg"
   - name: "YouTube: Medallas de oro en los 13 retos de carrera de GTA 6"
@@ -44,6 +46,16 @@ sources:
 Los nombres van en inglés, como los ha publicado la prensa. En la versión española del juego pueden aparecer traducidos.
 
 ## Últimos descubrimientos
+
+### Reto del Oceanarium: saltar desde un avión al tanque de orcas
+
+**Reto del Oceanarium de Vice City**
+
+Para completar este reto, salta desde una aeronave a una altura de 0,5 millas (unos 800 metros) o más y, con el paracaídas, aterriza en el tanque de orcas o en el de delfines del Oceanarium de Vice City sin morir.
+
+<figure class="yt-guia" data-id="uCdY3W69_uM" data-autor="PowerPyx"></figure>
+
+*Descubierto por PowerPyx en [YouTube](https://www.youtube.com/watch?v=uCdY3W69_uM) · 2 de diciembre · ✅ Comprobado*
 
 ### Todas las ubicaciones de los Cocaine Flamingos
 
