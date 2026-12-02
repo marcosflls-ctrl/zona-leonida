@@ -2,13 +2,17 @@
 title: "Trofeos de GTA 6: lista completa y guía del platino"
 description: "GTA 6 tiene 55 trofeos en PS5 con platino y 54 logros en Xbox que suman 1.000 G. La lista completa traducida, los ocultos sin spoilers y qué piden para el 100 %."
 date: 2026-11-18T15:20:00+01:00
-updated: 2026-12-02T13:02:52+00:00
+updated: 2026-12-02T14:04:39+00:00
 category: guias
 tags: [trofeos, logros, platino, ps5, xbox]
 image: /img/oficial/lucia-caminos-2.webp
 imageAlt: "Lucía Caminos, imagen oficial de GTA 6"
 imageCredit: "Rockstar Games"
 sources:
+  - name: "YouTube: Reto de natación: de Tequesta Retreat a Starfish Island (<15 min)"
+    url: "https://www.youtube.com/watch?v=WQQCMad3pU8"
+  - name: "YouTube: Reto de carrera a pie: Tip Pier a Waning Sands en menos de 13 min"
+    url: "https://www.youtube.com/watch?v=Mp8Wfw5UVUw"
   - name: "YouTube: Reto del Oceanarium: saltar desde un avión al tanque de orcas"
     url: "https://www.youtube.com/watch?v=uCdY3W69_uM"
   - name: "YouTube: Todas las ubicaciones de los Cocaine Flamingos"
@@ -46,6 +50,33 @@ sources:
 Los nombres van en inglés, como los ha publicado la prensa. En la versión española del juego pueden aparecer traducidos.
 
 ## Últimos descubrimientos
+
+### Reto de natación: de Tequesta Retreat a Starfish Island (<15 min)
+
+**Reto de natación Tequesta** (desafío de la lista de retos del juego)
+
+- **Objetivo:** llegar nadando desde Tequesta Retreat hasta Starfish Island.
+- **Límite de tiempo:** menos de 15 minutos.
+
+El vídeo del creador muestra el recorrido completo, pero la descripción no detalla la recompensa ni consejos concretos de ruta. Para completarlo, sigue la costa en línea recta hacia la isla y evita perder tiempo en desvíos.
+
+<figure class="yt-guia" data-id="WQQCMad3pU8" data-autor="PowerPyx"></figure>
+
+*Descubierto por PowerPyx en [YouTube](https://www.youtube.com/watch?v=WQQCMad3pU8) · 2 de diciembre · ⚠️ Sin comprobar*
+
+### Reto de carrera a pie: Tip Pier a Waning Sands en menos de 13 min
+
+**Reto de carrera a pie: Tip Pier → Waning Sands**
+
+Este reto consiste en llegar a pie desde la puerta de entrada del muelle de Tip Pier hasta Waning Sands en menos de 13 minutos, sin recibir ningún daño durante el trayecto.
+
+- **Inicio:** la puerta de entrada del muelle de Tip Pier.
+- **Destino:** Waning Sands.
+- **Condiciones:** a pie, en menos de 13 minutos y sin recibir daño.
+
+<figure class="yt-guia" data-id="Mp8Wfw5UVUw" data-autor="PowerPyx"></figure>
+
+*Descubierto por PowerPyx en [YouTube](https://www.youtube.com/watch?v=Mp8Wfw5UVUw) · 2 de diciembre · ⚠️ Sin comprobar*
 
 ### Reto del Oceanarium: saltar desde un avión al tanque de orcas
 
