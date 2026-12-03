@@ -2,7 +2,7 @@
 title: "Mejores coches de GTA 6: vehículos exclusivos y dónde encontrarlos"
 description: "Los coches confirmados de GTA 6: Cheetah, Dominator Buggy, Elegy y más, en qué capítulo los desbloqueas y qué edición o suscripción necesitas."
 date: 2026-11-19T00:06:07+01:00
-updated: 2026-11-19T00:06:07+01:00
+updated: 2026-12-03T18:03:11+00:00
 category: guias
 draft: false
 tags: [coches, vehiculos, guia]
@@ -10,6 +10,8 @@ image: /img/oficial/grotti-cheetah-1.webp
 imageAlt: "Grotti Cheetah del 95 (edición Ultimate), imagen oficial de GTA 6"
 imageCredit: "Rockstar Games"
 sources:
+  - name: "YouTube: Misión exclusiva de Ultimate Edition: los 5 coches de Wyman"
+    url: "https://www.youtube.com/watch?v=KZVy8tMgLyo"
   - name: "Vandal: GTA 6 Ultimate Edition incluye más de 15 extras: así se desbloquean las ventajas de la versión de 100 euros"
     url: "https://vandal.elespanol.com/noticia/2026322048/gta-6-ultimate-edition-incluye-mas-de-15-extras-asi-se-desbloquean-las-ventajas-de-la-version-de-100-euros/"
   - name: "Vandal: GTA 6 tiene vehículos, descuentos y otros extras exclusivos para los suscriptores de GTA+"
@@ -21,6 +23,22 @@ Esta guía no tiene spoilers de la historia. Solo menciona capítulos como refer
 Leonida está llena de coches, lanchas y motos, y no todos se pueden robar igual. Aquí tienes los vehículos concretos confirmados hasta ahora, cuándo aparecen y qué edición o suscripción necesitas. Las fuentes no dan cifras de velocidad, así que no hacemos un ranking de los más rápidos. Entre los deportivos destacan el Grotti Cheetah del 95 y el Annis Venturas BLVD Elegy del 90.
 
 > **Antes de robar:** según Rockstar, algunos coches necesitan herramientas que se consiguen avanzando en la historia, y la app WAiNK te dice qué seguridad tiene cada uno y cuánto vale. Más en [así funciona WAiNK](/guias/gta-6-jugabilidad-todo-lo-confirmado/).
+
+## Últimos descubrimientos
+
+<!-- El robot añade aquí lo que descubre la comunidad, lo más nuevo arriba. Revisa y pasa a su sección lo que se confirme. -->
+
+### Misión exclusiva de Ultimate Edition: los 5 coches de Wyman
+
+Es una misión exclusiva de la **Ultimate Edition** (no disponible en la edición estándar). Consiste en encontrar cinco vehículos para Wyman, y los coches no aparecen marcados en el mapa.
+
+**Cómo empezar:** poco después de la misión principal *Thrillbillies* (capítulo 2), Wyman marca un garaje con un marcador morado. Ve allí para conseguir el Dominator Buggy. Después, Wyman te envía la misión por mensaje de teléfono. Aparece en *Mapa > Exploración > Buscar coches para Wyman*.
+
+**Orden de los coches:** 1) Transgressor, 2) Riata, 3) Mamba GT, 4) Reynolds Kit Car, 5) Deviant.
+
+<figure class="yt-guia" data-id="KZVy8tMgLyo" data-autor="PowerPyx"></figure>
+
+*Descubierto por PowerPyx en [YouTube](https://www.youtube.com/watch?v=KZVy8tMgLyo) · 3 de diciembre · ✅ Comprobado*
 
 ## Los vehículos exclusivos confirmados
 
