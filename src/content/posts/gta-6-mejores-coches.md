@@ -2,7 +2,7 @@
 title: "Mejores coches de GTA 6: vehículos exclusivos y dónde encontrarlos"
 description: "Los coches confirmados de GTA 6: Cheetah, Dominator Buggy, Elegy y más, en qué capítulo los desbloqueas y qué edición o suscripción necesitas."
 date: 2026-11-19T00:06:07+01:00
-updated: 2026-12-04T03:02:44+00:00
+updated: 2026-12-04T23:02:58+00:00
 category: guias
 draft: false
 tags: [coches, vehiculos, guia]
@@ -10,6 +10,8 @@ image: /img/oficial/grotti-cheetah-1.webp
 imageAlt: "Grotti Cheetah del 95 (edición Ultimate), imagen oficial de GTA 6"
 imageCredit: "Rockstar Games"
 sources:
+  - name: "YouTube: Truffade Thrax de Andrew Node: cómo conseguir el coche más rápido"
+    url: "https://www.youtube.com/watch?v=V8Bre5CAcsk"
   - name: "YouTube: Pfister Growler rosa gratis: pistas del portátil de Vanessa"
     url: "https://www.youtube.com/watch?v=3NenHgCNpn8"
   - name: "YouTube: Misión exclusiva de Ultimate Edition: los 5 coches de Wyman"
@@ -27,6 +29,14 @@ Leonida está llena de coches, lanchas y motos, y no todos se pueden robar igual
 > **Antes de robar:** según Rockstar, algunos coches necesitan herramientas que se consiguen avanzando en la historia, y la app WAiNK te dice qué seguridad tiene cada uno y cuánto vale. Más en [así funciona WAiNK](/guias/gta-6-jugabilidad-todo-lo-confirmado/).
 
 ## Últimos descubrimientos
+
+### Truffade Thrax de Andrew Node: cómo conseguir el coche más rápido
+
+El Truffade Thrax modificado de Andrew Node es más rápido que la versión estándar y puede ser tuyo desde el **Capítulo 2**. Según IGN, para conseguirlo hay que completar la mini-misión «No Flush», encontrar **10 dibujos de utilidad** y acceder al **garaje secreto**. El vehículo está en la **isla Starfish**. El vídeo también explica cuánto cuesta matricularlo y por qué puede obtenerse antes que otras versiones del Thrax.
+
+<figure class="yt-guia" data-id="V8Bre5CAcsk" data-autor="IGN"></figure>
+
+*Descubierto por IGN en [YouTube](https://www.youtube.com/watch?v=V8Bre5CAcsk) · 4 de diciembre · ⚠️ Sin comprobar*
 
 ### Pfister Growler rosa gratis: pistas del portátil de Vanessa
 
