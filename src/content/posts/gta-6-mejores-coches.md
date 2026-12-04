@@ -2,7 +2,7 @@
 title: "Mejores coches de GTA 6: vehículos exclusivos y dónde encontrarlos"
 description: "Los coches confirmados de GTA 6: Cheetah, Dominator Buggy, Elegy y más, en qué capítulo los desbloqueas y qué edición o suscripción necesitas."
 date: 2026-11-19T00:06:07+01:00
-updated: 2026-12-03T18:03:11+00:00
+updated: 2026-12-04T03:02:44+00:00
 category: guias
 draft: false
 tags: [coches, vehiculos, guia]
@@ -10,6 +10,8 @@ image: /img/oficial/grotti-cheetah-1.webp
 imageAlt: "Grotti Cheetah del 95 (edición Ultimate), imagen oficial de GTA 6"
 imageCredit: "Rockstar Games"
 sources:
+  - name: "YouTube: Pfister Growler rosa gratis: pistas del portátil de Vanessa"
+    url: "https://www.youtube.com/watch?v=3NenHgCNpn8"
   - name: "YouTube: Misión exclusiva de Ultimate Edition: los 5 coches de Wyman"
     url: "https://www.youtube.com/watch?v=KZVy8tMgLyo"
   - name: "Vandal: GTA 6 Ultimate Edition incluye más de 15 extras: así se desbloquean las ventajas de la versión de 100 euros"
@@ -25,6 +27,20 @@ Leonida está llena de coches, lanchas y motos, y no todos se pueden robar igual
 > **Antes de robar:** según Rockstar, algunos coches necesitan herramientas que se consiguen avanzando en la historia, y la app WAiNK te dice qué seguridad tiene cada uno y cuánto vale. Más en [así funciona WAiNK](/guias/gta-6-jugabilidad-todo-lo-confirmado/).
 
 ## Últimos descubrimientos
+
+### Pfister Growler rosa gratis: pistas del portátil de Vanessa
+
+Durante el **Capítulo 3** puedes conseguir gratis un coche deportivo y un garaje, pero es fácil pasarlo por alto.
+
+Investiga las pertenencias del anterior inquilino de tu escondite. Ahí encontrarás tres pistas para la contraseña del portátil de Vanessa, que te llevará a un garaje misterioso en La Perle.
+
+Al desbloquearlo obtienes el **Pfister Growler rosa** de Vanessa y el **garaje de Del Rio Boulevard**, sin coste.
+
+⚠️ Es perdible: revisa el portátil antes de terminar el Capítulo 3.
+
+<figure class="yt-guia" data-id="3NenHgCNpn8" data-autor="IGN"></figure>
+
+*Descubierto por IGN en [YouTube](https://www.youtube.com/watch?v=3NenHgCNpn8) · 4 de diciembre · ✅ Comprobado*
 
 <!-- El robot añade aquí lo que descubre la comunidad, lo más nuevo arriba. Revisa y pasa a su sección lo que se confirme. -->
 
