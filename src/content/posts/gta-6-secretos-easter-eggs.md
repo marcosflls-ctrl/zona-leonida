@@ -2,13 +2,15 @@
 title: "Secretos y easter eggs de GTA 6: lo que han descubierto los jugadores"
 description: "Bigfoot, el piso de Dexter, el huevo de la torre de radio, ovnis y guiños a GTA 5 y Red Dead: los secretos de GTA 6 que ya han encontrado los jugadores."
 date: 2026-11-19T14:30:00+01:00
-updated: 2026-12-05T16:02:54+00:00
+updated: 2026-12-05T19:02:38+00:00
 category: descubrimientos
 tags: [secretos, easter-eggs, descubrimientos]
 image: /img/oficial/monte-kalaga-1.webp
 imageAlt: "Parque nacional del monte Kalaga, imagen oficial de GTA 6"
 imageCredit: "Rockstar Games"
 sources:
+  - name: "YouTube: Encuentro aleatorio: rescatar a un grupo de furries de la policía"
+    url: "https://www.youtube.com/watch?v=KemsW4_lzDs"
   - name: "YouTube: Capri: la policía reacciona a los artistas callejeros"
     url: "https://www.youtube.com/watch?v=AaP7lt6FoKY"
   - name: "YouTube: Easter egg de IT (Pennywise) en el edificio Haymarket"
@@ -42,6 +44,14 @@ sources:
 GTA 6 lleva unas horas en la calle y los jugadores ya están encontrando secretos por todo Leonida: criaturas míticas, guiños a otros juegos de Rockstar y escenas que solo salen si haces algo raro. Estos son los que ya están comprobados.
 
 ## Últimos descubrimientos
+
+### Encuentro aleatorio: rescatar a un grupo de furries de la policía
+
+Mientras exploras el mapa puedes toparte con un encuentro aleatorio poco habitual: un grupo de furries perseguido por la policía. En lugar de dejarlos a su suerte, puedes intervenir, ayudarles a escapar de los agentes y escoltarlos de vuelta a su escondite (safehouse). Es un encuentro aleatorio, así que aparece durante la exploración y no hay un método concreto para provocarlo.
+
+<figure class="yt-guia" data-id="KemsW4_lzDs" data-autor="IGN"></figure>
+
+*Descubierto por IGN en [YouTube](https://www.youtube.com/watch?v=KemsW4_lzDs) · 5 de diciembre · ✅ Comprobado*
 
 ### Capri: la policía reacciona a los artistas callejeros
 
