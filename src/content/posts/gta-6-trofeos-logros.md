@@ -2,13 +2,15 @@
 title: "Trofeos de GTA 6: lista completa y guía del platino"
 description: "GTA 6 tiene 55 trofeos en PS5 con platino y 54 logros en Xbox que suman 1.000 G. La lista completa traducida, los ocultos sin spoilers y qué piden para el 100 %."
 date: 2026-11-18T15:20:00+01:00
-updated: 2026-12-04T19:18:24+00:00
+updated: 2026-12-06T14:02:36+00:00
 category: guias
 tags: [trofeos, logros, platino, ps5, xbox]
 image: /img/oficial/lucia-caminos-2.webp
 imageAlt: "Lucía Caminos, imagen oficial de GTA 6"
 imageCredit: "Rockstar Games"
 sources:
+  - name: "YouTube: Reto de francotirador: 3 enemigos en 10 segundos"
+    url: "https://www.youtube.com/watch?v=rmq3vevQVks"
   - name: "YouTube: Las 40 ubicaciones de acrobacias Knife Flight"
     url: "https://www.youtube.com/watch?v=hj31Dm1o3EM"
   - name: "YouTube: Carreras de drones Top Fun: tiempos par y trofeo"
@@ -54,6 +56,21 @@ sources:
 Los nombres van en inglés, como los ha publicado la prensa. En la versión española del juego pueden aparecer traducidos.
 
 ## Últimos descubrimientos
+
+### Reto de francotirador: 3 enemigos en 10 segundos
+
+PowerPyx muestra un reto de larga distancia: eliminar a **3 enemigos en menos de 10 segundos** con un rifle de francotirador usando la mira, desde unos **300 pies (unos 90 m)**.
+
+**Cómo hacerlo:**
+- Equípate un rifle de francotirador y activa la mira.
+- Sitúate a unos 90 m de los objetivos.
+- Elimina a los tres en menos de 10 segundos. El tiempo empieza con el primer disparo o la primera baja, según el vídeo.
+
+El vídeo de la fuente muestra el reto completo.
+
+<figure class="yt-guia" data-id="rmq3vevQVks" data-autor="PowerPyx"></figure>
+
+*Descubierto por PowerPyx en [YouTube](https://www.youtube.com/watch?v=rmq3vevQVks) · 6 de diciembre · ✅ Comprobado*
 
 ### Las 40 ubicaciones de acrobacias Knife Flight
 
