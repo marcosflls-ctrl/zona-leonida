@@ -42,6 +42,6 @@ Aerion bebió fuego valyrio con la esperanza de transformarse en dragón. Lo ún
 
 ## Qué significa para ti
 
-GTA 6 sigue la línea de los mundos llenos de pequeños detalles que Rockstar ha cultivado desde hace años. Merece la pena mirar las estanterías, las mesillas y los rótulos de las noticias, porque ahí se esconden bromas como estas. Para entender cómo trabaja el estudio estos detalles, puedes leer [cómo Rockstar dio vida y carácter a cada NPC](/noticias/gta-6-como-rockstar-dio-vida-y-caracter-a-cada-npc/) y [la filosofía de Rockstar para crear mundos](/noticias/gta-6-la-filosofia-de-rockstar-para-crear-mundos-de-gta-5/). Si buscas un repaso general del juego, tienes [todo lo que sabemos de GTA 6](/guias/gta-6-todo-lo-que-sabemos/).
+GTA 6 sigue la línea de los mundos llenos de pequeños detalles que Rockstar ha cultivado desde hace años. Merece la pena mirar las estanterías, las mesillas y los rótulos de las noticias, porque ahí se esconden bromas como estas. Para entender cómo trabaja el estudio estos detalles, puedes leer [cómo Rockstar dio vida y carácter a cada NPC](/guias/gta-6-rockstar-explica-sus-decisiones/) y [la filosofía de Rockstar para crear mundos](/guias/gta-6-rockstar-explica-sus-decisiones/). Si buscas un repaso general del juego, tienes [todo lo que sabemos de GTA 6](/guias/gta-6-todo-lo-que-sabemos/).
 
 GamesRadar bromea con que el juego llegó antes que *Winds of Winter*, la novela de Martin que sus lectores siguen esperando. Quizá aparezcan más guiños de este tipo a medida que los jugadores peinen Leonida.

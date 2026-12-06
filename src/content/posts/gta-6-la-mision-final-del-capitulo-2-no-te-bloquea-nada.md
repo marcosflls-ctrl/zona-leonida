@@ -28,7 +28,7 @@ El proceso es este:
 3. Sigue ese marcador. Checking Out empieza en cuanto entras en la habitación.
 4. La misión enlaza directamente con la primera del capítulo 3, *Welcome to Vice City*.
 
-GamesRadar+ la describe como un cierre en el que las cosas vuelven a torcerse, aunque no tan mal como al final del capítulo 1. Si quieres saber cómo plantea Rockstar ese arranque más pausado, te lo contamos en [este artículo sobre el capítulo 1](/noticias/gta-6-rockstar-explica-por-que-el-capitulo-1-es-tan-pausado/).
+GamesRadar+ la describe como un cierre en el que las cosas vuelven a torcerse, aunque no tan mal como al final del capítulo 1. Si quieres saber cómo plantea Rockstar ese arranque más pausado, te lo contamos en [este artículo sobre el capítulo 1](/guias/gta-6-rockstar-explica-sus-decisiones/).
 
 ## ¿Debo hacer algo antes de terminar el capítulo 2?
 

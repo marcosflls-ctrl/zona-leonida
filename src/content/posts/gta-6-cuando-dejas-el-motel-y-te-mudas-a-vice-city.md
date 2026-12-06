@@ -37,7 +37,7 @@ Boobie tiene un piso en el que puedes quedarte hasta que remontes. Según la fue
 
 ## ¿Cuánto llevas de historia al mudarte?
 
-Insider Gaming sitúa la mudanza en el 39 % de la historia. Es una cifra aproximada de ese medio, no un dato oficial. Rockstar ha pedido a los jugadores que no se guíen por porcentajes, como contamos en [este artículo](/noticias/gta-6-rockstar-pide-olvidar-porcentajes-y-guias-online/). Aun así, te sirve de referencia: te queda mucha partida por delante cuando llegas a Vice City.
+Insider Gaming sitúa la mudanza en el 39 % de la historia. Es una cifra aproximada de ese medio, no un dato oficial. Rockstar ha pedido a los jugadores que no se guíen por porcentajes, como contamos en [este artículo](/guias/gta-6-modo-online/). Aun así, te sirve de referencia: te queda mucha partida por delante cuando llegas a Vice City.
 
 ## ¿Puedes comprar casa en GTA 6?
 

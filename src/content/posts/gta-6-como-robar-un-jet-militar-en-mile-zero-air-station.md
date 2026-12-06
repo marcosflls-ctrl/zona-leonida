@@ -43,7 +43,7 @@ El robo tiene un coste. Según GamesRadar, obtienes **al menos cinco estrellas**
 
 El redactor cuenta que apenas llegó al primer puente antes de que lo derribaran. Su consejo es volar bajo y hacer maniobras evasivas. No garantiza nada, pero es lo único que propone la fuente para durar más.
 
-Todo esto encaja con lo que ya contamos sobre [la policía más dura y las seis estrellas](/noticias/gta-6-policia-mas-dura-6-estrellas-y-jugadores-asustados/). El juego castiga los delitos graves sin que tengas que avanzar en la historia.
+Todo esto encaja con lo que ya contamos sobre [la policía más dura y las seis estrellas](/guias/gta-6-jugabilidad-todo-lo-confirmado/). El juego castiga los delitos graves sin que tengas que avanzar en la historia.
 
 ## Antes de intentarlo
 

@@ -2,7 +2,7 @@
 title: "Notas de GTA 6: qué dicen los análisis y su media en Metacritic"
 description: "GTA 6 tiene un 99 en Metacritic y un 98 en OpenCritic. Notas de IGN, MeriStation, Vandal, HobbyConsolas o 3DJuegos, y lo que destacan y critican."
 date: 2026-11-18T13:04:34+01:00
-updated: 2026-11-18T14:10:00+01:00
+updated: 2026-12-06T10:30:00+01:00
 category: noticias
 draft: false
 tags: [analisis, notas, metacritic, opencritic, review]
@@ -26,6 +26,14 @@ sources:
     url: "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/no-viable-siquiera-ps5-pro-tiene-facil-para-alcanzar-40-fps-gta-6-digital-foundry-explica-que"
   - name: "Vandal: Estos son los juegos nominados en The Game Awards: lista completa de candidatos a GOTY 2026"
     url: "https://vandal.elespanol.com/noticia/2026321037/estos-son-los-juegos-nominados-en-the-game-awards-lista-completa-de-candidatos-a-goty-2026/"
+  - name: "Insider Gaming: GTA 6 is Getting Review Bombed"
+    url: "https://insider-gaming.com/gta-6-review-bombed/"
+  - name: "Vandal: Análisis de GTA 6 sin spoilers. El juego de nuestras vidas llega tras 13 años de espera (Saúl González, 18/11/2026)"
+    url: "https://vandal.elespanol.com/analisis/ps5/grand-theft-auto-vi/104222"
+  - name: "Vandal: confirmado el rendimiento de GTA 6, 30 FPS estables y PSSR en PS5 Pro (18/11/2026)"
+    url: "https://vandal.elespanol.com/noticia/2026322025/confirmado-el-rendimiento-de-gta-6-30-fps-estables-y-tecnologia-pssr-en-playstation-5-pro/"
+  - name: "HobbyConsolas: Análisis de GTA 6, una monumental aventura que no solo es un prodigio técnico, también el"
+    url: "https://www.hobbyconsolas.com/videojuegos/analisis-gta-6-una-monumental-aventura-que-no-solo-es-un-prodigio-tecnico-tambien-primer-100-historia-hobby-consolas_7060825_0.html"
 ---
 
 *Esta guía no tiene spoilers: solo recoge notas y opiniones generales, nada de la historia.*
@@ -96,6 +104,18 @@ GTA 6 empata con Ocarina of Time. Vandal lo coloca primero porque Metacritic tie
 | Digitally Downloaded | 90/100 | La nota más baja de las publicadas hasta ahora |
 
 *Notas recogidas por PC Gamer, Vice y Playnius. The New York Times y Bloomberg no ponen nota: el primero lo destaca como recomendación de su crítico y el segundo lo llama obra maestra.*
+
+## Los análisis más largos: Vandal y HobbyConsolas
+
+Dos medios españoles publicaron análisis especialmente completos, sin spoilers:
+- **Vandal (10/10):** Saúl González lo jugó **más de 80 horas** en PS5 Pro, de las que unas **65** fueron de historia. Lo llama «el juego de nuestras vidas» y dice que Leonida es «el mejor mundo abierto que se ha hecho jamás».
+- **HobbyConsolas (100/100):** la primera nota máxima de la historia de la revista, tras **más de 90 horas** en PS5 y con la historia terminada. Su redactor duda que «volvamos a ver un juego como este en mucho tiempo».
+
+Si te preguntas cuánto te llevará a ti, lo calculamos en [cuánto dura GTA 6](/guias/gta-6-cuanto-dura/).
+
+## La nota de los usuarios: un 5,1
+
+La crítica y los jugadores no están de acuerdo. Un día después del estreno, más de 10.000 votos de usuarios dejaban a GTA 6 en un **5,1 sobre 10** en Metacritic, frente al 99 de la prensa, según Insider Gaming. El medio cree que puede haber una campaña de votos negativos en masa (*review bombing*), pero no lo confirma. Entre las notas bajas hay quejas por problemas técnicos y partidas perdidas, críticas por parecerse demasiado a Red Dead Redemption y también comentarios por motivos políticos, racistas o sexistas. Es decir: no todas las notas bajas son trolleo, pero tampoco todas reflejan un problema real del juego. Si te preocupan los fallos, tienes los conocidos y sus soluciones en [problemas y errores de GTA 6](/guias/gta-6-problemas-errores/).
 
 ## Lo que más destacan
 

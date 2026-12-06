@@ -2,7 +2,7 @@
 title: "Mapa de GTA 6: todas las zonas confirmadas de Leonida"
 description: "Vice City, Leonida Keys, Grassrivers, Port Gellhorn, Ambrosia y Mount Kalaga: así es el mapa de GTA 6 según lo que ha mostrado Rockstar."
 date: 2026-10-09T12:15:00+02:00
-updated: 2026-11-25T19:04:02+00:00
+updated: 2026-12-06T10:30:00+01:00
 category: guias
 pilar: true
 orden: 10
@@ -21,6 +21,8 @@ sources:
     url: "https://www.rockstargames.com/VI"
   - name: "Gfinity Esports: GTA 6 map guide"
     url: "https://www.gfinityesports.com/article/gta-6-map-guide-every-confirmed-location-in-leonida"
+  - name: "Vandal: El mapa oficial de GTA 6 ya se puede descargar: Rockstar publica el plano y el póster en f"
+    url: "https://vandal.elespanol.com/noticia/2026323037/el-mapa-oficial-de-gta-6-ya-se-puede-descargar-rockstar-publica-el-plano-y-el-poster-en-formato-imprimible/"
 ---
 
 GTA 6 transcurre en **Leonida**, el estado ficticio inspirado en Florida, y su gran ciudad es **Vice City**. Estas son las zonas que Rockstar ha mostrado oficialmente antes del lanzamiento. Puedes explorarlas también en nuestro **[mapa interactivo de Leonida](/mapa/)**. Cuando salga el juego, esta página se convertirá en la guía completa del mapa.
@@ -106,12 +108,14 @@ Un parque natural en el norte del estado, famoso por la caza, la pesca y las rut
 
 Rockstar no ha dado cifras oficiales. Por lo mostrado en los tráilers, parece el mapa más variado de la saga, con ciudad, costa, islas, pantanos y montaña. Desconfía de las cifras exactas de kilómetros cuadrados: hasta que salga el juego, son cálculos de fans.
 
-## Lo que añadiremos el 19 de noviembre
+## Descarga el mapa oficial
 
-En cuanto salga el juego ampliaremos esta guía con:
+Rockstar publicó el día del estreno el **mapa de Leonida** y el **póster de la portada** para descargarlos gratis, en la sección multimedia de la web oficial del juego, según Vandal. Los dos tienen 2805 × 3840 píxeles y vienen en dos versiones:
+- **Para pantalla:** para verlo en el ordenador, la tablet o el móvil.
+- **Para imprimir:** a unos 49 × 67 cm, así que necesitarás una imprenta.
 
-- El **mapa completo** con todos los barrios.
-- Ubicaciones de tiendas, garajes y propiedades.
-- Puntos de interés, secretos y coleccionables.
+El mapa divide Leonida en cinco condados: Vice-Dale (el reflejo de Miami), Mariana, Kelly, Leonard y Lummox.
 
-Mientras tanto, conoce a los [personajes de GTA 6](/guias/gta-6-personajes/).
+La caja del juego **no trae el clásico mapa de papel**. Rockstar venderá el mapa impreso, con el póster por detrás, en su tienda oficial, y lo regalará con cualquier pedido de la Rockstar Store.
+
+Conoce también a los [personajes de GTA 6](/guias/gta-6-personajes/).

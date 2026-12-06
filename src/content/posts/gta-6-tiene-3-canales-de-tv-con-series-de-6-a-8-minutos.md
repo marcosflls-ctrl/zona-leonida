@@ -45,7 +45,7 @@ IGN cita además un anuncio con guiños a la cultura cubana, que encaja con la i
 ## Qué significa para ti
 
 - **Es contenido opcional.** No hay ninguna misión que te obligue a verlo. IGN lo describe como una distracción para los ratos entre misiones, tareas o atracos.
-- **Está en casa de Jason.** Según la fuente, llegas al sofá en la primera hora de juego. Si te interesa cómo es ese espacio, mira [qué recuperas si vuelves a la casa de Jason](/guias/gta-6-que-recuperas-si-vuelves-a-la-casa-de-jason/) y el recuento de [los 3 juegos de su consola, que duran 5 horas](/noticias/gta-6-los-3-juegos-de-la-consola-de-jason-duran-5-horas/).
+- **Está en casa de Jason.** Según la fuente, llegas al sofá en la primera hora de juego. Si te interesa cómo es ese espacio, mira [qué recuperas si vuelves a la casa de Jason](/guias/gta-6-que-recuperas-si-vuelves-a-la-casa-de-jason/) y el recuento de [los 3 juegos de su consola, que duran 5 horas](/guias/gta-6-jugabilidad-todo-lo-confirmado/).
 - **Es humor para adultos.** Hay sátira política y sexual muy subida de tono. Si dudas sobre la edad adecuada, consulta nuestra guía de [PEGI y edad recomendada](/guias/gta-6-pegi-edad-recomendada/).
 - **Rockstar redobla la sátira.** IGN lo considera el mayor esfuerzo del estudio por construir una ficción dentro del mundo del juego. La televisión se suma a lo que ya conoces de la [radio y sus emisoras](/guias/gta-6-radio-emisoras-canciones/), que también forma parte del ambiente de Leonida.
 

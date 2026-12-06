@@ -2,6 +2,7 @@
 title: "Filtraciones de GTA 6 y Cyberleek: qué pasó y cómo evitar spoilers"
 description: "Quién es Cyberleek, qué filtró, cómo funcionaba su criptomoneda, qué han hecho Rockstar y Take-Two y por qué no enlazamos nada. Con consejos para evitar spoilers."
 date: 2026-10-19T19:31:00+02:00
+updated: 2026-12-06T10:30:00+01:00
 category: guias
 tags: [filtraciones, cyberleek, spoilers, take-two, rockstar]
 image: /img/banco/policia-1.webp
@@ -32,6 +33,8 @@ sources:
     url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6s-first-major-leak-was-like-having-someone-wading-through-your-dirty-washing-says-rockstar-lead-its-like-theyre-inside-your-head/"
   - name: "GamesRadar: Stop Killing Games se desmarca de Cyberleek"
     url: "https://www.gamesradar.com/games/grand-theft-auto/latest-gta-6-leaks-see-cyberleek-threaten-rockstar-with-lucia-story-spoilers-and-closely-examine-naked-npcs/"
+  - name: "GamesRadar: GTA 6 PC port could come from hackers before Rockstar, if Cyberleek makes good on its late"
+    url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-pc-port-could-come-from-hackers-before-rockstar-if-cyberleek-makes-good-on-its-latest-threat-this-community-will-have-it-emulated-inside-a-week/"
 ---
 
 <!-- Esta guía reúne lo que antes eran 8 noticias sueltas sobre Cyberleek. Si hay novedades del caso, se añaden a la cronología. -->
@@ -79,6 +82,10 @@ La moneda llegó a valer unos 7,6-7,8 millones de dólares el 11 de octubre y se
 
 Cyberleek publicó entonces un mensaje en el que negaba haber montado una estafa, decía que la moneda era «una donación, nunca una inversión» y que Take-Two ya había sido «castigada lo suficiente». Anunció que no publicaría la versión jugable ni el final del juego, aunque aseguró tener un «interruptor de hombre muerto» para soltar spoilers si le pasaba algo. **No hay forma de comprobar que tenga lo que dice.** Cerró con un «las filtraciones paran aquí. Por ahora».
 
+## Después del estreno: la versión de Xbox y los ports para PC
+
+Cyberleek no se retiró del todo. El 19 de noviembre, el día del lanzamiento, aseguró que estaba distribuyendo una versión de Xbox de noviembre de 2026 y prometió publicar el ejecutable el 23, según GamesRadar. Lo cumplió, y a partir de ahí varios grupos de aficionados intentaron que el juego funcionara en PC. Take-Two respondió cerrando un servidor de Discord y haciendo borrar casi 11.000 repositorios en GitHub entre el 25 de noviembre y el 1 de diciembre. Lo contamos en detalle en [GTA 6 en PC](/guias/gta-6-pc/).
+
 ## Qué han dicho Rockstar y Take-Two
 
 **Rockstar**, en agosto: los vídeos eran auténticos, verlos así había sido «desgarrador para nuestro equipo» y «obviamente no es así como queríamos que vierais el juego después de todo este tiempo». Mantuvo la fecha del 19 de noviembre.
@@ -94,10 +101,10 @@ Cyberleek publicó entonces un mensaje en el que negaba haber montado una estafa
 - **Alimenta un negocio sobre el trabajo de otros.** Cada visita y cada vídeo compartido le da más fuerza.
 - **Es un riesgo para ti.** Los enlaces que prometen «GTA 6 jugable» o «el vídeo completo» son un cebo habitual para colar virus y robar cuentas, y las criptomonedas de este tipo suelen acabar en pérdidas para quien compra.
 
-## Cómo evitar spoilers hasta el 19 de noviembre
+## Cómo evitar spoilers
 
 1. **Silencia palabras en X:** en Configuración y privacidad → Privacidad y seguridad → Silenciar y bloquear → Palabras silenciadas, añade «Cyberleek», «GTA 6 leak», «filtración GTA 6» o «Lucia leak».
 2. **En YouTube y TikTok,** marca «No me interesa» en los vídeos de filtraciones para que dejen de aparecer.
 3. **No abras enlaces ni descargues archivos** que prometan la versión completa o el final.
 
-Lo oficial está muy cerca: mira [a qué hora sale GTA 6 en tu país](/guias/gta-6-a-que-hora-sale/), repasa [todo lo que se vio en «Una mirada extendida»](/guias/gta-6-mirada-extendida-todo-lo-que-se-vio/) y prepara la consola con la [lista para el día de lanzamiento](/guias/gta-6-checklist-lanzamiento/). Si te preguntas por el tamaño real del juego, lo explicamos en [cuánto ocupa GTA 6](/guias/gta-6-cuanto-ocupa/).
+El juego ya está a la venta: si aún no lo has empezado, mira los [consejos para las primeras horas](/guias/gta-6-consejos-primeras-horas/), repasa [todo lo que se vio en «Una mirada extendida»](/guias/gta-6-mirada-extendida-todo-lo-que-se-vio/) y prepara la consola con la [lista para el día de lanzamiento](/guias/gta-6-checklist-lanzamiento/). Si te preguntas por el tamaño real del juego, lo explicamos en [cuánto ocupa GTA 6](/guias/gta-6-cuanto-ocupa/).

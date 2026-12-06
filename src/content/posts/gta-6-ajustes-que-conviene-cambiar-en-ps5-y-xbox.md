@@ -32,7 +32,7 @@ Rockstar Intel parte de dos ideas: el juego funciona a 30 FPS y, según su exper
 
 El autor suele desactivarlo en todos los juegos, pero solo cuando juega a más de 30 FPS. En GTA 6 cree que subirlo mejora la sensación al mover la cámara. Dice que es un juego que "se siente más suave" con él activado. Puedes llevarlo todavía más arriba para comparar. Es cuestión de gustos.
 
-La fuente añade que los jugadores de Xbox tienen además una pequeña ventaja con VRR (frecuencia de actualización variable). Si quieres saber por qué el juego se queda en 30 FPS en consolas más potentes, lee nuestro artículo sobre [PS5 Pro y los 60 FPS](/noticias/gta-6-en-ps5-pro-no-tendra-60-fps-rockstar-explica-por-que/) o la guía de [FPS, resolución y rendimiento](/guias/gta-6-ps5-pro-fps-resolucion/).
+La fuente añade que los jugadores de Xbox tienen además una pequeña ventaja con VRR (frecuencia de actualización variable). Si quieres saber por qué el juego se queda en 30 FPS en consolas más potentes, lee nuestro artículo sobre [PS5 Pro y los 60 FPS](/guias/gta-6-ajustes-calidad-rendimiento/) o la guía de [FPS, resolución y rendimiento](/guias/gta-6-ps5-pro-fps-resolucion/).
 
 ### Sensibilidad, zona muerta y curva de apuntado
 

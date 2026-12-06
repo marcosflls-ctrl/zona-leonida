@@ -30,7 +30,7 @@ Puedes sobrescribir cualquiera de las 15 ranuras y cargar la que quieras cuando 
 
 ## Por qué importa tanto el límite de 15 ranuras
 
-La historia de GTA 6 es larga. Tienes la [lista completa de misiones](/guias/gta-6-lista-de-misiones/), con más de 90 repartidas en [cinco capítulos](/noticias/gta-6-tiene-cinco-capitulos-asi-reparte-a-jason-y-lucia/). Y, como ya te contamos, [el juego no te permite rejugar misiones como en GTA 5](/guias/gta-6-lista-de-misiones/). Si quieres volver a vivir una misión concreta, o probar otra forma de afrontarla, tu mejor herramienta es una partida guardada a tiempo.
+La historia de GTA 6 es larga. Tienes la [lista completa de misiones](/guias/gta-6-lista-de-misiones/), con más de 90 repartidas en [cinco capítulos](/guias/gta-6-jugabilidad-todo-lo-confirmado/). Y, como ya te contamos, [el juego no te permite rejugar misiones como en GTA 5](/guias/gta-6-lista-de-misiones/). Si quieres volver a vivir una misión concreta, o probar otra forma de afrontarla, tu mejor herramienta es una partida guardada a tiempo.
 
 GamesRadar recomienda reservar una ranura al principio y otra al final de cada capítulo importante. Así podrás saltar entre momentos de la historia cuando quieras o lo necesites. Haciendo las cuentas con cinco capítulos, ese reparto ocupa unas diez ranuras y te deja cinco libres para guardados puntuales, por ejemplo antes de una misión que te preocupe. Esta distribución es una sugerencia nuestra a partir del consejo de la fuente, no una norma del juego.
 

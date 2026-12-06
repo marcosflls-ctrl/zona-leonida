@@ -28,7 +28,7 @@ Tras el lanzamiento, dice, el fenómeno ha vuelto a empezar:
 - Su móvil "no ha parado" desde que salió el juego, según Inch.
 - Para él, es una audiencia nueva de millones de jugadores que no sabían que existía.
 
-Inch cuenta que al principio no le dio importancia: "hay un perro en una moto de agua, qué bien". Cambió de opinión cuando vio cómo se presenta la escena en el juego y cuando la gente empezó a relacionarla con Loosy. Describe la situación como "surrealista": su perra, con gafas, en una moto de agua, salvando gente, dentro de lo que él considera el mayor lanzamiento de entretenimiento de la historia. Esa valoración es suya. Puedes ver las cifras reales en nuestra noticia sobre [las ventas de GTA 6](/noticias/gta-6-vende-32-5-millones-y-supera-a-endgame-en-ingresos/).
+Inch cuenta que al principio no le dio importancia: "hay un perro en una moto de agua, qué bien". Cambió de opinión cuando vio cómo se presenta la escena en el juego y cuando la gente empezó a relacionarla con Loosy. Describe la situación como "surrealista": su perra, con gafas, en una moto de agua, salvando gente, dentro de lo que él considera el mayor lanzamiento de entretenimiento de la historia. Esa valoración es suya. Puedes ver las cifras reales en nuestra noticia sobre [las ventas de GTA 6](/guias/gta-6-ventas-records-y-premios/).
 
 Todavía no tiene el juego, pero asegura que lo jugará para ver al perro: "Es Loosy ahí dentro como inspiración".
 

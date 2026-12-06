@@ -54,7 +54,7 @@ Todos los fallos conocidos y cómo se arreglan están en [GTA 6 no funciona: pro
 - **Notas:** un **99 en Metacritic** y un **98 en OpenCritic**, la nota más alta de la historia de Metacritic empatada con Zelda: Ocarina of Time. Todas las notas en [qué dicen los análisis](/noticias/gta-6-notas-analisis/).
 - **Actualizaciones:** el juego ha recibido dos antes del lanzamiento, la 1.002.000 (cerca de 1 GB) y la 1.002.001 (unos 602 MB en PS5 y 1,6 GB en Xbox). Rockstar no ha publicado qué arreglan.
 - **Rendimiento:** 30 FPS en todas las consolas, sin modo de 60.
-- **Duración:** unas 65 horas para la historia, según el [análisis de Vandal](/noticias/gta-6-analisis-vandal-80-horas/).
+- **Duración:** unas 65 horas para la historia, según el [análisis de Vandal](/noticias/gta-6-notas-analisis/).
 
 ## Guías para empezar
 

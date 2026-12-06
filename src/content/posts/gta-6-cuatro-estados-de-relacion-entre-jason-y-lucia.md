@@ -79,6 +79,6 @@ No, al menos según la experiencia del autor. Tras más de 100 horas de juego, d
 
 La relación funciona como una capa más del juego. No bloquea misiones, pero puede cambiar escenas e interacciones. Si quieres ver todas las variantes, te conviene alternar entre los dos protagonistas, contestar los mensajes y hacer actividades en pareja. Si prefieres ir por libre, puedes dejar que se enfríe, con el riesgo de que algunos momentos cambien.
 
-Para conocer mejor a cada uno, consulta las fichas de [Jason Duval](/personajes/jason-duval/) y [Lucía Caminos](/personajes/lucia-caminos/). Así se reparte su protagonismo a lo largo de la historia: [GTA 6 tiene cinco capítulos](/noticias/gta-6-tiene-cinco-capitulos-asi-reparte-a-jason-y-lucia/). El resto de mecánicas está en nuestra guía de [jugabilidad de GTA 6](/guias/gta-6-jugabilidad-todo-lo-confirmado/).
+Para conocer mejor a cada uno, consulta las fichas de [Jason Duval](/personajes/jason-duval/) y [Lucía Caminos](/personajes/lucia-caminos/). Así se reparte su protagonismo a lo largo de la historia: [GTA 6 tiene cinco capítulos](/guias/gta-6-jugabilidad-todo-lo-confirmado/). El resto de mecánicas está en nuestra guía de [jugabilidad de GTA 6](/guias/gta-6-jugabilidad-todo-lo-confirmado/).
 
 La guía no explica cuánto afecta cada estado a escenas o diálogos concretos, ni qué ocurre exactamente al llegar a Hot Together. Habrá que esperar a que más jugadores lo prueben.

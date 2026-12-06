@@ -2,6 +2,7 @@
 title: "Jugabilidad de GTA 6: policía, dinero, robos y todo lo confirmado"
 description: "Cómo funcionan las seis estrellas y el Heat, el dinero, el robo de coches con WAiNK, el cambio entre Jason y Lucía, el perfil criminal y la vida diaria en GTA 6."
 date: 2026-10-19T19:30:00+02:00
+updated: 2026-12-06T10:30:00+01:00
 category: guias
 tags: [jugabilidad, policia, dinero, jason-y-lucia, novedades]
 image: /img/oficial/jason-y-lucia-16.webp
@@ -36,6 +37,24 @@ sources:
     url: "https://www.gamesradar.com/games/grand-theft-auto/as-if-you-needed-another-reminder-of-why-gta-6-took-so-long-it-has-a-realistic-sweat-system-that-makes-jason-and-lucia-perspire-based-on-how-hard-they-dance/"
   - name: "Vandal: Rockstar podría haber corregido un fallo de animación de hace 18 años (Digital Foundry)"
     url: "https://vandal.elespanol.com/noticia/2026292030/rockstar-podria-haber-solucionado-en-gta-6-un-molesto-fallo-grafico-que-lleva-18-anos-presente-en-sus-juegos/"
+  - name: "GamesRadar: GTA 6 has \"several variations\" for story moments based on how you treat the heroes' relati"
+    url: "https://www.gamesradar.com/games/grand-theft-auto/rockstar-prepared-several-variations-for-gta-6-story-moments-based-on-how-you-treat-lucia-and-jasons-relationship/"
+  - name: "Insider Gaming: Can You Make Jason & Lucia Fully Naked in GTA 6? Frontal Nudity, Explained"
+    url: "https://insider-gaming.com/jason-lucia-naked-gta-6/"
+  - name: "IGN: Forget the Lighthouse, GTA 6’s Best Minigame Is a Full-Blown Zombie Shooter That Will Take"
+    url: "https://www.ign.com/articles/forget-the-lighthouse-gta-6s-best-minigame-is-a-full-blown-zombie-shooter-that-will-take-you-hours-to-beat"
+  - name: "IGN: GTA 6's No-Nonsense Cops Are Scaring Players Into Actually Following the Law"
+    url: "https://www.ign.com/articles/gta-6-new-wanted-system-difficulty"
+  - name: "Insider Gaming: Can You Continue Playing GTA 6 After The Ending?"
+    url: "https://insider-gaming.com/can-you-play-gta-6-after-finishing-it/"
+  - name: "3DJuegos: Análisis de GTA VI. ¿Es el videojuego perfecto?"
+    url: "https://www.3djuegos.com/juegos/grand-theft-auto-vi/analisis/analisis-gta-vi-videojuego-perfecto"
+  - name: "IGN: In GTA 6, Cars Are Way, Way More Than Just Getaway Wheels"
+    url: "https://www.ign.com/articles/in-gta-6-cars-are-way-way-more-than-just-getaway-wheels"
+  - name: "IGN: Creating Fresh Looks Is More Important in GTA 6 Than Any Game Before"
+    url: "https://www.ign.com/articles/creating-fresh-looks-is-more-important-in-gta-6-than-any-game-before"
+  - name: "IGN: A Famous GTA 4 Meme Is Now a Mechanic in GTA 6"
+    url: "https://www.ign.com/articles/a-famous-gta-4-meme-is-now-a-mechanic-in-gta-6"
 ---
 
 <!-- ACTUALIZAR: tras el lanzamiento (19 de noviembre), comprobar cada sistema en el juego y pasar de «lo que se sabe» a «cómo funciona». Esta guía reúne lo que antes eran 14 noticias sueltas. -->
@@ -107,11 +126,42 @@ A cambio, hay más formas de conseguirlo. Nelson asegura que se podrá robar **�
 
 Digital Foundry no ha encontrado en el tráiler de lanzamiento el **«animation stutter»**, unos pequeños tirones en las animaciones y en los movimientos de cámara que arrastran los juegos de Rockstar desde GTA IV (2008). Sí lo vio en los tráileres anteriores. Podría estar corregido, pero Rockstar no lo ha confirmado y los propios analistas piden prudencia. Rendimiento por consola: [FPS y resolución en PS5, PS5 Pro y Xbox Series S](/guias/gta-6-ps5-pro-fps-resolucion/).
 
-## Lo que todavía no se sabe
+## Lo que se ha comprobado ya con el juego
 
-- Cuánto dinero hará falta en cada punto de la historia y cuánto se gana con cada actividad.
-- Qué efectos concretos tiene el perfil criminal.
-- Cuánto tiempo puede estar separada la pareja y si se puede en cualquier momento.
-- Cuánto cabe en el maletero y cuántos coches necesitan WAiNK.
+### Cinco capítulos, con Jason y Lucía por turnos
 
-Lo comprobaremos en el juego a partir del 19 de noviembre y actualizaremos esta guía. Mientras, tienes las [novedades frente a GTA 5](/guias/gta-6-novedades-respecto-gta-5/), [todo lo que se vio en «Una mirada extendida»](/guias/gta-6-mirada-extendida-todo-lo-que-se-vio/) y el [resumen de todo lo que sabemos](/guias/gta-6-todo-lo-que-sabemos/).
+Según el análisis de 3DJuegos, tras 70 horas, la historia se divide en **cinco capítulos** de duración muy distinta:
+
+| Capítulo | Con quién juegas | Duración aproximada |
+|---|---|---|
+| 1 | Solo Jason | 8-10 horas |
+| 2 | Solo Lucía | Parecida al primero |
+| 3 | Los dos, cambiando cuando quieras | No indicada |
+| 4 y 5 | No detallado | No indicada |
+
+El mapa está abierto desde el principio, pero cada capítulo te empuja a una zona distinta. Las 91 misiones principales están en [la lista de misiones](/guias/gta-6-tiene-91-misiones-principales-en-5-capitulos/).
+
+### La relación entre Jason y Lucía cambia las escenas
+
+Luke Howard, director de diseño de Rockstar, explicó a Game Informer que hay **varias versiones de las escenas importantes** según cómo lleves la relación de la pareja. La base es un vínculo sólido aunque no haya romance; si lo hay, esas escenas profundizan en él. Las escenas íntimas aparecen cuando la relación llega a cierto nivel y muestran desnudez, pero no frontal; los desnudos integrales solo se ven en algunos personajes secundarios, según Insider Gaming. Tienes los cuatro estados de la relación en [la relación entre Jason y Lucía](/guias/gta-6-cuatro-estados-de-relacion-entre-jason-y-lucia/).
+
+### La policía es mucho más dura
+
+Muchos jugadores evitan meterse en líos en las primeras horas porque **la policía cuesta mucho más de despistar** que en GTA 5, según IGN, y existe un **nivel de seis estrellas** del que ya no se puede bajar. Un truco que funciona: la radio policial describe tu ropa y tu pelo, así que **cambiar de look te ayuda a escapar**. Quítate la gorra si la mencionan, cambia de camiseta en una tienda de segunda mano o pasa por la peluquería. Lo explicamos todo en [cómo funciona la policía y cómo perder las estrellas](/guias/gta-6-como-funciona-la-policia-y-perder-las-estrellas/).
+
+### Tu coche es tu base móvil
+
+Las armas se llevan encima de verdad: solo dos armas largas, una a la espalda y otra en la mano. Por eso **tu coche propio** (no uno robado) es clave, según IGN:
+- **Maletero:** guarda todas las armas que has comprado.
+- **Botín:** conserva las bolsas de lo que robas, incluso entre sesiones.
+- **Armario:** cinco conjuntos de ropa y gorras para cambiarte en plena huida.
+
+Y si lo dejas lejos, puedes pedir que te lo traigan con la app **Scooter Brothers** del móvil: un repartidor te lo entrega y se va en una scooter, un guiño a un famoso meme de GTA 4. Cómo registrarlo y recuperarlo está en [cómo registrar y recuperar tu vehículo personal](/guias/gta-6-como-registrar-y-recuperar-tu-vehiculo-personal/).
+
+### Tres videojuegos dentro del juego
+
+La consola de Jason, la JoySystem, tiene juegos completos. IGN cuenta tres: **Street Trash 3: Dezombifier** (un shooter de zombis con cartas, el mejor según el medio, que pasó casi cuatro horas sin terminarlo), **Time Jackers Rewind** (un shooter de ciencia ficción) y **Tenenbrae Lux** (un juego de puzles). Verlos enteros lleva unas cinco horas. Vandal habla de cuatro juegos, con guiños a *The Witness* y a *Hotline Miami*.
+
+### ¿Se puede seguir jugando después del final?
+
+**No hay epílogo.** Según Insider Gaming, al terminar la última misión salen los créditos y el juego te devuelve a un punto **anterior a la misión final**, para que completes lo que te falte. El desenlace depende de tus decisiones: tienes todas en [las decisiones y sus consecuencias](/guias/gta-6-todas-las-decisiones-y-sus-consecuencias/).

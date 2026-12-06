@@ -2,7 +2,7 @@
 title: "Personajes de GTA 6: protagonistas y secundarios confirmados"
 description: "Jason Duval, Lucía Caminos, Cal Hampton, Boobie Ike, Dre'Quan Priest, Real Dimez, Raúl Bautista y Brian Heder: quién es quién en GTA 6."
 date: 2026-10-09T12:20:00+02:00
-updated: 2026-10-09T19:00:00+02:00
+updated: 2026-12-06T10:30:00+01:00
 category: guias
 pilar: true
 orden: 11
@@ -15,6 +15,14 @@ sources:
     url: "https://www.rockstargames.com/VI"
   - name: "PCGamesN: all GTA 6 characters confirmed so far"
     url: "https://www.pcgamesn.com/grand-theft-auto-6/characters"
+  - name: "GamesRadar: GTA 6 Jason actor finally speaks out as Rockstar posts the full cast and credits"
+    url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-jason-actor-finally-speaks-out-as-rockstar-posts-the-full-cast-the-hardest-working-and-most-skilled-artisans-gaming-has-to-offer/"
+  - name: "3DJuegos: Acusó a Rockstar de robar su imagen para GTA 6 y exigió 10 millones de dólares. Ahora, la"
+    url: "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/acuso-a-rockstar-robar-su-imagen-para-gta-6-exigio-10-millones-dolares-ahora-historia-joker-florida-tiene-final-feliz"
+  - name: "3DJuegos: ¿Por qué Jason es tan callado y reservado en GTA 6? Rockstar ha explicado que una película"
+    url: "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/que-jason-callado-reservado-gta-6-rockstar-ha-explicado-que-pelicula-1972-inspiro-su-personalidad"
+  - name: "Vandal: Los creadores de GTA 6 desvelan las películas que inspiraron la historia de Jason y Lucía"
+    url: "https://vandal.elespanol.com/noticia/2026324029/los-creadores-de-gta-6-desvelan-las-peliculas-que-inspiraron-la-historia-de-jason-y-lucia/"
 ---
 
 GTA 6 tiene **dos protagonistas jugables, Jason y Lucía**, y un reparto de secundarios que Rockstar ha ido presentando en sus tráilers y en su web. Esta es la lista de personajes confirmados oficialmente, sin rumores, con las imágenes oficiales de Rockstar. Cada uno tiene además su [ficha completa en la sección de personajes](/personajes/).
@@ -89,8 +97,35 @@ Un veterano del contrabando que vive en los Cayos de Leonida. Según Rockstar, l
 
 → [Ficha completa de Brian Heder: imágenes y rumores](/personajes/brian-heder/)
 
-## ¿Habrá más personajes?
+## El reparto, según los créditos
 
-Seguro. Estos son solo los que Rockstar ha presentado antes del lanzamiento. Cuando salga el juego, el 19 de noviembre, ampliaremos esta guía con todo el reparto y con qué papel tiene cada uno en la historia, avisando siempre de los spoilers.
+Con el juego ya a la venta, Rockstar publicó los créditos completos. El reparto principal empieza así, según GamesRadar:
+
+| Actor o actriz | Personaje |
+|---|---|
+| Dylan Rourke | Jason |
+| Manni L. Perez | Lucía |
+| Brad Carter | Donnie |
+| Bobby Moynihan | Cal |
+| Stephen Root | Brian Heder |
+| Orlagh Cassidy | Lori Heder |
+| Machel Montano | Kenton Rees |
+| Mallory Wu | Andy |
+
+Manni L. Perez está nominada a Mejor interpretación en The Game Awards 2026 por su papel de Lucía. Lo contamos en [ventas, récords y premios](/guias/gta-6-ventas-records-y-premios/).
+
+**Una curiosidad:** en la sección «Población local» de los créditos aparece Lawrence Sullivan, el llamado «Joker de Florida», que en 2023 acusó a Rockstar de copiar su imagen para un personaje del primer tráiler y llegó a pedir 10 millones de dólares. Él dice que Rockstar lo contrató como actor de voz; Rockstar no lo ha comentado ni se sabe a quién pone voz.
+
+## Las películas que inspiraron a Jason y Lucía
+
+Rupert Humphries, responsable de narrativa de Rockstar, contó qué vio el equipo antes de escribir la historia:
+
+| Para qué | Películas |
+|---|---|
+| La pareja a la fuga | Bonnie y Clyde, La huida, Amor a quemarropa, Thelma & Louise, Un romance muy peligroso |
+| La química entre los dos | Arma letal, Dos hombres y un destino, Dos policías rebeldes |
+| El tono de una pareja a la que le gusta el crimen | Pulp Fiction, Asesinos natos |
+
+El carácter callado de Jason sale sobre todo de **Steve McQueen en *La huida* (1972)**, famoso por quitar frases de sus guiones y decirlo todo con la mirada, y del comportamiento de veteranos del ejército de Estados Unidos que investigó el equipo, sobre todo antiguos Army Rangers.
 
 Sigue leyendo: el [mapa de GTA 6](/guias/gta-6-mapa-leonida/) y [todo lo que sabemos del juego](/guias/gta-6-todo-lo-que-sabemos/).

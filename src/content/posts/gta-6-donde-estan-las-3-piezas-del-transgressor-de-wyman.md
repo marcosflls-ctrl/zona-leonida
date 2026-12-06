@@ -59,4 +59,4 @@ Tienes dos opciones, según GamesRadar:
 
 Si lo quieres conservar pero no tienes sitio en el garaje, no lo pierdes. Si no lo guardas para recogerlo más tarde, el coche vuelve al desguace de Wyman.
 
-El texto original no incluye más requisitos. Tampoco dice cuántas piezas más tiene la colección de Wyman, así que no sabemos si habrá más coches tras el Transgressor. Los vehículos propios del juego, como el que guarda armas y outfits, los explicamos en [este artículo](/noticias/gta-6-tu-coche-propio-guarda-armas-botin-y-5-outfits/).
+El texto original no incluye más requisitos. Tampoco dice cuántas piezas más tiene la colección de Wyman, así que no sabemos si habrá más coches tras el Transgressor. Los vehículos propios del juego, como el que guarda armas y outfits, los explicamos en [este artículo](/guias/gta-6-jugabilidad-todo-lo-confirmado/).

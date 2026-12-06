@@ -44,7 +44,7 @@ Las **bolsas de botín** son clave en los golpes. Con ellas, Jason y Lucía pued
 
 ## Auriculares y máscaras: opcionales, pero útiles
 
-En cuanto puedas moverte libremente por el mundo en la misión Gear Up, ya puedes comprar **auriculares**. Son opcionales, pero te permiten oír música y pódcasts fuera de un vehículo. Se venden en cualquier tienda de electrónica, tanto para Jason como para Lucía. Ojo: pueden saltar de tu cabeza y perderse. Si quieres saber qué suena, tienes nuestro repaso de las [emisoras y pódcasts bajo demanda](/noticias/gta-6-6-emisoras-de-radio-y-podcasts-bajo-demanda/).
+En cuanto puedas moverte libremente por el mundo en la misión Gear Up, ya puedes comprar **auriculares**. Son opcionales, pero te permiten oír música y pódcasts fuera de un vehículo. Se venden en cualquier tienda de electrónica, tanto para Jason como para Lucía. Ojo: pueden saltar de tu cabeza y perderse. Si quieres saber qué suena, tienes nuestro repaso de las [emisoras y pódcasts bajo demanda](/guias/gta-6-radio-emisoras-canciones/).
 
 Las **máscaras** también se compran desde Gear Up, en el Capítulo 1, y ocultan la identidad de los protagonistas en los robos. La historia te da un par, pero puedes comprarlas antes o reunir más estilos. Para las primeras horas, consulta la [guía del Capítulo 1](/guias/gta-6-capitulo-1-guia-de-las-misiones-de-en-el-paraiso/).
 

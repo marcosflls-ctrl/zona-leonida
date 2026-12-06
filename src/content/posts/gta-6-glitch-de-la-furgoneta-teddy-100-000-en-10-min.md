@@ -44,6 +44,6 @@ IGN también advierte de que más adelante se abren robos más rentables. Con el
 
 ## ¿Lo corregirá Rockstar?
 
-IGN recuerda que el primer parche posterior al lanzamiento no tocó este tipo de fallos. Aun así, el medio cree que Rockstar actuará pronto. Si te interesa probarlo, hazlo cuanto antes, porque un parche podría hacer que estos pasos dejen de funcionar. Puedes seguir los cambios en la entrada sobre el [parche 01.002.002 en PS5 y Xbox Series](/noticias/gta-6-recibe-el-parche-01-002-002-en-ps5-y-xbox-series/).
+IGN recuerda que el primer parche posterior al lanzamiento no tocó este tipo de fallos. Aun así, el medio cree que Rockstar actuará pronto. Si te interesa probarlo, hazlo cuanto antes, porque un parche podría hacer que estos pasos dejen de funcionar. Puedes seguir los cambios en la entrada sobre el [parche 01.002.002 en PS5 y Xbox Series](/guias/gta-6-problemas-errores/).
 
 Si prefieres opciones sin fallos, también tienes los [trucos y claves de GTA 6 para PS5 y Xbox](/trucos/gta-6-trucos-claves-ps5-xbox/).

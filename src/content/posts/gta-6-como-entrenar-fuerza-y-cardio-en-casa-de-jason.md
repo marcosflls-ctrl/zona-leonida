@@ -68,4 +68,4 @@ No son actividades de entrenamiento como tal, pero correr o nadar durante un rat
 
 ## Lo que aún no está claro
 
-GamesRadar indica que, con el tiempo, habrá membresías de gimnasios por Leonida. No detalla cuándo ni dónde, así que no podemos confirmarlo. Y si quieres seguir sacando partido a la pareja protagonista, mira cómo [el juego adapta escenas según la relación entre Jason y Lucía](/noticias/gta-6-adapta-escenas-segun-tu-relacion-entre-jason-y-lucia/). Para el resto de mecánicas, consulta nuestra guía de [jugabilidad](/guias/gta-6-jugabilidad-todo-lo-confirmado/).
+GamesRadar indica que, con el tiempo, habrá membresías de gimnasios por Leonida. No detalla cuándo ni dónde, así que no podemos confirmarlo. Y si quieres seguir sacando partido a la pareja protagonista, mira cómo [el juego adapta escenas según la relación entre Jason y Lucía](/guias/gta-6-jugabilidad-todo-lo-confirmado/). Para el resto de mecánicas, consulta nuestra guía de [jugabilidad](/guias/gta-6-jugabilidad-todo-lo-confirmado/).
