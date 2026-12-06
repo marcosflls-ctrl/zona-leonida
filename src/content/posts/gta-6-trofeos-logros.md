@@ -2,13 +2,15 @@
 title: "Trofeos de GTA 6: lista completa y guía del platino"
 description: "GTA 6 tiene 55 trofeos en PS5 con platino y 54 logros en Xbox que suman 1.000 G. La lista completa traducida, los ocultos sin spoilers y qué piden para el 100 %."
 date: 2026-11-18T15:20:00+01:00
-updated: 2026-12-06T14:02:36+00:00
+updated: 2026-12-06T15:02:44+00:00
 category: guias
 tags: [trofeos, logros, platino, ps5, xbox]
 image: /img/oficial/lucia-caminos-2.webp
 imageAlt: "Lucía Caminos, imagen oficial de GTA 6"
 imageCredit: "Rockstar Games"
 sources:
+  - name: "YouTube: Desafío del puente levadizo: salta 3 veces con un vehículo"
+    url: "https://www.youtube.com/watch?v=AsJWcixWo4M"
   - name: "YouTube: Reto de francotirador: 3 enemigos en 10 segundos"
     url: "https://www.youtube.com/watch?v=rmq3vevQVks"
   - name: "YouTube: Las 40 ubicaciones de acrobacias Knife Flight"
@@ -56,6 +58,18 @@ sources:
 Los nombres van en inglés, como los ha publicado la prensa. En la versión española del juego pueden aparecer traducidos.
 
 ## Últimos descubrimientos
+
+### Desafío del puente levadizo: salta 3 veces con un vehículo
+
+Este desafío consiste en **saltar con un vehículo más de 100 pies (unos 30 metros) por encima de un puente levadizo, tres veces, sin salir del vehículo** en ningún momento.
+
+Es un reto de conducción: cada salto debe superar esa distancia mínima y la cuenta solo progresa si permaneces dentro del coche durante todo el proceso. Si sales del vehículo, los saltos hechos hasta ese momento no cuentan.
+
+Para más desafíos y su progreso, consulta la guía completa de desafíos de PowerPyx.
+
+<figure class="yt-guia" data-id="AsJWcixWo4M" data-autor="PowerPyx"></figure>
+
+*Descubierto por PowerPyx en [YouTube](https://www.youtube.com/watch?v=AsJWcixWo4M) · 6 de diciembre · ✅ Comprobado*
 
 ### Reto de francotirador: 3 enemigos en 10 segundos
 
