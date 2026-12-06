@@ -38,7 +38,7 @@ sources:
 | IGN (Simon Cardy) | 70 horas | — |
 | Rob Nelson (Rockstar North) | 80 horas | Antes del lanzamiento, con misiones opcionales |
 
-Las horas de Eurogamer e IGN las recoge GameRiv. Puedes leer qué le pareció el juego a Vandal en [su análisis tras 80 horas](/noticias/gta-6-analisis-vandal-80-horas/).
+Las horas de Eurogamer e IGN las recoge GameRiv. Puedes leer qué le pareció el juego a Vandal en [su análisis tras 80 horas](/noticias/gta-6-notas-analisis/).
 
 ## Cuánto vas a tardar tú
 

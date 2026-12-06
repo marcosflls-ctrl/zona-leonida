@@ -21,7 +21,7 @@ Los tanques están en **Mile Zero Air Station**, al oeste de la zona donde empie
 
 Antes de ir, ten en cuenta dos cosas:
 
-- **Usa un vehículo que puedas perder.** Lo dejarás atrás al entrar en la base, así que no uses [tu coche propio](/noticias/gta-6-tu-coche-propio-guarda-armas-botin-y-5-outfits/).
+- **Usa un vehículo que puedas perder.** Lo dejarás atrás al entrar en la base, así que no uses [tu coche propio](/guias/gta-6-jugabilidad-todo-lo-confirmado/).
 - **Compra chaleco antibalas en Ammu-Nation.** GamesRadar lo recomienda mucho, porque los soldados te dispararán desde el principio.
 
 ## Cómo entrar en la base paso a paso

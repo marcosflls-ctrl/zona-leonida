@@ -17,7 +17,7 @@ Robar coches en GTA 6 es una de las formas más rápidas de llamar la atención 
 
 ## Por qué te interesa el Slim Jim
 
-Al principio, Jason y Lucía solo pueden entrar a un coche ajeno rompiendo el cristal. Es un método ruidoso y lento. Mientras lo haces, cualquier curioso puede dar tu descripción a la policía, algo especialmente delicado con el nuevo sistema de búsqueda. Si quieres saber cómo reacciona la ley, te lo contamos en [policía más dura, 6 estrellas y jugadores asustados](/noticias/gta-6-policia-mas-dura-6-estrellas-y-jugadores-asustados/).
+Al principio, Jason y Lucía solo pueden entrar a un coche ajeno rompiendo el cristal. Es un método ruidoso y lento. Mientras lo haces, cualquier curioso puede dar tu descripción a la policía, algo especialmente delicado con el nuevo sistema de búsqueda. Si quieres saber cómo reacciona la ley, te lo contamos en [policía más dura, 6 estrellas y jugadores asustados](/guias/gta-6-jugabilidad-todo-lo-confirmado/).
 
 ## Cómo conseguir el Slim Jim
 

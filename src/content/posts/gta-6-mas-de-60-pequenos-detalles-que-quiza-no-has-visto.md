@@ -84,7 +84,7 @@ IGN recoge tres detalles de la pareja protagonista:
 - Cada uno tiene su lado de la cama, estén donde estén.
 - Acercarte físicamente a tu pareja, a medida que la relación avanza, puede activar una vibración que imita un latido.
 
-La relación afecta incluso a las escenas, como contamos en [este artículo](/noticias/gta-6-adapta-escenas-segun-tu-relacion-entre-jason-y-lucia/). Conoce a los protagonistas en las fichas de [Jason Duval](/personajes/jason-duval/) y [Lucía Caminos](/personajes/lucia-caminos/).
+La relación afecta incluso a las escenas, como contamos en [este artículo](/guias/gta-6-jugabilidad-todo-lo-confirmado/). Conoce a los protagonistas en las fichas de [Jason Duval](/personajes/jason-duval/) y [Lucía Caminos](/personajes/lucia-caminos/).
 
 ## El agua y el pelo, lo más impresionante
 

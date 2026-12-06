@@ -48,6 +48,6 @@ Si te gusta explorar, no esperes encontrar una isla escondida más allá del hor
 
 Este detalle es un hallazgo del medio durante sus pruebas. No es una explicación oficial de Rockstar sobre cómo funciona el sistema. Tampoco sabemos si hay otras variantes, como otros vehículos o zonas del borde del mapa, que no se hayan probado.
 
-Si quieres conocer la zona jugable, tienes nuestra guía del [mapa de Leonida](/guias/gta-6-mapa-leonida/). Y para ver cómo se comporta la policía en el resto del juego, repasa [policía más dura, 6 estrellas y jugadores asustados](/noticias/gta-6-policia-mas-dura-6-estrellas-y-jugadores-asustados/). Si buscas más aviones, tienes la guía para [robar un jet militar en Mile Zero Air Station](/guias/gta-6-como-robar-un-jet-militar-en-mile-zero-air-station/).
+Si quieres conocer la zona jugable, tienes nuestra guía del [mapa de Leonida](/guias/gta-6-mapa-leonida/). Y para ver cómo se comporta la policía en el resto del juego, repasa [policía más dura, 6 estrellas y jugadores asustados](/guias/gta-6-jugabilidad-todo-lo-confirmado/). Si buscas más aviones, tienes la guía para [robar un jet militar en Mile Zero Air Station](/guias/gta-6-como-robar-un-jet-militar-en-mile-zero-air-station/).
 
 Recuerda que GTA VI salió el 19 de noviembre de 2026 para PS5 y Xbox Series X|S, y que Rockstar aún no ha anunciado una versión para PC.

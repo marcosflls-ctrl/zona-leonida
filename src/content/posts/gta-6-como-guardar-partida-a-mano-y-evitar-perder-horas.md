@@ -44,7 +44,7 @@ Hay momentos en los que el guardado está restringido, como en mitad de una misi
 
 ## Por qué guardar a mano importa más en GTA 6
 
-El juego no te deja repetir misiones principales, algo que sí podías hacer en GTA 5 y en Red Dead Redemption 2. Lo explicamos en [GTA 6 no deja repetir misiones ni conseguir medallas](/noticias/gta-6-no-deja-repetir-misiones-ni-conseguir-medallas/). Si pierdes progreso, no tienes una forma sencilla de recuperar una misión concreta. Varias ranuras con partidas guardadas en momentos distintos te dan un margen de seguridad que el autoguardado no ofrece.
+El juego no te deja repetir misiones principales, algo que sí podías hacer en GTA 5 y en Red Dead Redemption 2. Lo explicamos en [GTA 6 no deja repetir misiones ni conseguir medallas](/guias/gta-6-rockstar-explica-sus-decisiones/). Si pierdes progreso, no tienes una forma sencilla de recuperar una misión concreta. Varias ranuras con partidas guardadas en momentos distintos te dan un margen de seguridad que el autoguardado no ofrece.
 
 ## Dos hábitos para no perder tu progreso
 

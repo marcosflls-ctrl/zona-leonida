@@ -2,6 +2,7 @@
 title: "Cómo se hizo GTA 6: por qué tardó tanto, cuánto costó y quién lo hizo"
 description: "Ocho años de desarrollo, Project Americas, dos retrasos, un estudio que se duplicó y cómo Rockstar planteó la sátira y los peatones. La historia de GTA 6 por dentro."
 date: 2026-10-19T19:32:00+02:00
+updated: 2026-12-06T10:30:00+01:00
 category: guias
 tags: [desarrollo, rockstar, retrasos, bloomberg, historia]
 image: /img/oficial/cayos-de-leonida-7.webp
@@ -40,6 +41,8 @@ sources:
     url: "https://www.dexerto.com/gta/gta-6-devs-tried-a-million-weapon-wheel-alternatives-as-struggles-with-rdr2-realism-led-some-to-quit-3420111/"
   - name: "Vandal: Rockstar habla de su próximo juego, no tardará otros ocho años"
     url: "https://vandal.elespanol.com/noticia/2026287017/rockstar-ya-habla-de-su-proximo-juego-tras-gta-6-y-lo-confirma-no-tardaran-otros-ocho-anos/"
+  - name: "Vandal: GTA San Andreas costó menos de 10 millones de dólares y llegó a generar unos 600 millones"
+    url: "https://vandal.elespanol.com/noticia/2026290003/gta-san-andreas-costo-menos-de-10-millones-de-dolares-y-llego-a-generar-unos-600-millones-en-solo-16-meses/"
 ---
 
 <!-- Esta guía reúne lo que antes eran 12 noticias sueltas sobre el reportaje de Bloomberg y las entrevistas a Rockstar. -->
@@ -107,8 +110,9 @@ Circulaba que GTA 6 había costado más de 1.500 millones de dólares, lo mismo 
 | GTA 6 | No confirmado; Rockstar dice que menos de 1.500 millones |
 | Call of Duty: Black Ops Cold War | 700 millones (todo su ciclo de vida) |
 | The Last of Us Parte II y Horizon Forbidden West | Más de 200 millones cada uno |
+| GTA San Andreas (2004) | Menos de 10 millones (unos 18 millones de hoy); habría ingresado unos 600 millones en 16 meses |
 
-Algunas previsiones citadas por Bloomberg hablan de 40 millones de copias y 3.000 millones de dólares de ingresos en sus primeros cuatro meses. Para comparar: GTA 5 ingresó 1.000 millones en tres días en 2013.
+Algunas previsiones citadas por Bloomberg hablan de 40 millones de copias y 3.000 millones de dólares de ingresos en sus primeros cuatro meses. Para comparar: GTA 5 ingresó 1.000 millones en tres días en 2013. Al final, GTA 6 superó esas previsiones en solo unos días: lo contamos en [ventas, récords y premios de GTA 6](/guias/gta-6-ventas-records-y-premios/). Y lo que Rockstar ha explicado tras el estreno sobre sus decisiones está en [por qué GTA 6 no tiene dardos, motosierras ni repetir misiones](/guias/gta-6-rockstar-explica-sus-decisiones/).
 
 ## Cómo pensaron el mundo: peatones, pareja y sátira
 

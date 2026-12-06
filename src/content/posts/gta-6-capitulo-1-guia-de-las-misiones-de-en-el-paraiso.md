@@ -58,7 +58,7 @@ Al terminar la misión, la JoySystem queda desbloqueada en la casa de Jason. Pod
 
 Tras *Feng Shui* tienes margen para hacer encargos para Lucía antes de que salga de prisión. Según la guía, mejoran la relación de la pareja cuando llegue a la casa de Jason. En el mapa aparecen iconos para ir a la peluquería, comprar un collar de regalo, comprar flores y comprar comida.
 
-Esa relación no es un detalle menor: [GTA 6 adapta escenas según tu relación entre Jason y Lucía](/noticias/gta-6-adapta-escenas-segun-tu-relacion-entre-jason-y-lucia/). Más sobre ella en la ficha de [Lucía Caminos](/personajes/lucia-caminos/).
+Esa relación no es un detalle menor: [GTA 6 adapta escenas según tu relación entre Jason y Lucía](/guias/gta-6-jugabilidad-todo-lo-confirmado/). Más sobre ella en la ficha de [Lucía Caminos](/personajes/lucia-caminos/).
 
 ## Qué falta por cubrir
 

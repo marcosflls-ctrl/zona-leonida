@@ -64,7 +64,7 @@ Tras perseguirle un rato, aparece en pantalla un aviso para saltar al coche de J
 
 Ahora controlas a Lucía mientras Jason conduce. Te toca disparar a la policía que os persigue por la salida de la ciudad.
 
-Como en cualquier persecución, apunta a los neumáticos o al motor para dejar fuera de juego a los coches patrulla. Si no te preocupa tu perfil criminal, puedes disparar directamente a los agentes. Si quieres entender cómo reacciona la ley, repasa [cómo es la policía de GTA 6](/noticias/gta-6-policia-mas-dura-6-estrellas-y-jugadores-asustados/).
+Como en cualquier persecución, apunta a los neumáticos o al motor para dejar fuera de juego a los coches patrulla. Si no te preocupa tu perfil criminal, puedes disparar directamente a los agentes. Si quieres entender cómo reacciona la ley, repasa [cómo es la policía de GTA 6](/guias/gta-6-jugabilidad-todo-lo-confirmado/).
 
 Cuando escapes, una última escena muestra la llegada de Jason y Lucía a Vice City.
 

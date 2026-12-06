@@ -34,6 +34,6 @@ IGN encontró la suya junto a una silla, en una zona corriente y poco llamativa 
 
 Si te gusta personalizar a [Lucía](/personajes/lucia-caminos/) o a [Jason](/personajes/jason-duval/), tienes un motivo más para fijarte en los rincones de cada zona. Estas revistas no figuran entre los coleccionables habituales, así que no te basta con recoger las que ves en el suelo.
 
-El pack Vintage Vice City, que ya [se vende por separado](/noticias/gta-6-el-pack-vintage-vice-city-se-vende-ya-por-separado/), es otra vía para conseguir peinados. Esta es una forma distinta de lograr cambios de imagen sin pagar nada extra, aunque exige explorar.
+El pack Vintage Vice City, que ya [se vende por separado](/guias/gta-6-merece-la-pena-edicion-ultimate/), es otra vía para conseguir peinados. Esta es una forma distinta de lograr cambios de imagen sin pagar nada extra, aunque exige explorar.
 
 IGN solo ha localizado una revista por ahora y dice que seguirá buscando el resto. Quedan por conocer las ubicaciones de las otras 14 de Lucía y el número real de estilos de Jason. Para repasar el resto de mecánicas confirmadas, tienes nuestra guía de [jugabilidad](/guias/gta-6-jugabilidad-todo-lo-confirmado/).

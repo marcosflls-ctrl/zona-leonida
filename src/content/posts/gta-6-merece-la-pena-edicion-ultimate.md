@@ -2,7 +2,7 @@
 title: "¿Vale la pena la Ultimate Edition de GTA 6? Qué trae y precio"
 description: "La edición Ultimate de GTA 6 cuesta 99,99 €, 20 € más que la estándar. Te contamos todo lo que incluye, qué trae el bonus de reserva y para quién compensa."
 date: 2026-10-09T19:04:00+02:00
-updated: 2026-10-20T19:30:00+02:00
+updated: 2026-12-06T10:30:00+01:00
 category: guias
 tags: [ultimate, ediciones, precio, reservas]
 image: /img/oficial/ultimate-edition-2.webp
@@ -20,6 +20,12 @@ sources:
     url: "https://www.thesixthaxis.com/2026/06/24/gta-6-ultimate-edition-pre-order-bonus-and-vintage-vice-city-pack-revealed/"
   - name: "TechRadar: habrá mejora a la edición Ultimate"
     url: "https://techradar.com/gaming/gta-6-fans-say-locking-content-behind-the-ultimate-edition-is-scummy-but-it-looks-like-an-upgrade-will-be-available-post-launch"
+  - name: "IGN: GTA 6 Players React After Exclusive Shops Greet Non-Ultimate Edition Buyers With Locked Do"
+    url: "https://www.ign.com/articles/gta-6-players-react-after-exclusive-shops-greet-non-ultimate-edition-buyers-with-locked-doors"
+  - name: "Rockstar Intel: GTA VI Pre-Order Bonus Now Available To Buy Separately"
+    url: "https://rockstarintel.com/gta-vi-pre-order-bonus-now-available-to-buy-separately/"
+  - name: "Vandal: GTA 6 Ultimate Edition incluye más de 15 extras: así se desbloquean las ventajas de la ver"
+    url: "https://vandal.elespanol.com/noticia/2026322048/gta-6-ultimate-edition-incluye-mas-de-15-extras-asi-se-desbloquean-las-ventajas-de-la-version-de-100-euros/"
 ---
 
 **La edición Ultimate de GTA 6 cuesta 99,99 €**, 20 € más que la estándar (79,99 €). No cambia el juego: la historia, el mapa y las misiones son los mismos. Lo que añade es una colección de vehículos, armas, talleres y tiendas exclusivos que se van sumando a lo largo de la historia de Jason y Lucía.
@@ -64,6 +70,46 @@ Según TheSixthAxis, el contenido **se va desbloqueando a medida que avanzas** p
 Si reservas antes del 20 de noviembre, **cualquier edición** incluye el pack **Vintage Vice City**: el sedán Vapid Stanier del 55, un garaje en Shore Court (Ocean Beach), ropa y peinados retro para Jason y Lucía, y un diseño de palmeras para las armas. En formato físico, el pack se da hasta agotar existencias.
 
 Las reservas digitales suman además un mes de GTA+, que sirve para el GTA Online actual, no para GTA 6.
+
+## Cuándo se desbloquea cada extra
+
+Los extras de la Ultimate no llegan todos al empezar: Jason y Lucía los van consiguiendo según avanzan por los capítulos, según Vandal.
+
+| Capítulo | Extra | Dónde o cómo |
+|---|---|---|
+| 1 | Moto militar Dinka Enduro y kayak Crest | En la casa de Jason |
+| 1 | Kit retro para la Vapid Ganado | Para la camioneta de Jason |
+| 1 | Grabados para la pistola Girardi ES9 | Arma de Jason |
+| 1 | Taller One-Eyed Willie's | Lago Leonida: mejoras para todoterrenos |
+| 1 | Taller Rideout Customs | Interiores, llantas y estilo donk |
+| 1 | Almacén de los PTT Youngin$ | Tras explorar Southside |
+| 1 | Tienda de ropa Stock 305 | En Stockyard |
+| 1 | Peluquería Sara's | Los diseños exclusivos llegan en el capítulo 2 |
+| 1 | Estudio Electric Fang Tattoo | Más de 50 diseños del colectivo FAILE |
+| 2 | Grabados para la pistola Klose K17 | Arma de Lucía |
+| 2 | Revólveres Hawk & Little Morgan | En Ammu-Nation |
+| 2 | Vapid Dominator Buggy del 67 | Tras visitar Mud Club con Wyman |
+| 2 | Colección de coches clásicos | Encargo de Wyman, después del Dominator |
+| 4 | Estilo de Vice City | Armario, tatuajes y peluquería Sara's |
+| 4 | Lancha Shitzu Squalo | Muelle del canal de Washington Beach |
+| 4 | Equipamiento de la diversión | Maniquís de The Wonder Whale, en Key Lento |
+| 5 | Grotti Cheetah del 95 | Edificio Pegassi |
+
+*El capítulo 3 no aparece en la lista de Vandal.*
+
+## Las tiendas cerradas si tienes la edición estándar
+
+Es la mayor queja tras el estreno. Con la edición estándar, **cuatro locales de Leonida tienen la puerta cerrada**, y ni siquiera puedes entrar a mirar, aunque por dentro están completamente decorados, según IGN:
+- One-Eyed Willie's
+- Sara's Unisex Salon
+- Stock 305
+- Electric Fang Tattoo Parlor
+
+Muchos jugadores lo han llamado «codicioso». Rockstar no ha respondido ni ha dicho que vaya a cambiarlo.
+
+## El pack Vintage Vice City, ahora también a la venta
+
+El bonus de reserva, que no forma parte de la Ultimate, ya se puede comprar suelto en PlayStation Store y Xbox Store: 4,99 dólares en Estados Unidos y 4,49 libras en Reino Unido, según Rockstar Intel. Incluye ropa para Jason y Lucía, diseños para armas y un **Vapid Stainer del 55**, que no se consigue de otra forma. Rockstar no lo ha anunciado, así que mira el precio en la tienda de tu país. Más detalles en [el bonus de reserva Vintage Vice City](/guias/gta-6-bonus-reserva-vintage-vice-city/).
 
 ## ¿Para quién merece la pena?
 

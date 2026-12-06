@@ -67,7 +67,7 @@ Según VGC, ese dinero te acerca a los 15.000 $ que necesitan [Jason](/personaje
 ## Consejos rápidos
 
 - Guarda la partida antes de colocar la carga. Así evitas repetir todo el recorrido si te quedas cerca y fallas. Te explicamos [cómo guardar a mano](/guias/gta-6-como-guardar-partida-a-mano-y-evitar-perder-horas/).
-- Ten en cuenta que [GTA 6 no deja repetir misiones](/noticias/gta-6-no-deja-repetir-misiones-ni-conseguir-medallas/), así que conviene ir con cuidado.
+- Ten en cuenta que [GTA 6 no deja repetir misiones](/guias/gta-6-rockstar-explica-sus-decisiones/), así que conviene ir con cuidado.
 - Para más contexto sobre cómo funcionan la policía, el dinero y los atracos, consulta nuestra guía de [jugabilidad y todo lo confirmado](/guias/gta-6-jugabilidad-todo-lo-confirmado/).
 
 Si buscas otras misiones del arranque de la aventura, tienes la [guía del Capítulo 1](/guias/gta-6-capitulo-1-guia-de-las-misiones-de-en-el-paraiso/).

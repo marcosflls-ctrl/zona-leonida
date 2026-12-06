@@ -38,7 +38,7 @@ Es el bloque más largo, con 12 acciones. Varias sirven para escapar de la polic
 
 Algunos matices que da Meristation:
 
-- **Agacharte en el coche** es especialmente útil si la policía te busca de forma activa. Según la fuente, si no te ven, pasarán de largo. Si quieres más contexto, lee cómo [tu ropa y tu peinado afectan a la búsqueda policial](/noticias/gta-6-tu-ropa-y-peinado-afectan-a-la-busqueda-policial/).
+- **Agacharte en el coche** es especialmente útil si la policía te busca de forma activa. Según la fuente, si no te ven, pasarán de largo. Si quieres más contexto, lee cómo [tu ropa y tu peinado afectan a la búsqueda policial](/guias/gta-6-jugabilidad-todo-lo-confirmado/).
 - **Bajarte con el motor en marcha** sirve para dejar el coche o la moto listos para huir tras un atraco. También puedes hacerlo con el vehículo en movimiento, para usarlo como ariete o para saltar en el último segundo antes de que explote.
 - **Los intermitentes** no son solo decorativos: el tráfico reacciona a lo que indicas.
 - **Atacar desde el vehículo** cambia según el tipo: en coche abres la puerta del piloto para golpear, y en moto das patadas.

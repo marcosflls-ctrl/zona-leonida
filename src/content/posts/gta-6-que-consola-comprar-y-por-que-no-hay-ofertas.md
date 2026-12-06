@@ -23,7 +23,7 @@ Según IGN, la inmensa mayoría de los jugadores jugará en PS5. Sony ha vendido
 
 Si el presupuesto no importara, el medio elegiría la **PS5 Pro**. Tiene una GPU más potente, mejor trazado de rayos y el escalado PSSR de Sony. Aun así, IGN avisa de que no merece la pena gastar cientos de dólares extra solo por la promesa de más rendimiento en GTA 6. Habla de una imagen más nítida o un rendimiento más estable, no de una experiencia distinta.
 
-Un dato clave: en PS5 Pro el juego añade mejoras de trazado de rayos, pero **no llega a 60 FPS**. Rockstar explicó los motivos, que tienes en [este artículo](/noticias/gta-6-en-ps5-pro-no-tendra-60-fps-rockstar-explica-por-que/). Para el detalle de resolución y fotogramas, mira la [guía de FPS y PS5 Pro](/guias/gta-6-ps5-pro-fps-resolucion/) y nuestra [comparativa gráfica entre consolas](/noticias/gta-6-digital-foundry-compara-ps5-y-ps5-pro-a-1440p/).
+Un dato clave: en PS5 Pro el juego añade mejoras de trazado de rayos, pero **no llega a 60 FPS**. Rockstar explicó los motivos, que tienes en [este artículo](/guias/gta-6-ajustes-calidad-rendimiento/). Para el detalle de resolución y fotogramas, mira la [guía de FPS y PS5 Pro](/guias/gta-6-ps5-pro-fps-resolucion/) y nuestra [comparativa gráfica entre consolas](/guias/gta-6-ajustes-calidad-rendimiento/).
 
 ## Precios en Estados Unidos
 
@@ -40,7 +40,7 @@ Un dato clave: en PS5 Pro el juego añade mejoras de trazado de rayos, pero **no
 
 IGN considera que la **PS5 Digital reacondicionada de 499 $** es la opción más atractiva si GTA 6 es el motivo principal de tu compra y te sirven los juegos digitales. Para Xbox, también apunta a un modelo reacondicionado como la vía más barata, aunque sigue siendo caro.
 
-Si vas muy justo, el medio apunta dos alternativas: una Xbox Series S o jugar en streaming desde una Xbox One S o Xbox One X. Sobre el rendimiento de la Series S, tienes [nuestro análisis](/noticias/gta-6-en-xbox-series-s-rinde-mejor-de-lo-esperado/).
+Si vas muy justo, el medio apunta dos alternativas: una Xbox Series S o jugar en streaming desde una Xbox One S o Xbox One X. Sobre el rendimiento de la Series S, tienes [nuestro análisis](/guias/gta-6-ajustes-calidad-rendimiento/).
 
 ## ¿Digital o con disco?
 
