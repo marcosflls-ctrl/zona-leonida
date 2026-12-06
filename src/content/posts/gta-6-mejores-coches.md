@@ -2,7 +2,7 @@
 title: "Mejores coches de GTA 6: vehículos exclusivos y dónde encontrarlos"
 description: "Los coches confirmados de GTA 6: Cheetah, Dominator Buggy, Elegy y más, en qué capítulo los desbloqueas y qué edición o suscripción necesitas."
 date: 2026-11-19T00:06:07+01:00
-updated: 2026-12-04T23:02:58+00:00
+updated: 2026-12-06T22:02:40+00:00
 category: guias
 draft: false
 tags: [coches, vehiculos, guia]
@@ -10,6 +10,8 @@ image: /img/oficial/grotti-cheetah-1.webp
 imageAlt: "Grotti Cheetah del 95 (edición Ultimate), imagen oficial de GTA 6"
 imageCredit: "Rockstar Games"
 sources:
+  - name: "YouTube: Randy's Wish List: ubicaciones de los 16 coches"
+    url: "https://www.youtube.com/watch?v=69ejzwBQ070"
   - name: "YouTube: Truffade Thrax de Andrew Node: cómo conseguir el coche más rápido"
     url: "https://www.youtube.com/watch?v=V8Bre5CAcsk"
   - name: "YouTube: Pfister Growler rosa gratis: pistas del portátil de Vanessa"
@@ -29,6 +31,20 @@ Leonida está llena de coches, lanchas y motos, y no todos se pueden robar igual
 > **Antes de robar:** según Rockstar, algunos coches necesitan herramientas que se consiguen avanzando en la historia, y la app WAiNK te dice qué seguridad tiene cada uno y cuánto vale. Más en [así funciona WAiNK](/guias/gta-6-jugabilidad-todo-lo-confirmado/).
 
 ## Últimos descubrimientos
+
+### Randy's Wish List: ubicaciones de los 16 coches
+
+Randy's Wish List exige encontrar 16 coches. Completarla es necesario para el trofeo/logro *Supply & Demand*.
+
+- Se activa automáticamente en el Capítulo 3, tras robar el Zorrusso en la misión "Clonin' Keys, Makin' GS".
+- Consulta la lista en Mapa > Robos > Randy's Wish List. Los coches aparecen en sus puntos de aparición habituales.
+- También puedes robarlos en la calle y llevarlos al garaje de Randy. Paga más si llegan en buen estado; puedes repararlos en la gasolinera al noroeste de su taller.
+
+**Coches:** Granforma Zorrusso, Pegassi Vitello, Pegassi Infernus, Buckingham Windsor Drop, Pegassi Toros, Pegassi Tempesta, Ascot Paragon, Ocelot Jagular, Buckingham Jubilee, Grotti Itali RSX, Pfister Growler, Bravado Gauntlet Hellfire, Piccia Furia, Benefactor Dubsta, Bravado Banshee y Gallivanter Baller ST-D.
+
+<figure class="yt-guia" data-id="69ejzwBQ070" data-autor="PowerPyx"></figure>
+
+*Descubierto por PowerPyx en [YouTube](https://www.youtube.com/watch?v=69ejzwBQ070) · 6 de diciembre · ✅ Comprobado*
 
 ### Truffade Thrax de Andrew Node: cómo conseguir el coche más rápido
 
