@@ -2,7 +2,7 @@
 title: "Misiones de GTA 6: lista por capítulos de la historia (más de 90)"
 description: "GTA 6 tiene más de 90 misiones principales, según GamesRadar. Aquí tienes los nombres de las de los capítulos 1 a 3, sin spoilers de la trama."
 date: 2026-11-19T04:04:55+01:00
-updated: 2026-12-02T17:39:20+00:00
+updated: 2026-12-07T21:02:49+00:00
 category: guias
 draft: false
 tags: [misiones, historia, capitulos, guia]
@@ -10,6 +10,8 @@ image: /img/oficial/jason-y-lucia-3.webp
 imageAlt: "Jason y Lucía, imagen oficial de GTA 6"
 imageCredit: "Rockstar Games"
 sources:
+  - name: "YouTube: Misión secundaria de Kyle McKittrick (Stranger & Freak)"
+    url: "https://www.youtube.com/watch?v=pzAIvq4jUxw"
   - name: "YouTube: Misión secundaria: los turistas desaparecidos de Gellhorn"
     url: "https://www.youtube.com/watch?v=amCW1LNOU68"
   - name: "YouTube: Misión secundaria: fiesta de Eddie Acosta (cómo activarla)"
@@ -35,6 +37,19 @@ La historia de GTA 6 se cuenta por capítulos, como anticipó Rockstar. Según G
 Las fuentes consultadas no indican cuántos capítulos hay en total. Por eso aquí tienes los tres primeros, con sus misiones en orden. Iremos añadiendo el resto.
 
 ## Últimos descubrimientos
+
+### Misión secundaria de Kyle McKittrick (Stranger & Freak)
+
+La cadena de misiones secundarias de **Kyle McKittrick** (Stranger & Freak) empieza al leer el cartel situado frente al **Starlet Motel**, en el condado de Kelly.
+
+Pasos principales:
+- **Visita la granja McKittrick.**
+- **Recoge los productos químicos** que te pide Kyle.
+- **Comprueba cómo está Kyle** (la misión se bifurca aquí).
+
+Hay dos finales: **salvar a Kyle** o **derrotarlo**.
+
+*Descubierto por PowerPyx en [YouTube](https://www.youtube.com/watch?v=pzAIvq4jUxw) · 7 de diciembre · ✅ Comprobado*
 
 ### Misión secundaria: los turistas desaparecidos de Gellhorn
 
