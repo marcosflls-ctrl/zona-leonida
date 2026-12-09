@@ -130,23 +130,35 @@ def reglas(pares: list[tuple[str, str]]) -> bool:
         return False
     existentes = {e.get("Description") or "": e for e in r.json().get("EdgeRules") or []}
     ok, cambios = True, 0
+    # Primero se borran las reglas que sobran, para dejar hueco a las nuevas
+    for nombre, e in existentes.items():
+        if nombre.startswith(PREFIJO) and nombre not in deseadas:
+            r = requests.delete(f"https://api.bunny.net/pullzone/{PULLZONE}/edgerules/{e['Guid']}", headers=h, timeout=60)
+            cambios += r.status_code in (200, 204)
+    sin_hueco = []
     for nombre, cuerpo in deseadas.items():
         e = existentes.get(nombre)
         if e and igual(e, cuerpo):
+            continue
+        if sin_hueco and not e:
+            sin_hueco.append(nombre)
             continue
         datos = dict(cuerpo, Description=nombre)
         if e:
             datos["Guid"] = e["Guid"]
         r = requests.post(f"https://api.bunny.net/pullzone/{PULLZONE}/edgerules/addOrUpdate", headers=h, json=datos, timeout=60)
-        if r.status_code not in (200, 201, 204):
+        if r.status_code in (200, 201, 204):
+            cambios += 1
+        elif "Maximum number of edge rules" in r.text:
+            # Bunny limita el número de reglas por distribución. No es grave: cada dirección antigua ya tiene
+            # su página de redirección (ver redirecciones()), así que no se da la publicación por fallida.
+            sin_hueco.append(nombre)
+        else:
             ok = False
             print(f"::warning title=Reglas de Bunny::No se pudo guardar «{nombre}» ({r.status_code}): {r.text[:200]}")
-        else:
-            cambios += 1
-    for nombre, e in existentes.items():
-        if nombre.startswith(PREFIJO) and nombre not in deseadas:
-            r = requests.delete(f"https://api.bunny.net/pullzone/{PULLZONE}/edgerules/{e['Guid']}", headers=h, timeout=60)
-            cambios += r.status_code in (200, 204)
+    if sin_hueco:
+        print(f"::notice title=Reglas de Bunny::Límite de reglas alcanzado: {len(sin_hueco)} redirecciones quedan solo "
+              f"como página de redirección (p. ej. {sin_hueco[0]})")
     print(f"Reglas de Bunny: {len(deseadas)} ({cambios} cambiadas)")
     if cambios:
         requests.post(f"https://api.bunny.net/pullzone/{PULLZONE}/purgeCache", headers=h, timeout=60)
