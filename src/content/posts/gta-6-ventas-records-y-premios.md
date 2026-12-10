@@ -2,6 +2,7 @@
 title: "Ventas de GTA 6: copias vendidas, récords y premios, con los datos oficiales"
 description: "Cuántas copias ha vendido GTA 6 en el mundo y en España, qué es oficial y qué es estimación, sus récords en Twitch, sus nominaciones en los TGA y los productos oficiales."
 date: 2026-12-06T10:00:00+01:00
+updated: 2026-12-10T16:00:00+01:00
 category: guias
 pilar: true
 tags: [ventas, records, the-game-awards, rockstar, take-two]
@@ -9,6 +10,10 @@ image: /img/oficial/grotti-cheetah-2.webp
 imageAlt: "Grotti Cheetah del 95 (edición Ultimate), imagen oficial de GTA 6"
 imageCredit: "Rockstar Games"
 sources:
+  - name: "Chollo Consolas: stock de PS5 en ocho tiendas, al día (10/12/2026)"
+    url: "https://cholloconsolas.es/precio/ps5-stock.html"
+  - name: "Chollo Consolas: cuándo reponen la PS5, cada vuelta con hora y tienda (actualizado el 10/12/2026)"
+    url: "https://cholloconsolas.es/blog/cuando-reponen-la-ps5-ha-vuelto-16-veces-en-5-dias-a-que-hora-y-donde.html"
   - name: "Vandal: Rockstar anuncia las ventas de GTA 6, el mayor estreno de la historia del entretenimiento"
     url: "https://vandal.elespanol.com/noticia/2026324039/rockstar-anuncia-las-ventas-de-gta-6-es-el-mayor-estreno-de-la-historia-del-entretenimiento/"
   - name: "Insider Gaming: Sony cuenta casi 40 millones de jugadores de GTA 6 en PS5"
@@ -113,7 +118,7 @@ Con sus 3.790 millones, Rockstar asegura que GTA 6 supera a *Vengadores: Endgame
 
 - **Call of Duty** perdió un 42 % de jugadores diarios el fin de semana del estreno, de 7,6 a 4,4 millones, según Alinea Analytics. Es una estimación, no un dato de Activision.
 - **Los GTA antiguos** batieron sus récords en Steam: GTA 4 llegó a 14.457 jugadores a la vez, según SteamDB. En móviles, las descargas de juegos de GTA pasaron de 590.000 a 2,3 millones en una semana, según AppMagic.
-- **Las PS5 se agotaron en España:** ninguna de las ocho grandes cadenas que sigue Chollo Consolas tenía PS5 ni PS5 Pro tras el estreno, coincidiendo con el Black Friday. Si aún no tienes consola, mira [qué consola comprar para GTA 6](/noticias/gta-6-que-consola-comprar-y-por-que-no-hay-ofertas/).
+- **Las PS5 siguen agotadas en España:** ninguna de las ocho grandes cadenas que sigue [Chollo Consolas](https://cholloconsolas.es/precio/ps5-stock.html) tenía PS5 ni PS5 Pro tras el estreno, coincidiendo con el Black Friday, y el 10 de diciembre seguían sin ninguna, ni la Digital, ni la de lector, ni la Pro. Desde el 29 de noviembre ha vuelto 19 veces, casi siempre durante unos minutos: la última, el lunes 7 en GAME, como mucho dos minutos. Si aún no tienes consola, mira [qué consola comprar para GTA 6](/noticias/gta-6-que-consola-comprar-y-por-que-no-hay-ofertas/).
 - **El primer Platino:** lo consiguió Danpool85 en PS5 a los pocos días, según PSNProfiles, con la ventaja de haber tenido el juego antes del lanzamiento. Si vas a por él, tienes la [lista de trofeos y logros](/guias/gta-6-trofeos-logros/).
 
 ## GTA 6 en The Game Awards 2026
