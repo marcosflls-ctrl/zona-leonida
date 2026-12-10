@@ -2,13 +2,15 @@
 title: "Secretos y easter eggs de GTA 6: lo que han descubierto los jugadores"
 description: "Bigfoot, el piso de Dexter, el huevo de la torre de radio, ovnis y guiños a GTA 5 y Red Dead: los secretos de GTA 6 que ya han encontrado los jugadores."
 date: 2026-11-19T14:30:00+01:00
-updated: 2026-12-05T19:02:38+00:00
+updated: 2026-12-10T22:02:57+00:00
 category: descubrimientos
 tags: [secretos, easter-eggs, descubrimientos]
 image: /img/oficial/monte-kalaga-1.webp
 imageAlt: "Parque nacional del monte Kalaga, imagen oficial de GTA 6"
 imageCredit: "Rockstar Games"
 sources:
+  - name: "YouTube: Criatura de sombra en el faro de Leonida (reto Break the Fourth Wall)"
+    url: "https://www.youtube.com/watch?v=va6UREd1WWA"
   - name: "YouTube: Encuentro aleatorio: rescatar a un grupo de furries de la policía"
     url: "https://www.youtube.com/watch?v=KemsW4_lzDs"
   - name: "YouTube: Capri: la policía reacciona a los artistas callejeros"
@@ -44,6 +46,20 @@ sources:
 GTA 6 lleva unas horas en la calle y los jugadores ya están encontrando secretos por todo Leonida: criaturas míticas, guiños a otros juegos de Rockstar y escenas que solo salen si haces algo raro. Estos son los que ya están comprobados.
 
 ## Últimos descubrimientos
+
+### Criatura de sombra en el faro de Leonida (reto Break the Fourth Wall)
+
+En el faro de la bahía de Leonida hay una escena oculta relacionada con *Tenebrae Lux*, el juego de consola que aparece dentro de GTA VI. Para activarla:
+
+1. Termina *Tenebrae Lux* y mira los créditos hasta el final. Vale cualquiera de los dos finales.
+2. Ve al faro de la bahía de Leonida entre las 0:00 y las 4:00.
+3. Necesitas una noche lluviosa. Con tiempo soleado no aparece.
+4. Sube por la escalera hasta lo alto para desbloquear el reto «Break the Fourth Wall».
+5. Baja y aléjate de la torre. Verás a la criatura de sombra atrapada dentro, observándote mientras te vas.
+
+<figure class="yt-guia" data-id="va6UREd1WWA" data-autor="GTA Series Videos"></figure>
+
+*Descubierto por GTA Series Videos en [YouTube](https://www.youtube.com/watch?v=va6UREd1WWA) · 10 de diciembre · ⚠️ Sin comprobar*
 
 ### Encuentro aleatorio: rescatar a un grupo de furries de la policía
 
