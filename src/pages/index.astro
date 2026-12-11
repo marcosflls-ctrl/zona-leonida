@@ -1,7 +1,6 @@
 ---
 import { srcset } from '../lib/img';
 import Base from '../layouts/Base.astro';
-import Countdown from '../components/Countdown.astro';
 import PostCard from '../components/PostCard.astro';
 import AdSlot from '../components/AdSlot.astro';
 import { SITE, CATEGORIES } from '../config';
@@ -45,7 +44,6 @@ const jsonLd = [
     <img src="/img/marca/banner.webp" srcset="/img/marca/banner-1000.webp 1000w, /img/marca/banner.webp 2000w" sizes="(max-width: 1120px) 100vw, 1088px"
       alt="Cartel de neón de Zona Leonida en una calle mojada de noche: noticias, guías y trucos" width="2000" height="661" fetchpriority="high" />
   </picture>
-  <Countdown />
 
   {pilares.length > 0 && (
     <section class="esencial" aria-labelledby="h-esencial">

@@ -43,7 +43,7 @@ El precio en cada país está en [GTA 6 en España y Latinoamérica](/guias/gta-
 
 ## Si todavía no te deja jugar
 
-- **¿No lo has descargado?** Son hasta 212 GB. Mira [cómo descargarlo](/guias/gta-6-precarga-como-descargar/) y calcula [cuánto tardará con tu conexión](/guias/te-cabe-gta-6/).
+- **¿No lo has descargado?** Son hasta 212 GB. Mira [cómo descargarlo](/guias/gta-6-cuanto-ocupa/) y calcula [cuánto tardará con tu conexión](/guias/te-cabe-gta-6/).
 - **¿Lo tienes descargado y no arranca?** Comprueba que la consola ha instalado la última actualización del juego y reiníciala.
 - **¿Fallan los servidores?** En las primeras horas de un lanzamiento así es habitual. Rockstar publica el estado de sus servicios en [su página de soporte](https://support.rockstargames.com/servicestatus).
 
@@ -78,6 +78,6 @@ Iremos ampliando todas estas guías con lo que descubran los jugadores.
 
 ## Sin spoilers, por favor
 
-Durante los primeros días, internet se va a llenar de spoilers. Te explicamos cómo silenciarlos en X en [qué hacer antes del lanzamiento](/guias/gta-6-checklist-lanzamiento/). En Zona Leonida no destripamos la historia.
+Durante los primeros días, internet se va a llenar de spoilers. Te explicamos cómo evitarlos en [filtraciones de GTA 6 y cómo evitar spoilers](/guias/gta-6-filtraciones-cyberleek-que-ha-pasado/). En Zona Leonida no destripamos la historia.
 
 Comparte tus primeras horas con nosotros en [Telegram](https://t.me/zonaleonida) y mándanos tus mejores capturas desde [esta página](/envia-tu-captura/).

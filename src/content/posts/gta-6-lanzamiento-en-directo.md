@@ -148,7 +148,7 @@ Un caza militar se puede conseguir en la **Mile Zero Air Station**, en el sur de
 
 Si vas a jugar esta noche en España, comprueba esto antes de medianoche para no perder tiempo:
 
-1. **Que la precarga está completa.** En la ficha del juego no debe quedar nada descargando. Si aún no lo tienes, mira [cuánto ocupa](/guias/gta-6-cuanto-ocupa/) y [cómo funciona la precarga](/guias/gta-6-precarga-como-descargar/).
+1. **Que la precarga está completa.** En la ficha del juego no debe quedar nada descargando. Si aún no lo tienes, mira [cuánto ocupa y cómo descargarlo](/guias/gta-6-cuanto-ocupa/).
 2. **Las dos actualizaciones del juego**, la 1.002.000 y la 1.002.001. Más arriba tienes cuánto ocupa cada una.
 3. **En PS5, la versión 14.23.00 del sistema.** Ve a Ajustes › Sistema › Software del sistema.
 4. **La región de tu consola**, si probaste el truco de Nueva Zelanda: vuelve a ponerla en España.
@@ -210,7 +210,7 @@ YouTube emitirá un directo de 24 horas con 31 creadores. Empieza a las **05:00 
 
 ## Si algo falla
 
-Tienes todos los fallos conocidos y sus soluciones en [GTA 6 no funciona: problemas, errores y cómo solucionarlos](/guias/gta-6-problemas-errores/). Si aún no lo has descargado, mira [cómo funciona la precarga](/guias/gta-6-precarga-como-descargar/) y [cuánto ocupa](/guias/gta-6-cuanto-ocupa/).
+Tienes todos los fallos conocidos y sus soluciones en [GTA 6 no funciona: problemas, errores y cómo solucionarlos](/guias/gta-6-problemas-errores/). Si aún no lo has descargado, mira [cuánto ocupa y cómo descargarlo](/guias/gta-6-cuanto-ocupa/).
 
 ## Para tus primeras horas
 

@@ -62,7 +62,7 @@ No hay datos de cuántas copias están afectadas, y Rockstar no ha confirmado un
 - **Pausa y reanuda** la descarga antes de cancelarla: si la cancelas, se borra lo descargado.
 - Reinicia la consola si sigue parada.
 
-Lo explicamos paso a paso en [precarga de GTA 6](/guias/gta-6-precarga-como-descargar/).
+Lo explicamos paso a paso en [cuánto ocupa GTA 6 y cómo descargarlo](/guias/gta-6-cuanto-ocupa/).
 
 ## El juego no se desbloquea a la hora
 

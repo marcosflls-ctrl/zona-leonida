@@ -17,7 +17,7 @@ const CONSOLAS = [
   { id: 'xss', nombre: 'Xbox Series S (512 GB)', util: 364 },
 ];
 const title = '¿Te cabe GTA 6? Espacio y tiempo de descarga en PS5 y Xbox';
-const description = 'GTA 6 pide hasta 212 GB. Pon el espacio libre de tu consola y tu velocidad de internet y te decimos si te cabe y cuánto tardará la precarga, que ya está abierta.';
+const description = 'GTA 6 pide hasta 212 GB. Pon el espacio libre de tu consola y tu velocidad de internet y te decimos si te cabe y cuánto tardará en descargarse.';
 const url = `${SITE.url}/guias/te-cabe-gta-6/`;
 const jsonLd = [
   { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
@@ -35,7 +35,7 @@ const compras = [
   <nav class="breadcrumbs"><a href="/">Inicio</a> › <a href="/guias/">Guías</a></nav>
   <article class="herramienta">
     <h1>¿Te cabe GTA 6?</h1>
-    <p class="lead">GTA 6 pide <strong>hasta 212 GB</strong>, y la <a href="/guias/gta-6-precarga-como-descargar/">precarga ya está abierta desde el 10 de noviembre</a>. Dinos qué consola tienes, cuánto espacio libre te marca y qué internet tienes, y te decimos si te cabe y cuánto tardará en descargarse.</p>
+    <p class="lead">GTA 6 pide <strong>hasta 212 GB</strong>, y puedes ver <a href="/guias/gta-6-cuanto-ocupa/">cuánto ocupa en cada consola y cómo descargarlo</a>. Dinos qué consola tienes, cuánto espacio libre te marca y qué internet tienes, y te decimos si te cabe y cuánto tardará en descargarse.</p>
 
     <form id="cabe" class="formulario" onsubmit="return false">
       <label><span>Tu consola</span>
@@ -73,7 +73,7 @@ const compras = [
         <li><strong>Usa un disco USB para los juegos de PS4 o los que no juegas.</strong> En PS5 puedes guardar ahí juegos de PS5, aunque para jugarlos hay que devolverlos al almacenamiento interno, y mover un juego es mucho más rápido que descargarlo.</li>
         <li><strong>Amplía el almacenamiento si siempre vas justo.</strong> En PS5, con un SSD M.2 compatible que se instala dentro de la consola; en Xbox Series, con la tarjeta de expansión oficial.</li>
       </ol>
-      <p>Cuando lo tengas, repasa la <a href="/guias/gta-6-checklist-lanzamiento/">lista de lo que hay que preparar para el día 19</a> y <a href="/guias/gta-6-precio-latinoamerica/">cuánto cuesta en tu país</a>.</p>
+      <p>Cuando lo tengas, lee los <a href="/guias/gta-6-consejos-primeras-horas/">consejos para tus primeras horas</a> y <a href="/guias/gta-6-precio-latinoamerica/">cuánto cuesta en tu país</a>.</p>
     </div>
 
     <Compras items={compras} />

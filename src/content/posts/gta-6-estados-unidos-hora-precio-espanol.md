@@ -90,7 +90,7 @@ El español de México usa el vocabulario de Latinoamérica («carro», «celula
 3. **Deja espacio libre de sobra:** te contamos cuánto en [cuánto ocupa GTA 6](/guias/gta-6-cuanto-ocupa/).
 4. **Deja la consola en reposo con conexión** la noche del 18, para que baje sola el parche del primer día.
 
-Tienes la lista completa en [qué hacer antes de que salga GTA 6](/guias/gta-6-checklist-lanzamiento/).
+Cuando empieces, lee nuestros [consejos para tus primeras horas](/guias/gta-6-consejos-primeras-horas/).
 
 ## Preguntas frecuentes
 

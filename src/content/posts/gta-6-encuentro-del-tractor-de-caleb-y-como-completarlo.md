@@ -19,7 +19,7 @@ Mientras conduces por la autopista, puedes toparte con un tractor que va de lado
 
 El encuentro aparece en una autopista, en el trayecto del motel hacia Frogswater. Según Insider Gaming, ocurre durante el **capítulo 2**. El tractor circula de forma errática y provoca un atasco. Lo conduce Caleb, un NPC que va muy bebido.
 
-Para activarlo, acércate al tractor y **mantén pulsado arriba en la cruceta** (D-Pad). Con ese gesto provocas o interrogas a Caleb. Si te interesa saber qué otros gestos hay, repasa nuestra lista de [controles secretos que el juego no te explica](/guias/gta-6-23-controles-secretos-que-el-juego-no-te-explica/). Para situarte en el mapa, tienes el [mapa de Leonida](/guias/gta-6-mapa-leonida/).
+Para activarlo, acércate al tractor y **mantén pulsado arriba en la cruceta** (D-Pad). Con ese gesto provocas o interrogas a Caleb. Si te interesa saber qué otros gestos hay, repasa nuestra lista de [controles ocultos que el juego no explica](/guias/gta-6-controles-ocultos-que-el-juego-no-explica/). Para situarte en el mapa, tienes el [mapa de Leonida](/guias/gta-6-mapa-leonida/).
 
 ## Paso a paso: cómo completar Tractor Revenge
 

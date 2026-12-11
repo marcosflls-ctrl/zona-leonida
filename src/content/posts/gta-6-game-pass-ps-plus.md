@@ -27,7 +27,7 @@ sources:
     url: "https://news.xbox.com/en-us/2026/11/23/grand-theft-auto-vi-xbox-cloud-and-remote-play/"
 ---
 
-**No: GTA 6 no estará en Game Pass ni en PS Plus cuando salga.** Ni Rockstar ni Microsoft ni Sony lo han anunciado, y Take-Two, la empresa propietaria de Rockstar, lleva años diciendo que sus grandes lanzamientos no van a las suscripciones desde el primer día. Para jugar el 19 de noviembre habrá que **comprarlo**, y ya se puede [precargar](/guias/gta-6-precarga-como-descargar/).
+**No: GTA 6 no estará en Game Pass ni en PS Plus cuando salga.** Ni Rockstar ni Microsoft ni Sony lo han anunciado, y Take-Two, la empresa propietaria de Rockstar, lleva años diciendo que sus grandes lanzamientos no van a las suscripciones desde el primer día. Para jugar el 19 de noviembre habrá que **comprarlo**, y ya se puede [descargar](/guias/gta-6-cuanto-ocupa/).
 
 ## ¿Por qué no entra en las suscripciones?
 

@@ -1,7 +1,8 @@
 ---
-title: "GTA 6: cómo robar cajeros y conseguir el cabrestante"
-description: "Roba cajeros en GTA 6 desde mitad del capítulo 3: necesitas el inhibidor de tinta, un vehículo con cabrestante y saber cuándo romper los cartuchos."
+title: "GTA 6: cómo robar cajeros automáticos con cabrestante o grúa"
+description: "Cómo robar cajeros en GTA 6: con grúa desde el principio o con cabrestante e inhibidor desde el capítulo 3, dónde hay una grúa y cómo no perder el botín."
 date: 2026-11-26T13:02:16+00:00
+updated: 2026-12-11T15:30:00+01:00
 category: guias
 tags: [gta-6, cajeros, cabrestante, ganar-dinero, guia]
 rumor: false
@@ -11,6 +12,8 @@ imageCredit: "Rockstar Games"
 sources:
   - name: "GamesRadar: How to steal GTA 6 ATMs and get a winched vehicle"
     url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-steal-atm-winch/"
+  - name: "Insider Gaming: How to Steal an ATM With Tow Trucks in GTA 6"
+    url: "https://insider-gaming.com/how-to-steal-an-atm-with-tow-trucks-in-gta-6/"
 ---
 
 Arrancar un cajero de la pared con un vehículo es una de las formas de ganar dinero rápido en GTA 6, según explica la guía de GamesRadar. Puedes hacerlo a partir de la mitad del capítulo 3, pero el trabajo tiene sus trucos. Necesitas un vehículo con cabrestante y, sobre todo, el inhibidor de bolsas de tinta (Dye Pack Jammer).
@@ -37,6 +40,19 @@ Si has completado las misiones secundarias de Yasmani's Jewelery, él te marca t
 6. **Desengancha el cajero.** GamesRadar recomienda hacerlo con la flecha derecha de la cruceta en cuanto salgan los cartuchos, para escapar con más facilidad.
 7. **Rompe los cartuchos.** Bájate del vehículo. Aparecen en tu minimapa con símbolos de dólar, así que mira el mapa para saber dónde han caído. Golpéalos cuerpo a cuerpo con **X o Cuadrado** para sacar el dinero. También puedes dispararles, pero llamarás más la atención.
 8. **Recoge los billetes marcados y huye.** Después puedes llevarlos al punto de compra de mercancía robada (fence) más cercano para deshacerte del dinero "caliente". También puedes ir directo a otro cajero y repetir.
+
+## Antes del capítulo 3: con una grúa
+
+Si no quieres esperar, puedes robar cajeros desde el principio con una **grúa**, según Insider Gaming. Hay una en los Cayos, en la manzana siguiente a la tienda **Nifty Threads Island Wear**. Se engancha igual: marcha atrás hasta el cajero y acelera.
+
+La diferencia está en cómo lo abres. Sin las herramientas y el inhibidor del capítulo 3, tienes dos opciones:
+
+| Si estás... | Cómo abres el cajero |
+|---|---|
+| Antes del capítulo 3 | Una granada junto a él, o golpeándolo mientras lo arrastras hasta que suelte el dinero |
+| En el capítulo 3 o después | Con el inhibidor de tinta, rompiendo los cartuchos como se explica arriba |
+
+Antes del capítulo 3 es fácil que la tinta estropee el botín, así que cuenta con perder parte del dinero. Mientras lo arrastras, el cajero puede usarse como una bola de demolición, pero cuanto más lo golpeas, más arriesgas el dinero.
 
 ## Dónde conseguir un cabrestante
 

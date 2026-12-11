@@ -3,7 +3,7 @@ title: "How to download GTA 6 on PS5 and Xbox now that it's out (preload is over
 description: "GTA 6 is out, so the preload is over: you download and play. Step by step on PS5 and Xbox Series X|S, 212 GB plus updates, boxed copies and download errors."
 date: 2026-11-12T00:30:00+01:00
 updated: 2026-11-20T10:30:00+01:00
-es: /guias/gta-6-precarga-como-descargar/
+es: /guias/gta-6-cuanto-ocupa/
 orden: 2
 image: /img/oficial/vice-city-10.webp
 imageAlt: "Vice City, official GTA VI image"

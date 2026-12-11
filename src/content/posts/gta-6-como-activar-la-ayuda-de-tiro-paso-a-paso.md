@@ -59,4 +59,4 @@ La guía original no recomienda una configuración concreta, pero la lógica de 
 
 El texto fuente menciona también a los jugadores de teclado y ratón como quienes más pueden notar la diferencia, aunque no entra en detalles de ese tipo de control.
 
-Para seguir ajustando tu forma de jugar, consulta nuestra guía de [26 acciones y controles que el juego no explica](/guias/gta-6-26-acciones-y-controles-que-el-juego-no-explica/). Si quieres un repaso a las mecánicas confirmadas, tienes [todo lo que sabemos de la jugabilidad](/guias/gta-6-jugabilidad-todo-lo-confirmado/).
+Para seguir ajustando tu forma de jugar, consulta nuestra guía de [controles ocultos que el juego no explica](/guias/gta-6-controles-ocultos-que-el-juego-no-explica/). Si quieres un repaso a las mecánicas confirmadas, tienes [todo lo que sabemos de la jugabilidad](/guias/gta-6-jugabilidad-todo-lo-confirmado/).

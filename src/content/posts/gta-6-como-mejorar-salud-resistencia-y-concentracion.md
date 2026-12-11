@@ -61,7 +61,7 @@ A diferencia de los otros dos atributos, aquí no hay pesas ni cardio. Se entren
 - Salir a pescar.
 - Jugar al baloncesto.
 
-La vía más rápida, según 3DJuegos, es el campo de tiro. Además, sus desafíos te sirven si buscas el 100 %: en nuestra lista de [los 80 desafíos](/guias/gta-6-los-80-desafios-y-cuales-necesitas-para-el-100/) puedes ver cuáles necesitas.
+La vía más rápida, según 3DJuegos, es el campo de tiro. Además, sus desafíos te sirven si buscas el 100 %: en nuestra lista de [los 80 desafíos](/guias/gta-6-los-80-desafios-para-el-platino-y-los-trucos/) puedes ver cuáles necesitas.
 
 ## ¿Y las mejoras temporales?
 

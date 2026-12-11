@@ -31,7 +31,7 @@ Sumando los tres, son 5.250 $ por localización, frente a los 250 $ de la entrad
 
 Solo el primer circuito de cada localización está disponible desde el principio. Los otros dos aparecen con un candado. Para abrirlos, debes batir el tiempo objetivo en el primero y en el segundo.
 
-El tercero es distinto: para que cuente de cara al trofeo basta con cruzar la meta, aunque no llegues dentro del tiempo. Eso sí, el trofeo de platino exige completar las 42 carreras. Si quieres ver cómo encaja esto con el resto de retos, repasa nuestra guía de [los 80 desafíos y cuáles necesitas para el 100 %](/guias/gta-6-los-80-desafios-y-cuales-necesitas-para-el-100/).
+El tercero es distinto: para que cuente de cara al trofeo basta con cruzar la meta, aunque no llegues dentro del tiempo. Eso sí, el trofeo de platino exige completar las 42 carreras. Si quieres ver cómo encaja esto con el resto de retos, repasa nuestra guía de [los 80 desafíos y cuáles necesitas para el 100 %](/guias/gta-6-los-80-desafios-para-el-platino-y-los-trucos/).
 
 ## Ajustes y consejos para batir los tiempos
 

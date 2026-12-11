@@ -63,7 +63,7 @@ Puedes robar en solitario o en pareja, tanto una tienda de barrio como un banco.
 - **El botín:** cada personaje solo puede llevar dos bolsas con lo robado a la vez, pero puedes lanzarle bolsas a tu compañero para que cargue con ellas.
 - **Amenazas:** si apuntas directamente a guardias o cajeros, tu compañero te respalda y también los encañona mientras te mueves por el edificio.
 
-Si quieres sacarle partido económico a todo esto, echa un vistazo a nuestra guía de [cómo ganar dinero rápido con robos y coches](/guias/gta-6-como-ganar-dinero-rapido-con-robos-y-coches/).
+Si quieres sacarle partido económico a todo esto, echa un vistazo a nuestra guía de [cómo ganar dinero rápido con robos y coches](/guias/gta-6-como-ganar-dinero/).
 
 ## Cómo separarte de tu compañero
 
