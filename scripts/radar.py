@@ -396,7 +396,8 @@ Cuenta como repetición aunque el título sea distinto: el mismo informe, entrev
 otro medio (por ejemplo, el mismo reportaje de Bloomberg o las mismas declaraciones de un directivo), o un \
 detalle secundario de una noticia ya publicada. Revisa sobre todo los primeros de la lista, que son los más recientes.
 - APORTA ALGO PROPIO (obligatorio): no te limites a resumir la fuente. El artículo debe responder también a "¿y esto qué significa para mí como jugador?" con al menos una de estas aportaciones, siempre sin inventar: (a) relacionarlo con lo que ya está confirmado y enlazar la guía o el artículo nuestro que lo amplía; (b) explicar qué cambia respecto a GTA 5, RDR 2 u otra entrega, solo si la fuente o nuestros artículos lo permiten; (c) dejar claro qué ha confirmado Rockstar y qué no; (d) una tabla o lista que ordene la información mejor que el original. Si la noticia es tan menor que solo podrías resumirla (una opinión, una anécdota, otro medio que comenta o analiza algo que ya hemos publicado), descártala con {"skip": true, "reason": "sin valor propio: ..."}.
-- SOLO LO IMPORTANTE (máximo dos noticias al día en toda la web): la web se valora por su contenido propio, y AdSense ya la rechazó por «contenido de poco valor» cuando publicaba muchas noticias pequeñas. Publica solo novedades oficiales de Rockstar o Take-Two (anuncios, parches, contenido nuevo, fechas) y datos nuevos muy importantes con fuente sólida (ventas oficiales, un problema que afecta a muchos jugadores). Descarta con {"skip": true, "reason": "menor: ..."} todo lo demás: cifras de audiencia o de tráfico, estimaciones de analistas, rumores, campañas de marketing, productos y ofertas relacionados, declaraciones sin novedad, encuestas y estudios, anécdotas, opiniones de otros medios, memes y creaciones de fans, y los detalles de jugabilidad (esos datos se añaden a la guía correspondiente, no van en una noticia).
+- SOLO LO IMPORTANTE (máximo dos noticias al día en toda la web): la web se valora por su contenido propio, y AdSense ya la rechazó por «contenido de poco valor» cuando publicaba muchas noticias pequeñas. Publica solo novedades oficiales de Rockstar o Take-Two (anuncios, parches, contenido nuevo, fechas) y datos nuevos muy importantes con fuente sólida (ventas oficiales, un problema que afecta a muchos jugadores). Descarta con {"skip": true, "reason": "menor: ..."} todo lo demás: cifras de audiencia o de tráfico, estimaciones de analistas, rumores, campañas de marketing, productos y ofertas relacionados, declaraciones sin novedad, encuestas y estudios, anécdotas, opiniones de otros medios, memes y creaciones de fans, y los detalles de jugabilidad.
+- GUÍAS, TRUCOS Y DESCUBRIMIENTOS NO SON ARTÍCULOS NUEVOS: la web ya tiene una guía para cada tema (dinero, coches, controles, misiones, trofeos, desafíos, policía, armas, mapa, secretos, problemas técnicos…) y las páginas sueltas sobre lo mismo compiten entre sí en Google. Si la fuente es una guía, un truco, la ubicación de algo, cómo superar una misión o un detalle de jugabilidad del juego ya publicado, NO escribas un artículo: responde {"skip": true, "guia": true, "reason": "para la guía de ..."} y el robot lo añadirá a la guía que corresponda. Escribe artículo solo para NOTICIAS (category "noticias").
 - Si la fuente NO trata realmente de GTA VI, o es un refrito sin novedad, o es solo una opinión, responde {"skip": true, "reason": "..."}.
 
 LONGITUD Y ESTRUCTURA: la longitud la marca lo que hay que contar, no una cifra fija. Nunca rellenes ni repitas \
@@ -496,12 +497,34 @@ def write_article(item: dict, source_text: str, posts: list[dict]) -> dict | Non
         print("  ! respuesta no válida de la IA, se omite")
         return None
     if data.get("skip"):
+        if data.get("guia"):
+            print(f"  → para una guía: {data.get('reason', '')}")
+            return {"_guia": True}
         print(f"  – descartada: {data.get('reason', '')}")
         return None
     if data.get("category") not in CATEGORIES or not data.get("title") or not data.get("body"):
         print("  ! faltan campos, se omite")
         return None
     return data
+
+
+def ampliar_guia(item: dict, text: str, html: str) -> Path | None:
+    """Añade lo que trae la fuente a la guía existente que mejor encaje (sección «Últimos descubrimientos»)."""
+    videos = re.findall(r"(?:youtube\.com/(?:watch\?v=|shorts/|embed/)|youtu\.be/)([\w-]{11})", html or "")
+    it = {"fuente": item["source"], "title": item["title"], "url": item["url"], "texto": text[:4000],
+          "autor": item["source"], "videos": list(dict.fromkeys(videos))[:3]}
+    try:
+        refresh_github_identity()
+        data = comunidad.redactar(get_client(), os.environ.get("MODELO_COMUNIDAD", "claude-haiku-5-5"), it)
+    except Exception as e:  # noqa: BLE001
+        print(f"  ! no se pudo añadir a una guía: {type(e).__name__}: {str(e)[:200]}")
+        return None
+    if not data:
+        return None
+    p = comunidad.aplicar(data, it)
+    if p:
+        print(f"  ✓ añadido a la guía {p.name}")
+    return p
 
 
 def yaml_str(s: str) -> str:
@@ -740,6 +763,8 @@ def main() -> int:
             state["titles"].append(norm_title(c["title"]))
 
     written = []
+    ampliadas = []  # guías existentes a las que se ha añadido lo que traía la fuente
+    max_ampliar = int(os.environ.get("MAX_AMPLIAR", "3"))
     errors = 0
     intentos = 0
     cupo = MAX_PER_RUN
@@ -780,6 +805,17 @@ def main() -> int:
                 print("  ! dos errores seguidos, se detiene esta ejecución")
                 break
             continue
+        # Una guía o un truco no se publica como página nueva: se añade a la guía que ya existe
+        # (las páginas sueltas sobre lo mismo competían entre sí en Google). Al indicar un enlace a mano,
+        # en cambio, se respeta lo que decida la IA.
+        if data and not url_forzada and (data.get("_guia") or data.get("category") != "noticias"):
+            if len(ampliadas) < max_ampliar:
+                p = ampliar_guia(item, text, html)
+                if p:
+                    ampliadas.append(p)
+            continue
+        if data and data.get("_guia"):
+            continue
         if data:
             p = save_post(data, item, html)
             written.append(p)
@@ -810,6 +846,7 @@ def main() -> int:
         except Exception as e:  # noqa: BLE001
             print(f"  ! guías del lanzamiento: {type(e).__name__}: {str(e)[:200]}")
 
+    guias = ampliadas + guias
     save_state(state)
     summary = "\n".join(f"- {p.stem}" for p in written)
     print(f"\nArtículos nuevos: {len(written)}\n{summary}")
