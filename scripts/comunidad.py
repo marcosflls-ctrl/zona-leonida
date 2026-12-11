@@ -33,6 +33,12 @@ GUIAS = {
     "gta-6-trofeos-logros": "trofeos y logros: cómo conseguirlos",
     "gta-6-controles-ps5-xbox": "controles, ajustes y opciones recomendadas",
     "gta-6-mapa-leonida": "lugares y ubicaciones del mapa de Leonida, zonas, interiores",
+    "gta-6-controles-ocultos-que-el-juego-no-explica": "acciones y controles ocultos o poco conocidos (combinaciones de botones que el juego no explica)",
+    "gta-6-los-80-desafios-para-el-platino-y-los-trucos": "desafíos del índice de progreso y el 100 %",
+    "gta-6-como-funciona-la-policia-y-perder-las-estrellas": "policía, nivel de búsqueda, estrellas y cómo escapar",
+    "gta-6-consejos-primeras-horas": "consejos generales para empezar, ajustes y errores típicos de las primeras horas",
+    "gta-6-problemas-errores": "fallos técnicos, bugs, errores de PS5 o Xbox y sus soluciones, parches",
+    "gta-6-las-66-armas-basicas-y-donde-conseguirlas": "armas: dónde conseguirlas, mejoras y armas especiales",
 }
 SECCION = "## Últimos descubrimientos"
 DIRECTO = POSTS / "gta-6-lanzamiento-en-directo.md"

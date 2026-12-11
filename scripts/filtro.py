@@ -24,6 +24,8 @@ Tu trabajo es ahorrar: quita las candidatas que, según las normas, el redactor 
 solo por el título (fuera de tema, menores, opinión, promocionales, o la misma noticia que un artículo ya \
 publicado o que otra candidata de la lista).
 
+- NO quites las guías, trucos, ubicaciones o descubrimientos del juego ya publicado: el redactor no las \
+publica como artículo, pero las añade a la guía que corresponde de la web.
 - ANTE LA DUDA, DÉJALA PASAR: el redactor leerá el texto completo y decidirá. Solo quitas lo evidente.
 - Si dos candidatas son la misma noticia contada por medios distintos, deja pasar solo la de la fuente \
 más oficial o completa.
