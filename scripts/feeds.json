@@ -35,10 +35,6 @@
       "url": "https://www.gamesradar.com/feeds/all/"
     },
     {
-      "name": "Reddit r/GTA6",
-      "url": "https://www.reddit.com/r/GTA6/top/.rss?t=day"
-    },
-    {
       "name": "PlayStation Blog España",
       "url": "https://blog.es.playstation.com/feed/",
       "oficial": true,
@@ -154,8 +150,14 @@
     ],
     "feeds": [
       {
-        "name": "Reddit r/GTA6 (nuevo)",
-        "url": "https://www.reddit.com/r/GTA6/new/.rss?limit=100"
+        "name": "GTA BOOM (guías y descubrimientos)",
+        "url": "https://www.gtaboom.com/feed",
+        "solo_juego": true
+      },
+      {
+        "name": "PlayDay (guías)",
+        "url": "https://playday.one/feed/",
+        "solo_juego": true
       },
       {
         "name": "YouTube: GTA Series Videos",
@@ -271,8 +273,24 @@
         "name": "YouTube: Vanoss",
         "youtube": "@VanossGaming",
         "solo_juego": true
+      },
+      {
+        "name": "YouTube: dkdynamite",
+        "youtube": "@dkdynamite",
+        "solo_juego": true
+      },
+      {
+        "name": "YouTube: ZacCoxTV",
+        "youtube": "@ZacCoxTV",
+        "solo_juego": true
+      },
+      {
+        "name": "YouTube: Hakiii",
+        "youtube": "@Hakiii",
+        "solo_juego": true
       }
-    ]
+    ],
+    "_nota_reddit": "Reddit quitado en diciembre de 2026: desde noviembre de 2025 su API exige aprobación manual (Responsible Builder Policy) y no deja leer sin clave, así que siempre devolvía 0 entradas y gastaba minutos en reintentos. Los hallazgos de Reddit se añaden a mano."
   },
   "_nota_fuentes": "El 18/10/2026 se añaden fuentes primarias y medios de mucho tráfico, probados con «Probar fuentes». «arranque»: la primera vez solo se apuntan sus entradas actuales, para no escribir sobre noticias antiguas.",
   "lanzamiento": {
