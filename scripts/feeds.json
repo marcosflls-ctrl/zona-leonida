@@ -150,16 +150,6 @@
     ],
     "feeds": [
       {
-        "name": "GTA BOOM (guías y descubrimientos)",
-        "url": "https://www.gtaboom.com/feed",
-        "solo_juego": true
-      },
-      {
-        "name": "PlayDay (guías)",
-        "url": "https://playday.one/feed/",
-        "solo_juego": true
-      },
-      {
         "name": "YouTube: GTA Series Videos",
         "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCuWcjpKbIDAbZfHoru1toFg",
         "solo_juego": true
@@ -290,7 +280,9 @@
         "solo_juego": true
       }
     ],
-    "_nota_reddit": "Reddit quitado en diciembre de 2026: desde noviembre de 2025 su API exige aprobación manual (Responsible Builder Policy) y no deja leer sin clave, así que siempre devolvía 0 entradas y gastaba minutos en reintentos. Los hallazgos de Reddit se añaden a mano."
+    "_nota_reddit": "Reddit quitado en diciembre de 2026: desde noviembre de 2025 su API exige aprobación manual (Responsible Builder Policy) y no deja leer sin clave, así que siempre devolvía 0 entradas y gastaba minutos en reintentos. Los hallazgos de Reddit se añaden a mano.",
+    "max_dia": 3,
+    "_nota_max_dia": "Tope de entradas al día en las guías (comunidad + radar). Solo vídeos de YouTube: aportan contenido visual insertado; las webs de guías se quitaron para no reescribir el trabajo de otros."
   },
   "_nota_fuentes": "El 18/10/2026 se añaden fuentes primarias y medios de mucho tráfico, probados con «Probar fuentes». «arranque»: la primera vez solo se apuntan sus entradas actuales, para no escribir sobre noticias antiguas.",
   "lanzamiento": {
