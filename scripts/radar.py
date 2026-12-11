@@ -508,8 +508,11 @@ def write_article(item: dict, source_text: str, posts: list[dict]) -> dict | Non
     return data
 
 
-def ampliar_guia(item: dict, text: str, html: str) -> Path | None:
+def ampliar_guia(item: dict, text: str, html: str, cfg: dict, state: dict) -> Path | None:
     """Añade lo que trae la fuente a la guía existente que mejor encaje (sección «Últimos descubrimientos»)."""
+    if comunidad.cupo_hoy(cfg, state) <= 0:
+        print("  – tope diario de entradas en las guías alcanzado")
+        return None
     videos = re.findall(r"(?:youtube\.com/(?:watch\?v=|shorts/|embed/)|youtu\.be/)([\w-]{11})", html or "")
     it = {"fuente": item["source"], "title": item["title"], "url": item["url"], "texto": text[:4000],
           "autor": item["source"], "videos": list(dict.fromkeys(videos))[:3]}
@@ -523,6 +526,7 @@ def ampliar_guia(item: dict, text: str, html: str) -> Path | None:
         return None
     p = comunidad.aplicar(data, it)
     if p:
+        comunidad.contar_hoy(state)
         print(f"  ✓ añadido a la guía {p.name}")
     return p
 
@@ -810,7 +814,7 @@ def main() -> int:
         # en cambio, se respeta lo que decida la IA.
         if data and not url_forzada and (data.get("_guia") or data.get("category") != "noticias"):
             if len(ampliadas) < max_ampliar:
-                p = ampliar_guia(item, text, html)
+                p = ampliar_guia(item, text, html, cfg, state)
                 if p:
                     ampliadas.append(p)
             continue

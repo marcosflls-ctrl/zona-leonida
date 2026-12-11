@@ -349,8 +349,27 @@ def _al_directo(data: dict, item: dict, ahora: datetime | None = None) -> Path |
     return DIRECTO
 
 
+def cupo_hoy(cfg: dict, state: dict) -> int:
+    """Entradas que aún se pueden añadir hoy a las guías. Hay un tope diario (comunidad.max_dia, 3 por
+    defecto) para no llenar las guías de contenido reescrito: Google premia lo propio, no el volumen."""
+    hoy = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    c = state.get("comunidad_hoy") or {}
+    hechas = c.get("n", 0) if c.get("fecha") == hoy else 0
+    return max(0, int((cfg.get("comunidad") or {}).get("max_dia", 3)) - hechas)
+
+
+def contar_hoy(state: dict) -> None:
+    hoy = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    c = state.get("comunidad_hoy") or {}
+    state["comunidad_hoy"] = {"fecha": hoy, "n": (c.get("n", 0) if c.get("fecha") == hoy else 0) + 1}
+
+
 def run(cfg: dict, state: dict, get_client, model: str, dry_run: bool = False, maximo: int = 5) -> list[Path]:
     if not activo(cfg):
+        return []
+    maximo = min(maximo, cupo_hoy(cfg, state))
+    if maximo <= 0 and not dry_run:
+        print("Modo lanzamiento: tope diario de entradas en las guías alcanzado")
         return []
     print("Modo lanzamiento: buscando descubrimientos de la comunidad…")
     items = recoger(cfg, state)
@@ -379,5 +398,6 @@ def run(cfg: dict, state: dict, get_client, model: str, dry_run: bool = False, m
             p = aplicar(data, it)
             if p:
                 cambiados.append(p)
+                contar_hoy(state)
                 print(f"  ✓ añadido a {p.name}")
     return cambiados
