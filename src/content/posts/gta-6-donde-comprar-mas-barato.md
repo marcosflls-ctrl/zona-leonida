@@ -104,7 +104,7 @@ Recuerda que el **pack Vintage Vice City** solo venía con las compras hechas an
 ## Consejos para no pagar de más (ni llevarte un susto)
 
 1. **Reserva en una tienda que te deje cancelar.** Así puedes cambiarte si aparece una oferta mejor antes del lanzamiento.
-2. **Compra cuanto antes** si quieres [precargarlo](/guias/gta-6-checklist-lanzamiento/), que ya está abierto: con la caja, necesitas canjear el código para empezar a descargar.
+2. **Si lo compras en caja**, recuerda que no trae disco: tendrás que canjear el código y [descargarlo](/guias/gta-6-cuanto-ocupa/).
 3. **Cuidado con las tiendas de claves.** Las webs que venden códigos de terceros pueden tener precios más bajos, pero a veces son códigos de otra región que no funcionan en tu cuenta. En Argentina, por ejemplo, según MDZ, el código de la caja de PS5 solo se canjea en cuentas de la región latinoamericana.
 4. **Desconfía de los chollos imposibles.** Nadie vende GTA 6 legal a 20 €: si lo ves, es una estafa.
 5. **La Ultimate solo merece la pena si te interesa su contenido extra.** Lo analizamos en [¿merece la pena la edición Ultimate?](/guias/gta-6-merece-la-pena-edicion-ultimate/).

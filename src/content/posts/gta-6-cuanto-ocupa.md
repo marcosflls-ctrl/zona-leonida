@@ -1,8 +1,8 @@
 ---
-title: "¿Cuánto ocupa GTA 6 en PS5? Espacio libre que necesitas"
-description: "Rockstar lo confirma: la precarga de GTA 6 pide hasta 212 GB libres en PS5 y Xbox Series. Cuánto ocupa en cada consola y cómo hacer sitio."
+title: "¿Cuánto ocupa GTA 6? Espacio en PS5 y Xbox y cómo descargarlo"
+description: "GTA 6 pide hasta 212 GB libres en PS5 y Xbox Series, también con la caja física. Cuánto ocupa en cada consola, cómo descargarlo y cómo hacer sitio."
 date: 2026-10-09T12:10:00+02:00
-updated: 2026-11-10T18:00:00+01:00
+updated: 2026-12-11T15:30:00+01:00
 category: guias
 pilar: true
 orden: 3
@@ -58,9 +58,11 @@ Rockstar pide **hasta 212 GB**. Para ir sobre seguro, deja **unos 250 GB**: hay 
 
 **¿Te cabe en tu consola?** Pon el espacio libre que te marca en la calculadora [¿Te cabe GTA 6?](/guias/te-cabe-gta-6/) y te decimos cuánto tienes que liberar.
 
-## ¿Cuándo empieza la descarga?
+## Cómo descargar GTA 6
 
-La **precarga está abierta desde el 10 de noviembre de 2026**, nueve días antes del lanzamiento, para quienes lo hayan reservado. Te lo explicamos en [cómo precargar GTA 6](/guias/gta-6-precarga-como-descargar/). Recuerda que la edición física también trae un código de descarga, no un disco, así que tendrás que descargarlo igualmente.
+- **En digital:** al comprarlo en la PlayStation Store o en la Microsoft Store, la descarga empieza sola si la consola está encendida o en reposo con conexión. Si no, búscalo en tu biblioteca y pulsa «Descargar».
+- **En caja:** la edición física **no trae disco**, solo un código. Canjéalo en la tienda de tu consola (en PS5, «Canjear código» en la PlayStation Store; en Xbox, «Canjear» en la Microsoft Store) y se descargará igual que la versión digital.
+- **Parches:** después de la descarga principal, la consola baja las actualizaciones. Déjala terminar antes de abrir el juego.
 
 ## Cuánto espacio tiene tu consola
 
@@ -86,9 +88,9 @@ Lo que sí puedes hacer es **mover al USB otros juegos** que no vayas a usar eso
 
 ## Cómo preparar la consola
 
-- **Haz limpieza antes del 12 de noviembre.** Borra juegos que no uses; siempre puedes volver a descargarlos.
+- **Haz limpieza antes de comprarlo.** Borra juegos que no uses; siempre puedes volver a descargarlos.
 - **Revisa las capturas y vídeos guardados**, que ocupan más de lo que parece.
 - **Si vas justo, plantéate ampliar el almacenamiento**: en PS5 puedes instalar un SSD M.2 compatible y en Xbox Series una tarjeta de expansión oficial. Un disco externo USB sirve para guardar juegos, pero los de nueva generación necesitan el almacenamiento interno o la expansión para jugarse.
-- **Deja margen extra.** Durante la descarga y con los parches del primer día, el juego puede necesitar algo más de espacio del que ocupa al final.
+- **Deja margen extra.** Durante la descarga y con cada parche, el juego puede necesitar algo más de espacio del que ocupa al final.
 
-¿Todavía no lo has reservado? Mira el [precio y las ediciones](/guias/gta-6-precio-ediciones-reservas/).
+¿Todavía no lo tienes? Mira [cuánto cuesta en tu país](/guias/gta-6-precio-latinoamerica/). Y cuando empieces, lee los [consejos para tus primeras horas](/guias/gta-6-consejos-primeras-horas/).

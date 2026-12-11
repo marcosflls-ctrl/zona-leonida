@@ -149,4 +149,4 @@ Según Vandal, GTA 6 encabeza las nominaciones de The Game Awards 2026 con ocho 
 
 También opta a mejor dirección, mejor narrativa, mejor dirección de arte, mejor banda sonora, mejor diseño de sonido y mejor aventura de acción. Manni L. Perez está nominado a mejor actuación por GTA VI. Los premios se entregan el 10 de diciembre.
 
-Si aún no lo tienes, mira [dónde comprarlo más barato](/guias/gta-6-donde-comprar-mas-barato/) y [qué hacer antes del lanzamiento](/guias/gta-6-checklist-lanzamiento/).
+Si aún no lo tienes, mira [dónde comprarlo más barato](/guias/gta-6-donde-comprar-mas-barato/) y [los consejos para tus primeras horas](/guias/gta-6-consejos-primeras-horas/).

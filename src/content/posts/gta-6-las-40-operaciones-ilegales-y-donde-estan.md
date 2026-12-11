@@ -112,6 +112,6 @@ Es la zona con más operaciones: 17 de las 40.
 
 Con 40 operaciones sin atadura a capítulos, puedes irlas limpiando a tu ritmo y mejorar tu economía sin tocar la historia. Algunas dan variantes únicas de armas, y las de mejores pagos pueden convertirse en una fuente de dinero constante.
 
-Si quieres más ideas para ganar dinero fuera de la campaña, tenemos guías sobre [dónde robar camiones blindados](/guias/gta-6-donde-robar-camiones-blindados-a-classic-blitz-play/) y [cómo robar un cajero con una grúa](/guias/gta-6-como-robar-un-cajero-automatico-con-una-grua/).
+Si quieres más ideas para ganar dinero fuera de la campaña, tenemos guías sobre [dónde robar camiones blindados](/guias/gta-6-donde-robar-camiones-blindados-a-classic-blitz-play/) y [cómo robar un cajero con una grúa](/guias/gta-6-como-robar-cajeros-y-conseguir-el-cabrestante/).
 
 Queda mucho por completar: la fuente aún no ha registrado el botín de 28 operaciones y avisa de que irá ampliando la lista. Tampoco concreta cuál es la exclusiva de la edición Ultimate. Actualizaremos esta guía cuando haya más datos.

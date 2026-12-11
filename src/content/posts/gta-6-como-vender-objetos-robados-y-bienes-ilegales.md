@@ -48,6 +48,6 @@ Al comienzo del juego tienes que conducir hasta el punto de entrega para vender 
 
 ## Qué significa para ti
 
-Planifica tus golpes: lo que robes no se convierte en dinero al instante. Si necesitas efectivo ya, el botín no es la vía más rápida, porque el pago llega al buzón con retraso. Para combinar este método con otros, consulta nuestra guía de [cómo ganar dinero rápido con robos y coches](/guias/gta-6-como-ganar-dinero-rapido-con-robos-y-coches/) y el repaso general de [cómo ganar dinero en GTA 6](/guias/gta-6-como-ganar-dinero/).
+Planifica tus golpes: lo que robes no se convierte en dinero al instante. Si necesitas efectivo ya, el botín no es la vía más rápida, porque el pago llega al buzón con retraso. Para combinar este método con otros, consulta nuestra guía de [cómo ganar dinero rápido en GTA 6](/guias/gta-6-como-ganar-dinero/).
 
 La venta de coches es un proceso distinto, con su propia guía, y no está incluida en esta explicación. Para entender mejor el sistema económico, también tienes [cómo funciona el dinero y la app BuckMe](/guias/gta-6-como-funciona-el-dinero-y-la-app-buckme-del-movil/). La fuente no concreta cifras de pago por intermediario ni cuántos días tarda cada uno, así que esos datos conviene comprobarlos jugando.

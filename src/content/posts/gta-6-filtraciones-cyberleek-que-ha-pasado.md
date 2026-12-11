@@ -107,4 +107,4 @@ Cyberleek no se retiró del todo. El 19 de noviembre, el día del lanzamiento, a
 2. **En YouTube y TikTok,** marca «No me interesa» en los vídeos de filtraciones para que dejen de aparecer.
 3. **No abras enlaces ni descargues archivos** que prometan la versión completa o el final.
 
-El juego ya está a la venta: si aún no lo has empezado, mira los [consejos para las primeras horas](/guias/gta-6-consejos-primeras-horas/), repasa [todo lo que se vio en «Una mirada extendida»](/guias/gta-6-mirada-extendida-todo-lo-que-se-vio/) y prepara la consola con la [lista para el día de lanzamiento](/guias/gta-6-checklist-lanzamiento/). Si te preguntas por el tamaño real del juego, lo explicamos en [cuánto ocupa GTA 6](/guias/gta-6-cuanto-ocupa/).
+El juego ya está a la venta: si aún no lo has empezado, mira los [consejos para las primeras horas](/guias/gta-6-consejos-primeras-horas/), repasa [todo lo que se vio en «Una mirada extendida»](/guias/gta-6-mirada-extendida-todo-lo-que-se-vio/). Si te preguntas por el tamaño real del juego, lo explicamos en [cuánto ocupa GTA 6](/guias/gta-6-cuanto-ocupa/).

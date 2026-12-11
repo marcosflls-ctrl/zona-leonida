@@ -1,7 +1,8 @@
 ---
-title: "GTA 6: los 80 desafíos para el Platino y los trucos"
-description: "Lista de los 80 desafíos de GTA 6 en ocho categorías: qué pide cada uno, cuántos necesitas para el Platino y cómo seguir tu progreso."
+title: "Desafíos de GTA 6: los 80, y cuántos necesitas para el 100 % y el Platino"
+description: "Los 80 desafíos de GTA 6 en ocho categorías: qué pide cada uno, por qué bastan 70 para el 100 % y el Platino, dónde ver tu progreso y cuáles dejar para el final."
 date: 2026-11-22T14:03:08+00:00
+updated: 2026-12-11T15:30:00+01:00
 category: guias
 tags: [gta-6, desafios, platino, 100, guia]
 rumor: false
@@ -11,6 +12,8 @@ imageCredit: "Rockstar Games"
 sources:
   - name: "GamesRadar: GTA 6 Challenges – all 80 challenges to complete"
     url: "https://www.gamesradar.com/games/grand-theft-auto/all-gta-6-challenges/"
+  - name: "Meristation: todos los desafíos de GTA 6, lista completa y recompensas"
+    url: "https://as.com/meristation/guia_pagina/todos-los-desafios-de-gta-6-lista-completa-que-hay-que-hacer-para-completarlos-y-recompensas-f202611-n/"
 ---
 
 Los desafíos de GTA 6 son 80 y se reparten en ocho categorías: combate, crimen, exploración, forma física, compras, deportes, supervivencia y vehículos. Según recoge GamesRadar, son clave para llegar al 100 %. Necesitas completar al menos 70 para el Platino en PlayStation o los 1000 G en Xbox, y además son la vía para desbloquear todos los trucos del juego.
@@ -23,6 +26,7 @@ Los desafíos no son un extra opcional si quieres exprimir el juego:
 
 - **Trucos:** el sistema de desafíos es una de las vías para desbloquear todos los [trucos y claves de GTA 6](/trucos/gta-6-trucos-claves-ps5-xbox/).
 - **Platino / 1000 G:** hacen falta al menos 70 de los 80. Puedes dejarte hasta 10 sin completar.
+- **Recompensas:** aquí las fuentes no coinciden. Meristation dice que no dan dinero, armas ni objetos, solo avance hacia el 100 %. GamesRadar los cita como una de las vías para desbloquear los trucos. Lo seguro es que cuentan para el 100 % y para el Platino.
 - **Sin orden:** puedes hacerlos en el orden que quieras. También puedes esperar a terminar todas las misiones de la historia y dedicarte a ellos después.
 
 Para revisar cómo vas, pulsa el panel táctil (PlayStation) o el botón de menú (Xbox) y abre el Índice de GTA 6. Con R1/RB desplázate hasta la pestaña Progreso y entra en Desafíos. Cada desafío completado aparece marcado con una casilla.

@@ -1,5 +1,5 @@
 ---
-title: "Cómo ganar dinero en GTA 6: los mejores métodos por capítulo"
+title: "Cómo ganar dinero rápido en GTA 6: los mejores métodos por capítulo"
 description: "Cómo ganar dinero en GTA 6 por capítulos: de atracos a tiendas al golpe a una cámara acorazada que, según Meristation, deja unos 200.000 dólares."
 date: 2026-11-19T01:05:38+01:00
 updated: 2026-12-01T00:05:53+00:00
@@ -118,7 +118,7 @@ Los golpes grandes y las operaciones ilegales se superan mejor si llevas a tu pa
 
 ### Cajeros automáticos
 
-Cuando tengas dinero para instalar un cabrestante en tu vehículo en un taller de modificaciones, según GamesRadar también podrás robar cajeros automáticos.
+Cuando tengas dinero para instalar un cabrestante en tu vehículo en un taller de modificaciones, según GamesRadar también podrás robar cajeros automáticos. Antes se puede hacer con una grúa. Todos los pasos están en [cómo robar cajeros automáticos](/guias/gta-6-como-robar-cajeros-y-conseguir-el-cabrestante/).
 
 ### Cámaras de los bancos
 
