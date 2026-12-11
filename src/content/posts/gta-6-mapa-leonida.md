@@ -2,7 +2,7 @@
 title: "Mapa de GTA 6: zonas de Leonida, tamaño y ubicaciones clave"
 description: "Vice City, Leonida Keys, Grassrivers, Port Gellhorn, Ambrosia y Mount Kalaga: así es el mapa de GTA 6 según lo que ha mostrado Rockstar."
 date: 2026-10-09T12:15:00+02:00
-updated: 2026-12-06T10:30:00+01:00
+updated: 2026-12-11T18:02:07+00:00
 category: guias
 pilar: true
 orden: 10
@@ -11,6 +11,8 @@ image: /img/oficial/vice-city-4.webp
 imageAlt: "Vice City, imagen oficial de GTA 6"
 imageCredit: "Rockstar Games"
 sources:
+  - name: "GTA BOOM: Cómo volver a encontrar a Kyle en Farm Fix (Belville)"
+    url: "https://www.gtaboom.com/gta-6-second-sighting-kyle-farm-fix-d8b6"
   - name: "YouTube: Kitty Litter: las 20 ubicaciones de los laboratorios"
     url: "https://www.youtube.com/watch?v=6JJ-plh9vlg"
   - name: "YouTube: Peewees: 4 vallas publicitarias y el atuendo de recompensa"
@@ -28,6 +30,17 @@ sources:
 GTA 6 transcurre en **Leonida**, el estado ficticio inspirado en Florida, y su gran ciudad es **Vice City**. Estas son las zonas que Rockstar ha mostrado oficialmente antes del lanzamiento. Puedes explorarlas también en nuestro **[mapa interactivo de Leonida](/mapa/)**. Cuando salga el juego, esta página se convertirá en la guía completa del mapa.
 
 ## Últimos descubrimientos
+
+### Cómo volver a encontrar a Kyle en Farm Fix (Belville)
+
+Si ya aceptaste el abrazo de Kyle en el granero de **Farm Fix**, al norte de Belville, puedes volver a encontrarlo:
+
+1. Sube la valla junto a los neumáticos.
+2. Entra por la puerta gris.
+
+Es un acceso poco evidente, así que si no ves el camino directo, prueba a rodear la zona por la valla antes de buscar otra entrada.
+
+*Descubierto por Desconocido (GTA BOOM) en [GTA BOOM](https://www.gtaboom.com/gta-6-second-sighting-kyle-farm-fix-d8b6) · 11 de diciembre · ⚠️ Sin comprobar*
 
 ### Kitty Litter: las 20 ubicaciones de los laboratorios
 

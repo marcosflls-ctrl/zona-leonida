@@ -2,13 +2,15 @@
 title: "Secretos y easter eggs de GTA 6: lo que han descubierto los jugadores"
 description: "Bigfoot, el piso de Dexter, el huevo de la torre de radio, ovnis y guiños a GTA 5 y Red Dead: los secretos de GTA 6 que ya han encontrado los jugadores."
 date: 2026-11-19T14:30:00+01:00
-updated: 2026-12-10T22:02:57+00:00
+updated: 2026-12-11T18:02:18+00:00
 category: descubrimientos
 tags: [secretos, easter-eggs, descubrimientos]
 image: /img/oficial/monte-kalaga-1.webp
 imageAlt: "Parque nacional del monte Kalaga, imagen oficial de GTA 6"
 imageCredit: "Rockstar Games"
 sources:
+  - name: "GTA Boom: The Legends of Ratface: 36 cartas coleccionables (parodia de Batman)"
+    url: "https://www.gtaboom.com/gta-6-is-hiding-a-36-card-batman-parody-called-the-legends-of-ratface-634d"
   - name: "YouTube: Criatura de sombra en el faro de Leonida (reto Break the Fourth Wall)"
     url: "https://www.youtube.com/watch?v=va6UREd1WWA"
   - name: "YouTube: Encuentro aleatorio: rescatar a un grupo de furries de la policía"
@@ -46,6 +48,18 @@ sources:
 GTA 6 lleva unas horas en la calle y los jugadores ya están encontrando secretos por todo Leonida: criaturas míticas, guiños a otros juegos de Rockstar y escenas que solo salen si haces algo raro. Estos son los que ya están comprobados.
 
 ## Últimos descubrimientos
+
+### The Legends of Ratface: 36 cartas coleccionables (parodia de Batman)
+
+GTA 6 esconde una parodia de Batman en forma de **The Legends of Ratface**, un juego de 36 cartas coleccionables.
+
+**Dónde empezar a coleccionarlas:**
+- En el **Hotel Marbelle**.
+- En un **garaje del norte de Belville**.
+
+Se trata de un guiño escondido, así que conviene revisar ambas zonas para ir reuniendo la colección.
+
+*Descubierto por GTA Boom (sin autor indicado) en [GTA Boom](https://www.gtaboom.com/gta-6-is-hiding-a-36-card-batman-parody-called-the-legends-of-ratface-634d) · 11 de diciembre · ⚠️ Sin comprobar*
 
 ### Criatura de sombra en el faro de Leonida (reto Break the Fourth Wall)
 
