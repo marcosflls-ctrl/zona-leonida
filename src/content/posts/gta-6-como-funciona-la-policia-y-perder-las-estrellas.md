@@ -9,6 +9,8 @@ image: /img/oficial/vapid-dominator-buggy-3.webp
 imageAlt: "Vapid Dominator Buggy del 67 (edición Ultimate), imagen oficial de GTA 6"
 imageCredit: "Rockstar Games"
 sources:
+  - name: "YouTube: Base aérea Mile Zero: entra con un vehículo militar sin estrellas"
+    url: "https://www.youtube.com/watch?v=i_Tw6AZQKRY"
   - name: "Meristation: Cómo funciona la policía en GTA 6 y qué hacer para perder el nivel de búsqueda"
     url: "https://as.com/meristation/guia_pagina/como-funciona-la-policia-en-gta-6-y-que-hacer-para-perder-el-nivel-de-busqueda-f202611-n/"
 ---
@@ -16,6 +18,21 @@ sources:
 La policía de GTA 6 ya no solo mide cuánto corres: también recuerda cómo eres, qué llevas y qué cámaras te han grabado. Según la guía de Meristation, el sistema mantiene el tope de seis estrellas (GTA 5 lo dejó en cinco) y añade colores nuevos y una serie de iconos de alerta que te toca eliminar para escapar con facilidad.
 
 Te resumimos cómo funciona, cómo despistar a los agentes y qué pierdes si te detienen. Si tu objetivo es el máximo nivel, tenemos aparte [cómo conseguir seis estrellas de búsqueda](/guias/gta-6-como-conseguir-seis-estrellas-de-busqueda/).
+
+## Últimos descubrimientos
+
+<!-- El robot añade aquí lo que descubre la comunidad, lo más nuevo arriba. Revisa y pasa a su sección lo que se confirme. -->
+
+### Base aérea Mile Zero: entra con un vehículo militar sin estrellas
+
+Si llevas un vehículo militar hasta la entrada de la base aérea **Mile Zero**, los soldados te dejan pasar sin que se active el nivel de búsqueda.
+
+- **Vehículo:** según el creador, sirve cualquier vehículo militar. En su vídeo usa un tanque de la Segunda Guerra Mundial.
+- **Resultado:** puedes acceder a la base sin estrellas, aunque no conviene olvidar que tu comportamiento dentro puede volver a activar la búsqueda.
+
+<figure class="yt-guia" data-id="i_Tw6AZQKRY" data-autor="GhillieMaster"></figure>
+
+*Descubierto por GhillieMaster en [YouTube](https://www.youtube.com/watch?v=i_Tw6AZQKRY) · 11 de diciembre · ⚠️ Sin comprobar*
 
 ## ¿Qué significa cada estrella de búsqueda en GTA 6?
 
