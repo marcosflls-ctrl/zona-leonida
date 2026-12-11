@@ -11,7 +11,7 @@ import Compras from '../../components/Compras.astro';
 import Compartir from '../../components/Compartir.astro';
 import Siguenos from '../../components/Siguenos.astro';
 import LanzamientoBox from '../../components/LanzamientoBox.astro';
-import { CATEGORIES, SITE } from '../../config';
+import { CATEGORIES, SITE, SAME_AS, ORG_ID } from '../../config';
 import { getPublishedPosts, formatDate, formatDateTime, readingTime, relacionados } from '../../lib/posts';
 
 export async function getStaticPaths() {
@@ -45,7 +45,7 @@ const jsonLd = [
     image: imagenesSchema(d.image ?? `/img/portadas/${d.category}.webp`),
     author: { '@type': 'Organization', name: SITE.author, url: `${SITE.url}/sobre-nosotros/` },
     publisher: {
-      '@type': 'Organization', name: SITE.name, url: SITE.url, publishingPrinciples: `${SITE.url}/politica-editorial/`,
+      '@type': 'Organization', '@id': ORG_ID, sameAs: SAME_AS, name: SITE.name, url: SITE.url, publishingPrinciples: `${SITE.url}/politica-editorial/`,
       logo: { '@type': 'ImageObject', url: `${SITE.url}/icon-512.png`, width: 512, height: 512 },
     },
     isAccessibleForFree: true,

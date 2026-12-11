@@ -26,6 +26,20 @@ export const SITE = {
   amazonTagMx: '',
 };
 
+// Perfiles de la marca en redes, para el marcado «sameAs»: así Google y los buscadores con IA saben que la web
+// y estas cuentas son la misma marca. Se rellena solo con lo que haya en SITE.social.
+const _s = SITE.social as Record<string, string | undefined>;
+export const SAME_AS: string[] = [
+  _s.x && `https://x.com/${_s.x}`,
+  _s.instagram && `https://www.instagram.com/${_s.instagram}/`,
+  _s.tiktok && `https://www.tiktok.com/@${_s.tiktok}`,
+  _s.youtube && `https://www.youtube.com/@${_s.youtube}`,
+  _s.telegram && `https://t.me/${_s.telegram}`,
+  _s.facebook && `https://www.facebook.com/${_s.facebook}`,
+].filter(Boolean) as string[];
+export const ORG_ID = `${SITE.url}/#organizacion`;
+
+
 export const CATEGORIES = {
   noticias: { label: 'Noticias', desc: 'Últimas noticias de GTA 6: fechas, tráilers, filtraciones confirmadas y anuncios oficiales.' },
   guias: { label: 'Guías', desc: 'Guías completas de GTA 6: misiones, coleccionables, mapa, personajes y mucho más.' },
