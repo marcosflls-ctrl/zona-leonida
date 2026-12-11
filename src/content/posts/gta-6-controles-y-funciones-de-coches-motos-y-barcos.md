@@ -62,6 +62,6 @@ El resto de opciones coinciden con las del coche: motor, faros, modos de cámara
 
 ## Qué significa para ti
 
-Estos detalles no cambian la historia, pero sí tu forma de jugar. Agacharte al volante o usar la puerta como arma te da recursos extra en una persecución. El ancla y el underglow, en cambio, hacen más cómodo y discreto el juego en el agua. Si quieres seguir explorando el tema, tenemos la lista de [coches y vehículos confirmados](/guias/gta-6-coches-vehiculos-confirmados/), cómo [voltear un coche volcado y empujar barcas](/guias/gta-6-como-voltear-un-coche-volcado-y-empujar-barcas/) y los [23 controles secretos](/guias/gta-6-23-controles-secretos-que-el-juego-no-te-explica/) que el juego no explica.
+Estos detalles no cambian la historia, pero sí tu forma de jugar. Agacharte al volante o usar la puerta como arma te da recursos extra en una persecución. El ancla y el underglow, en cambio, hacen más cómodo y discreto el juego en el agua. Si quieres seguir explorando el tema, tenemos la lista de [coches y vehículos confirmados](/guias/gta-6-mejores-coches/), cómo [voltear un coche volcado y empujar barcas](/guias/gta-6-como-voltear-un-coche-volcado-y-empujar-barcas/) y los [23 controles secretos](/guias/gta-6-23-controles-secretos-que-el-juego-no-te-explica/) que el juego no explica.
 
 La fuente indica los botones de PlayStation y Xbox, pero no detalla cambios de configuración ni ajustes personalizados. Si cambias tus controles, comprueba las asignaciones en el menú del juego.

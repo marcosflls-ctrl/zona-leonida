@@ -45,7 +45,7 @@ Cuando avances en la historia habrá más lugares donde aparezcan helicópteros 
 
 Acceder a ellas no siempre será tan fácil como subir en ascensor. En algunos casos necesitarás la **pistola ganzúa**, una herramienta que abre ciertas puertas cerradas. Se desbloquea con el progreso en la aventura, y con ella podrás entrar a azoteas que al principio están bloqueadas.
 
-Cuando conozcas varios de estos puntos, tendrás siempre un helipuerto cerca. Si te interesa saber cómo moverte por tierra mientras tanto, repasa nuestros [consejos para tus primeras horas](/guias/gta-6-consejos-primeras-horas/) y los [coches confirmados](/guias/gta-6-coches-vehiculos-confirmados/).
+Cuando conozcas varios de estos puntos, tendrás siempre un helipuerto cerca. Si te interesa saber cómo moverte por tierra mientras tanto, repasa nuestros [consejos para tus primeras horas](/guias/gta-6-consejos-primeras-horas/) y los [coches confirmados](/guias/gta-6-mejores-coches/).
 
 ## Qué no cuenta la fuente
 

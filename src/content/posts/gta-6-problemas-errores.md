@@ -66,7 +66,7 @@ Lo explicamos paso a paso en [precarga de GTA 6](/guias/gta-6-precarga-como-desc
 
 ## El juego no se desbloquea a la hora
 
-Cada país se desbloquea a **su medianoche**. En España fue a las 00:00 del jueves 19, y en Latinoamérica a lo largo de la madrugada: tienes todas las horas en [a qué hora sale GTA 6](/guias/gta-6-a-que-hora-sale/).
+Cada país se desbloquea a **su medianoche**. En España fue a las 00:00 del jueves 19, y en Latinoamérica a lo largo de la madrugada.
 
 Si ya es la hora y el icono sigue con un **candado**:
 

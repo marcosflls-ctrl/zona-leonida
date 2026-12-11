@@ -15,7 +15,7 @@ sources:
 
 IGN ha publicado una guía de compra para quien aún no tiene consola y quiere jugar a GTA VI, que según el medio ya está disponible desde el 19 de noviembre de 2026 en PS5 y Xbox Series X|S. Su conclusión: la PS5 Pro es la mejor opción para exprimir el juego, pero es cara y no compensa para todos. Y no esperes rebajas de consola en Black Friday.
 
-Un aviso previo: todos los precios de este artículo son de **Estados Unidos y en dólares**, porque son los únicos que da la fuente. IGN no menciona precios en España ni en Latinoamérica, así que no podemos darte la cifra en euros, pesos mexicanos, colombianos, argentinos o chilenos. Para los precios del juego en tu región, consulta nuestra [guía de precios en Latinoamérica](/guias/gta-6-precio-latinoamerica/) o la de [España](/guias/gta-6-en-espana/).
+Un aviso previo: todos los precios de este artículo son de **Estados Unidos y en dólares**, porque son los únicos que da la fuente. IGN no menciona precios en España ni en Latinoamérica, así que no podemos darte la cifra en euros, pesos mexicanos, colombianos, argentinos o chilenos. Para los precios del juego en tu región, consulta nuestra [guía de precios en España y Latinoamérica](/guias/gta-6-precio-latinoamerica/).
 
 ## ¿Qué consola es mejor para GTA 6?
 

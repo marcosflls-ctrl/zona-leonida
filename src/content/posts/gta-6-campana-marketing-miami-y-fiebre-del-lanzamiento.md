@@ -53,7 +53,7 @@ Según IGN, estas son las acciones más llamativas:
 | Dirigible | El Wingfoot Three de Goodyear, con Vice City en los laterales y el logo de GTA VI debajo, salió de Ohio el 12 de octubre y sobrevoló Miami el 15 |
 | Coches reales | Un convoy con matrículas de Leonida: un Lamborghini de la policía de Vice City, un McLaren parecido al Progen Emerus y versiones del Cheetah, el Coquette, el Tempesta y el Manana |
 
-El dirigible tiene sentido en la saga: en GTA 5 se puede pilotar el Atomic Blimp, inspirado en los de Goodyear, y en el primer tráiler de GTA 6 ya se veía uno sobre Vice City. Los coches que sí están en el juego los tienes en la [guía de vehículos confirmados](/guias/gta-6-coches-vehiculos-confirmados/).
+El dirigible tiene sentido en la saga: en GTA 5 se puede pilotar el Atomic Blimp, inspirado en los de Goodyear, y en el primer tráiler de GTA 6 ya se veía uno sobre Vice City. Los coches que sí están en el juego los tienes en la [guía de vehículos confirmados](/guias/gta-6-mejores-coches/).
 
 **Las quejas.** Según el medio local The Miamian, el comisionado del condado René Garcia se siente «realmente incómodo» con que la ciudad colabore con un juego que, a su juicio, presenta Miami como capital del crimen. Él y otros cargos intentarían frenar nuevos acuerdos, que incluirían anuncios en el aeropuerto y una transformación de Miami Beach valorada en 4 millones de dólares. Otros funcionarios están a favor por el turismo que puede atraer. Ni Rockstar ni la ciudad han confirmado el alcance final.
 
@@ -95,4 +95,4 @@ El estreno ya está moviendo agendas, según IGN y 3DJuegos:
 - **En España:** Estopa retrasó al 17 de noviembre, a las 22:00, la venta de entradas de sus cuatro conciertos para no coincidir con el estreno. Lo contaron entre risas al presentar su disco, que sale el 20 de noviembre, un día después del juego.
 - **Los actores de GTA 5:** Steven Ogg, el actor de Trevor, que durante años evitó hablar del juego, propuso a Ned Luke, el actor de Michael, retransmitir juntos GTA 6. Por ahora es solo una idea lanzada en un directo.
 
-Si tú también te estás organizando, mira [a qué hora sale en tu país](/guias/gta-6-a-que-hora-sale/) y la [lista de lo que hay que hacer antes del 19 de noviembre](/guias/gta-6-checklist-lanzamiento/).
+Si aún no lo tienes, mira [cuánto cuesta en tu país](/guias/gta-6-precio-latinoamerica/).

@@ -1,5 +1,5 @@
 ---
-title: "GTA 6: cómo funciona el dinero y la app BuckMe del móvil"
+title: "GTA 6: cómo funciona el banco y la app BuckMe del móvil"
 description: "Efectivo, cuenta corriente y ahorros familiares: te explicamos los límites, las mejoras por capítulo y la trampa de BuckMe Family Savings."
 date: 2026-11-19T03:42:15+00:00
 category: guias

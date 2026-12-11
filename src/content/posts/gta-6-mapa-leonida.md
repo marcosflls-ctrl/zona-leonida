@@ -1,5 +1,5 @@
 ---
-title: "Mapa de GTA 6: todas las zonas confirmadas de Leonida"
+title: "Mapa de GTA 6: zonas de Leonida, tamaño y ubicaciones clave"
 description: "Vice City, Leonida Keys, Grassrivers, Port Gellhorn, Ambrosia y Mount Kalaga: así es el mapa de GTA 6 según lo que ha mostrado Rockstar."
 date: 2026-10-09T12:15:00+02:00
 updated: 2026-12-06T10:30:00+01:00

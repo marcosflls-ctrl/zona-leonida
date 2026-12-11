@@ -40,7 +40,7 @@ En Latinoamérica, en Xbox se abrió la tarde-noche del 9 de noviembre: a las 18
 
 ## ¿Qué es la precarga?
 
-Es descargar el juego **antes de que salga**. Cuando llegue la hora de desbloqueo de tu país, el 19 de noviembre, solo tendrás que abrirlo, sin esperar horas de descarga. Puedes ver la hora de tu país en [a qué hora sale GTA 6](/guias/gta-6-a-que-hora-sale/).
+Es descargar el juego **antes de que salga**. Cuando llegue la hora de desbloqueo de tu país, el 19 de noviembre, solo tendrás que abrirlo, sin esperar horas de descarga.
 
 ## Cómo precargar GTA 6 en PS5
 

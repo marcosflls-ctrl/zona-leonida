@@ -140,7 +140,7 @@ Vehículos pide velocidad, saltos y carreras:
 - **Victoria en el rally:** gana tres carreras seguidas en un solo día en el club del barro Thrillbilly, la pista internacional de Gellhorn y la pista rápida de Boone, sin abandonar ni reiniciar.
 - **Salto del tren:** salta con una moto 75 pies o más y aterriza sobre un tren en movimiento dos veces en 20 minutos.
 
-Para conocer los coches disponibles, mira los [vehículos confirmados](/guias/gta-6-coches-vehiculos-confirmados/).
+Para conocer los coches disponibles, mira los [vehículos confirmados](/guias/gta-6-mejores-coches/).
 
 ## Cómo plantearte los 10 que puedes saltarte
 

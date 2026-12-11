@@ -3,7 +3,6 @@ title: "GTA 6 is out now: unlock times by US time zone, Xbox Cloud and what to d
 description: "GTA 6 is out now on PS5 and Xbox Series X|S. It unlocked at 12 a.m. ET on Nov 19 (9 p.m. PT on the 18th), and on Xbox Cloud at 1 a.m. ET. What to do first."
 date: 2026-10-19T23:00:00+02:00
 updated: 2026-11-20T10:30:00+01:00
-es: /guias/gta-6-a-que-hora-sale/
 orden: 1
 image: /img/oficial/vice-city-1.webp
 imageAlt: "Vice City, official GTA VI image"
@@ -47,7 +46,7 @@ sources:
 
 ## Was it a worldwide simultaneous launch?
 
-No. GTA 6 unlocked at **midnight local time in each region**, starting in Oceania and moving west. According to Hipertextual, there are about 19 hours between the first and the last players to get in. In Spain, for example, it unlocked at midnight local time, six hours before the US East Coast. Our Spanish guide keeps [the times for Spain and Latin America](/guias/gta-6-a-que-hora-sale/).
+No. GTA 6 unlocked at **midnight local time in each region**, starting in Oceania and moving west. According to Hipertextual, there are about 19 hours between the first and the last players to get in. In Spain, for example, it unlocked at midnight local time, six hours before the US East Coast. Prices for Spain and Latin America are in [our Spanish guide](/guias/gta-6-precio-latinoamerica/).
 
 ## What to do first
 

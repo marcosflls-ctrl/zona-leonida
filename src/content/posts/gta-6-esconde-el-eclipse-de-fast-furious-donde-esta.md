@@ -43,6 +43,6 @@ Meristation aconseja quedártelo. Según el medio, sus estadísticas lo hacen id
 
 ## Qué significa para ti
 
-El Penumbra FF es una buena razón para explorar Vice Beach en cuanto desbloquees los garajes. Si eres aficionado a los coches, puedes empezar tu colección con un vehículo con historia y de acceso temprano. Para saber qué otros modelos hay confirmados, mira nuestra guía de [coches y vehículos de GTA 6](/guias/gta-6-coches-vehiculos-confirmados/).
+El Penumbra FF es una buena razón para explorar Vice Beach en cuanto desbloquees los garajes. Si eres aficionado a los coches, puedes empezar tu colección con un vehículo con historia y de acceso temprano. Para saber qué otros modelos hay confirmados, mira nuestra guía de [coches y vehículos de GTA 6](/guias/gta-6-mejores-coches/).
 
 La fuente no detalla las cifras de sus estadísticas, solo que está pensado para competir en las carreras nocturnas. Tampoco indica si hay más coches de cine ocultos en el juego.

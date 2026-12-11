@@ -58,4 +58,4 @@ Esta herramienta te ahorra romper el cristal, pero no te da acceso a todo. Los c
 
 Si tu objetivo es robar coches para venderlos, conviene que llegues a «Moses» cuanto antes. Ahí conoces al perista y descubres cómo usar WAiNK para decidir qué coche merece el esfuerzo. Con el Slim Jim reduces el tiempo que pasas junto al vehículo, que es cuando más riesgo corres.
 
-Para ver qué modelos puedes encontrar, consulta nuestra guía de [coches y vehículos confirmados](/guias/gta-6-coches-vehiculos-confirmados/). Si quieres repasar las demás mecánicas, tienes [todo lo confirmado sobre la jugabilidad](/guias/gta-6-jugabilidad-todo-lo-confirmado/).
+Para ver qué modelos puedes encontrar, consulta nuestra guía de [coches y vehículos confirmados](/guias/gta-6-mejores-coches/). Si quieres repasar las demás mecánicas, tienes [todo lo confirmado sobre la jugabilidad](/guias/gta-6-jugabilidad-todo-lo-confirmado/).

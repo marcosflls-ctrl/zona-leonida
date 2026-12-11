@@ -1,5 +1,5 @@
 ---
-title: "GTA 6: cómo funciona la policía y perder las estrellas"
+title: "GTA 6: cómo perder las estrellas y escapar de la policía"
 description: "Qué significa cada estrella, qué son los iconos de alerta, cómo borrarlos y qué pierdes si te detienen en GTA 6, según la guía de Meristation."
 date: 2026-11-19T06:02:48+00:00
 category: guias

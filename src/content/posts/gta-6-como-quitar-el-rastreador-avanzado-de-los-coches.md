@@ -1,5 +1,5 @@
 ---
-title: "GTA 6: cómo quitar el rastreador avanzado de los coches"
+title: "GTA 6: cómo quitar el rastreador de los coches robados"
 description: "Quita el rastreador avanzado de los coches robados en GTA 6: necesitas el capítulo 4, la lista de Randy y la misión Photo/Shoot. Te explicamos los pasos."
 date: 2026-11-26T13:02:35+00:00
 category: guias
@@ -61,6 +61,6 @@ Mientras lo tengas puesto, la policía recibirá aviso si dejas el vehículo par
 - Si lleva rastreador avanzado, puedes usarlo para una carrera o una huida, pero no te lo quedes todavía: te localizarán.
 - Si quieres coleccionar los mejores coches, céntrate en la lista de Randy y en llegar al capítulo 4.
 
-Si te interesan los vehículos, tienes la [lista de coches confirmados](/guias/gta-6-coches-vehiculos-confirmados/). Y si te preguntas dónde guardar los que consigas, mira [nuestra guía de garajes](/guias/gta-6-no-puedes-comprar-casas-pero-si-8-garajes/).
+Si te interesan los vehículos, tienes la [lista de coches confirmados](/guias/gta-6-mejores-coches/). Y si te preguntas dónde guardar los que consigas, mira [nuestra guía de garajes](/guias/gta-6-no-puedes-comprar-casas-pero-si-8-garajes/).
 
 La fuente no detalla cuánto tiempo tarda en llamar Randy tras la misión ni qué coches de la lista requieren el Key Cloner. Tampoco aclara qué pasa con los coches con rastreador que ya tengas cuando Randy te avise.

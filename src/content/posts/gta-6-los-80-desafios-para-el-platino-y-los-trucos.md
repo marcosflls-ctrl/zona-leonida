@@ -163,7 +163,7 @@ Sobre la fauna de Leonida tienes más datos en [animales, clima y huracanes en G
 | Rally Winner | Queda primero 3 veces seguidas en un día en Thrillbilly Mud Club, Gellhorn International Raceway y Boone Speedway, sin abandonar ni reiniciar. |
 | Train Jump | Salta con una moto 75 pies (unos 23 m) o más y aterriza sobre un tren en marcha dos veces en 20 minutos. |
 
-Si buscas coches concretos para estos retos, consulta los [coches y vehículos confirmados](/guias/gta-6-coches-vehiculos-confirmados/).
+Si buscas coches concretos para estos retos, consulta los [coches y vehículos confirmados](/guias/gta-6-mejores-coches/).
 
 ## Cuáles te conviene dejar para el final
 

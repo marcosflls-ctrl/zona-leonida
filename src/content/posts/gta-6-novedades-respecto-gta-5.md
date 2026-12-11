@@ -51,7 +51,7 @@ En GTA 5 acababas con millones sin saber en qué gastarlos. En GTA 6, Nelson dij
 
 ## 5. Robar coches cuesta más
 
-Se acabó pulsar un botón para robar cualquier coche. **Algunos coches necesitan herramientas** que se consiguen avanzando en la historia, aunque siempre puedes sacar a la fuerza a un conductor. Más detalles en [coches confirmados de GTA 6](/guias/gta-6-coches-vehiculos-confirmados/).
+Se acabó pulsar un botón para robar cualquier coche. **Algunos coches necesitan herramientas** que se consiguen avanzando en la historia, aunque siempre puedes sacar a la fuerza a un conductor. Más detalles en [coches confirmados de GTA 6](/guias/gta-6-mejores-coches/).
 
 ## 6. Una policía que te reconoce
 
