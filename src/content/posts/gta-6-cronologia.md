@@ -63,6 +63,6 @@ Desde que Rockstar confirmó que trabajaba en un nuevo GTA hasta el lanzamiento 
 
 - **10 de noviembre:** empieza la **precarga** (hasta 212 GB).
 - **12 de noviembre:** las ediciones en caja, con código de descarga, llegan a las tiendas.
-- **19 de noviembre:** **lanzamiento** en PS5 y Xbox Series X|S. En España se desbloquea a las 00:00. Mira [a qué hora sale en tu país](/guias/gta-6-a-que-hora-sale/) y [qué preparar antes](/guias/gta-6-checklist-lanzamiento/).
+- **19 de noviembre:** **lanzamiento** en PS5 y Xbox Series X|S. En España se desbloquea a las 00:00.
 
 ¿Quieres ver los vídeos de los que hablamos? Están todos en nuestra página de [tráilers](/trailers/). Y para tenerlo todo resumido, lee [todo lo que sabemos de GTA 6](/guias/gta-6-todo-lo-que-sabemos/).

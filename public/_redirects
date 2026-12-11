@@ -53,11 +53,11 @@
 /noticias/gta-6-mueve-la-venta-de-entradas-de-estopa-al-17-de-noviembre/ /guias/gta-6-campana-marketing-miami-y-fiebre-del-lanzamiento/ 301
 /noticias/gta-6-fans-piden-el-dia-libre-para-el-19-de-noviembre/ /guias/gta-6-campana-marketing-miami-y-fiebre-del-lanzamiento/ 301
 /noticias/gta-6-steven-ogg-el-actor-de-trevor-quiere-jugarlo-en-directo/ /guias/gta-6-campana-marketing-miami-y-fiebre-del-lanzamiento/ 301
-/noticias/gta-6-fecha-de-lanzamiento-plataformas/ /guias/gta-6-a-que-hora-sale/ 301
+/noticias/gta-6-fecha-de-lanzamiento-plataformas/ /guias/gta-6-precio-latinoamerica/ 301
 /noticias/gta-6-los-secretos-del-trailer-de-lanzamiento-segun-vandal/ /guias/gta-6-radio-emisoras-canciones/ 301
 # Limpieza de noticias de poco valor (21/11/2026)
-/noticias/gta-6-00-00-del-19-de-noviembre-en-espana-y-latinoamerica/ /guias/gta-6-a-que-hora-sale/ 301
-/noticias/gta-6-los-npc-tendran-mas-de-600-000-animaciones/ /guias/gta-6-a-que-hora-sale/ 301
+/noticias/gta-6-00-00-del-19-de-noviembre-en-espana-y-latinoamerica/ /guias/gta-6-precio-latinoamerica/ 301
+/noticias/gta-6-los-npc-tendran-mas-de-600-000-animaciones/ /guias/gta-6-precio-latinoamerica/ 301
 /noticias/gta-6-el-sistema-de-salud-del-reino-unido-cuida-tus-manos/ /guias/gta-6-campana-marketing-miami-y-fiebre-del-lanzamiento/ 301
 /noticias/gta-6-colegios-britanicos-temen-faltas-en-el-estreno/ /guias/gta-6-campana-marketing-miami-y-fiebre-del-lanzamiento/ 301
 /noticias/gta-6-llega-a-nba-2k27-el-27-de-noviembre-con-vice-city/ /guias/gta-6-campana-marketing-miami-y-fiebre-del-lanzamiento/ 301
@@ -382,4 +382,13 @@
 /noticias/gta-6-jason-se-inspira-en-steve-mcqueen-y-la-huida/ /guias/gta-6-personajes/ 301
 /noticias/gta-6-las-peliculas-que-inspiraron-a-jason-y-lucia/ /guias/gta-6-personajes/ 301
 /noticias/gta-6-descarga-el-mapa-oficial-de-leonida-y-el-poster/ /guias/gta-6-mapa-leonida/ 301
-/noticias/gta-san-andreas-costo-menos-de-10-millones-y-genero-600/ /guias/gta-6-como-se-hizo-desarrollo-retrasos/ 301
+/noticias/gta-san-andreas-costo-menos-de-10-millones-y-genero-600/ /guias/gta-san-andreas-cuanto-costo-presupuesto-precio-ventas/ 301
+# Guías de antes del lanzamiento unidas en una (diciembre de 2026, tras la Core Update)
+/guias/gta-6-a-que-hora-sale/ /guias/gta-6-precio-latinoamerica/ 301
+/guias/gta-6-en-espana/ /guias/gta-6-precio-latinoamerica/ 301
+/guias/gta-6-en-mexico/ /guias/gta-6-precio-latinoamerica/ 301
+/guias/gta-6-en-argentina/ /guias/gta-6-precio-latinoamerica/ 301
+/guias/gta-6-en-colombia/ /guias/gta-6-precio-latinoamerica/ 301
+/guias/gta-6-en-chile/ /guias/gta-6-precio-latinoamerica/ 301
+/guias/gta-6-en-peru/ /guias/gta-6-precio-latinoamerica/ 301
+/guias/gta-6-coches-vehiculos-confirmados/ /guias/gta-6-mejores-coches/ 301

@@ -56,4 +56,4 @@ Para qué sirve cada paso:
 
 ## Qué no cuenta la fuente
 
-La guía no indica cuántos coches incluye la lista de Randy ni qué recompensas hay aparte del Advanced Tracker Unlock. Tampoco explica qué pasa si fallas la entrega. Si buscas más información sobre vehículos, tienes la lista de [coches y vehículos confirmados](/guias/gta-6-coches-vehiculos-confirmados/).
+La guía no indica cuántos coches incluye la lista de Randy ni qué recompensas hay aparte del Advanced Tracker Unlock. Tampoco explica qué pasa si fallas la entrega. Si buscas más información sobre vehículos, tienes la lista de [coches y vehículos confirmados](/guias/gta-6-mejores-coches/).

@@ -44,4 +44,4 @@ También puedes instalar un cabrestante en tu coche y remolcar el vehículo. Es 
 - **El truco no es exclusivo de Randy.** Según la fuente, sirve para robar cualquier coche del juego.
 - **Bonus de la ubicación del Windsor.** En el sitio donde el autor encontró ese coche hay dos tigres en los garajes contiguos, útiles para las misiones secundarias de caza.
 
-Si quieres saber más sobre cómo funciona tu compañero, repasa nuestra guía de [jugabilidad de GTA 6](/guias/gta-6-jugabilidad-todo-lo-confirmado/). Si buscas otros vehículos, tienes la lista de [coches y vehículos confirmados](/guias/gta-6-coches-vehiculos-confirmados/) y los [controles de coches, motos y barcos](/guias/gta-6-controles-y-funciones-de-coches-motos-y-barcos/).
+Si quieres saber más sobre cómo funciona tu compañero, repasa nuestra guía de [jugabilidad de GTA 6](/guias/gta-6-jugabilidad-todo-lo-confirmado/). Si buscas otros vehículos, tienes la lista de [coches y vehículos confirmados](/guias/gta-6-mejores-coches/) y los [controles de coches, motos y barcos](/guias/gta-6-controles-y-funciones-de-coches-motos-y-barcos/).

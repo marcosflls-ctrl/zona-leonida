@@ -63,4 +63,4 @@ Ten en cuenta el espacio: Rockstar pide hasta 212 GB libres. Lo explicamos en [c
 
 **¿Y en PC?** Tampoco sale de momento. Te contamos todo en [¿saldrá GTA 6 en PC?](/guias/gta-6-pc/).
 
-Repasa todas las [fechas y plataformas de GTA 6](/guias/gta-6-a-que-hora-sale/) y el [precio de cada edición](/guias/gta-6-precio-ediciones-reservas/).
+Repasa el [precio de cada edición](/guias/gta-6-precio-ediciones-reservas/) y [cuánto cuesta en tu país](/guias/gta-6-precio-latinoamerica/).

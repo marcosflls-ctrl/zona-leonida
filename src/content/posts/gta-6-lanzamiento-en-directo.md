@@ -62,7 +62,7 @@ GTA 6 se desbloquea a medianoche de cada país, así que llega antes a Oceanía 
 | 07:00 del jueves 19 | México y Centroamérica | ⏳ |
 | 07:00 del jueves 19 | Xbox Cloud Gaming, en todo el mundo | ⏳ |
 
-En PS5, PlayStation lo desbloquea país a país, a medianoche. En los países con varias zonas horarias, como Estados Unidos o México, no está claro si llega a la vez en todo el país o zona por zona: Rockstar no lo ha aclarado. Todos los horarios, con lo que está confirmado y lo que no, en [a qué hora sale GTA 6](/guias/gta-6-a-que-hora-sale/).
+En PS5, PlayStation lo desbloquea país a país, a medianoche. En los países con varias zonas horarias, como Estados Unidos o México, no está claro si llega a la vez en todo el país o zona por zona: Rockstar no lo ha aclarado.
 
 ## Minuto a minuto
 

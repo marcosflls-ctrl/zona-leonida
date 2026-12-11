@@ -64,4 +64,4 @@ Cuando salga el juego comprobaremos si tiene una opción de idioma en su propio 
 
 En los GTA se habla muchísimo mientras conduces, y si no dominas el inglés te perderás chistes y detalles de la historia. Revisa al empezar que los **subtítulos** están activados en los ajustes de audio o de pantalla del juego.
 
-¿Ya lo tienes todo listo? Repasa [a qué hora sale GTA 6 en tu país](/guias/gta-6-a-que-hora-sale/) y [cuánto ocupa](/guias/gta-6-cuanto-ocupa/) para tener espacio el día de la precarga.
+¿Ya lo tienes todo listo? Repasa [cuánto cuesta en tu país](/guias/gta-6-precio-latinoamerica/) y [cuánto ocupa](/guias/gta-6-cuanto-ocupa/) para tener espacio antes de descargarlo.

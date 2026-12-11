@@ -110,7 +110,7 @@ Circulaba que GTA 6 había costado más de 1.500 millones de dólares, lo mismo 
 | GTA 6 | No confirmado; Rockstar dice que menos de 1.500 millones |
 | Call of Duty: Black Ops Cold War | 700 millones (todo su ciclo de vida) |
 | The Last of Us Parte II y Horizon Forbidden West | Más de 200 millones cada uno |
-| GTA San Andreas (2004) | Menos de 10 millones (unos 18 millones de hoy); habría ingresado unos 600 millones en 16 meses |
+| [GTA San Andreas](/guias/gta-san-andreas-cuanto-costo-presupuesto-precio-ventas/) (2004) | Menos de 10 millones (unos 18 millones de hoy); habría ingresado unos 600 millones en 16 meses |
 
 Algunas previsiones citadas por Bloomberg hablan de 40 millones de copias y 3.000 millones de dólares de ingresos en sus primeros cuatro meses. Para comparar: GTA 5 ingresó 1.000 millones en tres días en 2013. Al final, GTA 6 superó esas previsiones en solo unos días: lo contamos en [ventas, récords y premios de GTA 6](/guias/gta-6-ventas-records-y-premios/). Y lo que Rockstar ha explicado tras el estreno sobre sus decisiones está en [por qué GTA 6 no tiene dardos, motosierras ni repetir misiones](/guias/gta-6-rockstar-explica-sus-decisiones/).
 

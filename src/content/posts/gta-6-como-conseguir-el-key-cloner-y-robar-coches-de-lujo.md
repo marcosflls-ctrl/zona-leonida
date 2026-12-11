@@ -48,6 +48,6 @@ La Wish List es la lista de coches robados que te encarga Randy. Hasta que avanc
 
 La regla práctica es sencilla. Mira siempre WAiNK antes de lanzarte a por un coche caro. Si lleva rastreador estándar, evita a la policía y llévalo al garaje de Randy. Si lleva uno avanzado, déjalo para más adelante y no dejes de moverte con fluidez.
 
-Si te interesa ver qué coches se han confirmado, tienes nuestra guía de [coches y vehículos confirmados](/guias/gta-6-coches-vehiculos-confirmados/). Otro encargo de Randy lo explicamos en [dónde encontrar el Pegassi Tempesta para Randy](/guias/gta-6-donde-encontrar-el-pegassi-tempesta-para-randy/). Para el resto de mecánicas, consulta [todo lo confirmado sobre la jugabilidad](/guias/gta-6-jugabilidad-todo-lo-confirmado/).
+Si te interesa ver qué coches se han confirmado, tienes nuestra guía de [coches y vehículos confirmados](/guias/gta-6-mejores-coches/). Otro encargo de Randy lo explicamos en [dónde encontrar el Pegassi Tempesta para Randy](/guias/gta-6-donde-encontrar-el-pegassi-tempesta-para-randy/). Para el resto de mecánicas, consulta [todo lo confirmado sobre la jugabilidad](/guias/gta-6-jugabilidad-todo-lo-confirmado/).
 
 La fuente no detalla cuántos rastreadores avanzados hay ni en qué punto exacto de la Wish List se desbloquean. Eso tendrás que comprobarlo tú mientras avanzas.

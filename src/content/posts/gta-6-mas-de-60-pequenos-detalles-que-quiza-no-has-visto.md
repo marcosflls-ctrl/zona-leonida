@@ -43,7 +43,7 @@ Es una de las secciones más largas del artículo. IGN califica los daños de «
 - Puedes usar los intermitentes con izquierda y derecha en la cruceta. Los PNJ pueden subir sus ventanillas si los molestas.
 - Hay muchas furgonetas y camiones con logos de empresas. IGN sigue descubriendo alguno nuevo tras 120 horas.
 
-Entre los vehículos únicos con decoración propia, IGN cita una furgoneta rosa de un restaurante de marisco con el lema «Our Shrimp so Pimp». También menciona un deportivo verde muy parecido al de Fast & Furious, con pintura personalizada y la matrícula HAD YOU, en la casa más grande de Vespucci Island. Lo detallamos en [este artículo sobre el Eclipse](/descubrimientos/gta-6-esconde-el-eclipse-de-fast-furious-donde-esta/). Para ver qué más se ha confirmado, consulta la guía de [coches y vehículos](/guias/gta-6-coches-vehiculos-confirmados/).
+Entre los vehículos únicos con decoración propia, IGN cita una furgoneta rosa de un restaurante de marisco con el lema «Our Shrimp so Pimp». También menciona un deportivo verde muy parecido al de Fast & Furious, con pintura personalizada y la matrícula HAD YOU, en la casa más grande de Vespucci Island. Lo detallamos en [este artículo sobre el Eclipse](/descubrimientos/gta-6-esconde-el-eclipse-de-fast-furious-donde-esta/). Para ver qué más se ha confirmado, consulta la guía de [coches y vehículos](/guias/gta-6-mejores-coches/).
 
 ## Barcos, remolques, aviones y maquinaria
 

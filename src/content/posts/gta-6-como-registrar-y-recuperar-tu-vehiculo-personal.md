@@ -1,5 +1,5 @@
 ---
-title: "GTA 6: cómo registrar y recuperar tu vehículo personal"
+title: "GTA 6: cómo registrar tu coche personal y recuperarlo si lo pierdes"
 description: "Registra tu coche en un Pay 'n' Spray y recupéralo con ScooterBros si lo pierdes: así funcionan los vehículos personales, robados y confiscados en GTA 6."
 date: 2026-11-19T00:02:30+00:00
 category: guias
@@ -15,7 +15,7 @@ sources:
 
 En GTA 6 puedes robar casi cualquier coche, pero solo los que registres a tu nombre te acompañarán de verdad. Según explica GamesRadar en su guía de propiedad de vehículos, un **vehículo personal** se puede recuperar desde el móvil si lo pierdes o lo destruyes. Uno sin registrar, en cambio, se pierde para siempre.
 
-La diferencia importa porque Leonida tiene, según GamesRadar, más de 157 coches y 29 tipos de motos. Aquí tienes cómo funciona cada caso. Si quieres elegir antes qué coche merece el registro, echa un vistazo a nuestra guía de los [mejores coches de GTA 6](/guias/gta-6-mejores-coches/) y a los [vehículos confirmados](/guias/gta-6-coches-vehiculos-confirmados/).
+La diferencia importa porque Leonida tiene, según GamesRadar, más de 157 coches y 29 tipos de motos. Aquí tienes cómo funciona cada caso. Si quieres elegir antes qué coche merece el registro, echa un vistazo a nuestra guía de los [mejores coches de GTA 6](/guias/gta-6-mejores-coches/).
 
 ## ¿Qué es un vehículo personal en GTA 6?
 

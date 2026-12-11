@@ -36,7 +36,7 @@ const jsonLd = [
   },
 ];
 ---
-<Base title={d.title} description={d.description} image={d.image} type="article" jsonLd={jsonLd} published={d.date} modified={d.updated ?? d.date} lang="en" alternates={{ en: `/en/${g.id}/`, es: d.es }}>
+<Base title={d.title} description={d.description} image={d.image} type="article" jsonLd={jsonLd} published={d.date} modified={d.updated ?? d.date} lang="en" noindex alternates={{ en: `/en/${g.id}/`, es: d.es }}>
   <article class="post">
     <nav class="breadcrumbs"><a href="/en/">GTA 6 guides</a></nav>
     <header>

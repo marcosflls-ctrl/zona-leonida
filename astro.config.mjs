@@ -41,7 +41,7 @@ export default defineConfig({
   site: 'https://zonaleonida.com',
   trailingSlash: 'always',
   integrations: [sitemap({
-    filter: (page) => !page.includes('/buscar/') && !page.includes('/imagenes-oficiales/'),
+    filter: (page) => !page.includes('/buscar/') && !page.includes('/imagenes-oficiales/') && !page.includes('/en/'),
     serialize: (item) => {
       const m = lastmod[new URL(item.url).pathname];
       return m ? { ...item, lastmod: m } : item;

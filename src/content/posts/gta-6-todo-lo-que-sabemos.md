@@ -40,7 +40,7 @@ Este es el resumen de **todo lo que Rockstar ha confirmado de GTA VI** antes de 
 | **Duración** | Unas 80 horas de historia, según Rockstar North |
 | **Modo online** | No anunciado: es una experiencia para un jugador |
 
-Más detalles en [fecha y plataformas](/guias/gta-6-a-que-hora-sale/), [a qué hora sale en tu país](/guias/gta-6-a-que-hora-sale/), [precio y ediciones](/guias/gta-6-precio-ediciones-reservas/), [precio en Latinoamérica](/guias/gta-6-precio-latinoamerica/), [¿saldrá en PC?](/guias/gta-6-pc/) [¿tendrá modo online?](/guias/gta-6-modo-online/), [cuánto dura](/guias/gta-6-cuanto-dura/) y [¿tendrá trucos?](/trucos/gta-6-trucos-claves-ps5-xbox/).
+Más detalles en [precio y ediciones](/guias/gta-6-precio-ediciones-reservas/), [precio en España y Latinoamérica](/guias/gta-6-precio-latinoamerica/), [¿saldrá en PC?](/guias/gta-6-pc/) [¿tendrá modo online?](/guias/gta-6-modo-online/), [cuánto dura](/guias/gta-6-cuanto-dura/) y [¿tendrá trucos?](/trucos/gta-6-trucos-claves-ps5-xbox/).
 
 ## Dónde transcurre: Leonida y Vice City
 
@@ -64,7 +64,7 @@ Por primera vez en la era moderna de la saga hay **una protagonista**: [Lucía C
 - **WAiNK, la app para robar coches de lujo**, que escanea su seguridad y te dice cuánto vale cada uno: [así funciona WAiNK](/guias/gta-6-jugabilidad-todo-lo-confirmado/).
 - **Redes sociales en el juego**, con una parodia de Instagram, aunque Jason y Lucía no publicarán sus golpes: [las redes sociales de GTA 6](/guias/gta-6-jugabilidad-todo-lo-confirmado/).
 - **Radio y pódcast.** Ya hay seis emisoras confirmadas y, por primera vez, pódcast bajo demanda que se escuchan también a pie: [la radio de GTA 6](/guias/gta-6-radio-emisoras-canciones/).
-- **Coches**: Rockstar ya ha enseñado varios con nombre propio. Tienes la lista en [vehículos confirmados](/guias/gta-6-coches-vehiculos-confirmados/).
+- **Coches**: Rockstar ya ha enseñado varios con nombre propio. Tienes la lista en [vehículos confirmados](/guias/gta-6-mejores-coches/).
 
 ## Rendimiento y técnica
 

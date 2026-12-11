@@ -1,5 +1,5 @@
 ---
-title: "Mejores coches de GTA 6: vehículos exclusivos y dónde encontrarlos"
+title: "Coches de GTA 6: los mejores, los exclusivos y dónde encontrarlos"
 description: "Los coches confirmados de GTA 6: Cheetah, Dominator Buggy, Elegy y más, en qué capítulo los desbloqueas y qué edición o suscripción necesitas."
 date: 2026-11-19T00:06:07+01:00
 updated: 2026-12-06T22:02:40+00:00
@@ -116,7 +116,6 @@ Sí hay movilidad gratuita para los suscriptores de GTA+, según Rockstar: alqui
 - **Kit retro para la Vapid Ganado**, la camioneta de Jason: edición Ultimate (Capítulo 1).
 - **Colección de coches clásicos**: encargo de la edición Ultimate para buscar una selección de clásicos abandonados y a medio restaurar. Los restaura Wyman, coleccionista y mecánico de confianza. Está disponible en el Capítulo 2, cuando Wyman contacte después de que consigas el Dominator.
 
-Más modelos en [vehículos confirmados](/guias/gta-6-coches-vehiculos-confirmados/).
 
 ### Cómo se reclaman en el juego
 

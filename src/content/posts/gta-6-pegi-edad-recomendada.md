@@ -55,4 +55,4 @@ Además, puedes poner un **PIN** a las compras para que nadie gaste dinero sin p
 
 **¿Puede un menor de 18 jugarlo?** PEGI lo desaconseja. Al final, la decisión corresponde a los padres, que conocen a sus hijos, pero conviene saber lo que contiene.
 
-**¿Afecta la clasificación al precio o al lanzamiento?** No. Sale igual el 19 de noviembre. Consulta [el precio y las ediciones](/guias/gta-6-precio-ediciones-reservas/) y [a qué hora sale en tu país](/guias/gta-6-a-que-hora-sale/).
+**¿Afecta la clasificación al precio o al lanzamiento?** No. Sale igual el 19 de noviembre. Consulta [el precio y las ediciones](/guias/gta-6-precio-ediciones-reservas/) y [cuánto cuesta en tu país](/guias/gta-6-precio-latinoamerica/).

@@ -46,4 +46,4 @@ IGN apunta que quizá tengas más suerte con un Coil cuya seguridad esté desact
 
 ## Qué significa para ti
 
-Si quieres un eléctrico caro, evita los Coil y busca otro modelo que ya esté abierto. Si te da igual el coche y solo quieres ver la reacción, ten claro que acabarás frente a la policía. Para entender cómo responde la ley a tus delitos, consulta nuestra guía de [jugabilidad y mecánicas confirmadas](/guias/gta-6-jugabilidad-todo-lo-confirmado/) y el listado de [coches y vehículos confirmados](/guias/gta-6-coches-vehiculos-confirmados/).
+Si quieres un eléctrico caro, evita los Coil y busca otro modelo que ya esté abierto. Si te da igual el coche y solo quieres ver la reacción, ten claro que acabarás frente a la policía. Para entender cómo responde la ley a tus delitos, consulta nuestra guía de [jugabilidad y mecánicas confirmadas](/guias/gta-6-jugabilidad-todo-lo-confirmado/) y el listado de [coches y vehículos confirmados](/guias/gta-6-mejores-coches/).

@@ -52,7 +52,7 @@ sources:
 
 *Hora del Este según la PlayStation Store; el resto, convertida desde ella. El 19 de noviembre ya no rige el horario de verano, así que Arizona coincide con la hora de Montaña. Si vives en Puerto Rico, comprueba la hora en tu tienda: puede seguir el desbloqueo de Estados Unidos o el de Latinoamérica.*
 
-Si tienes familia en tu país de origen y queréis empezar a la vez, en la guía de [a qué hora sale GTA 6 en cada país](/guias/gta-6-a-que-hora-sale/) tienes la hora de México, Centroamérica, el Caribe y Sudamérica, con una cuenta atrás.
+Si quieres comparar con lo que cuesta en tu país de origen, tienes los precios de México y Sudamérica en [GTA 6 en España y Latinoamérica](/guias/gta-6-precio-latinoamerica/).
 
 **Para salir de dudas:** entra con tu cuenta en la ficha del juego en la PlayStation Store o en la Microsoft Store. Ahí aparece la hora exacta de desbloqueo para tu región.
 

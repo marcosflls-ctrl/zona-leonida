@@ -99,7 +99,7 @@ Los de vehículos son 21, y la mayoría se desbloquea completando retos por cate
 | Truffade Thrax | Todos los retos de compras | Pendiente |
 | Western Zombie Bobber | Todos los retos criminales | Pendiente |
 
-Para saber qué otros vehículos están confirmados, mira nuestra guía de [coches y vehículos](/guias/gta-6-coches-vehiculos-confirmados/).
+Para saber qué otros vehículos están confirmados, mira nuestra guía de [coches y vehículos](/guias/gta-6-mejores-coches/).
 
 ## Filtros de pantalla: los 16 más curiosos
 

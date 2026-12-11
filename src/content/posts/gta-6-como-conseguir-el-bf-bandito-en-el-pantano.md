@@ -43,6 +43,6 @@ Una vez que tengas el Bandito, entrégalo a Moses para cobrar. La fuente no indi
 
 ## Más coches de la lista de Moses
 
-GamesRadar también tiene guías para el Declasse Vamos y para el Pfister rosa de Vanessa, que según el medio estaba a punto de activarse. Si buscas otros métodos para llevarte coches sin complicaciones, tenemos también nuestro [truco para robar coches de Randy sin rastreador](/guias/gta-6-truco-para-robar-coches-de-randy-sin-rastreador/). Y si quieres ver qué otros vehículos hay en el juego, repasa la [lista de coches y vehículos confirmados](/guias/gta-6-coches-vehiculos-confirmados/).
+GamesRadar también tiene guías para el Declasse Vamos y para el Pfister rosa de Vanessa, que según el medio estaba a punto de activarse. Si buscas otros métodos para llevarte coches sin complicaciones, tenemos también nuestro [truco para robar coches de Randy sin rastreador](/guias/gta-6-truco-para-robar-coches-de-randy-sin-rastreador/). Y si quieres ver qué otros vehículos hay en el juego, repasa la [lista de coches y vehículos confirmados](/guias/gta-6-mejores-coches/).
 
 Queda por saber con exactitud qué hace que el conductor abandone el buggy. Cuando lo tengamos claro, actualizaremos esta guía.

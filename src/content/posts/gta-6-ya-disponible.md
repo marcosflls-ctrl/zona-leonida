@@ -39,7 +39,7 @@ El juego se desbloquea a medianoche de cada país, así que llega escalonado. Co
 | 06:00 del jueves 19 | Colombia, Perú, Ecuador, Panamá y Cuba |
 | 07:00 del jueves 19 | México y Centroamérica |
 
-La tabla completa, país a país, está en [a qué hora sale GTA 6](/guias/gta-6-a-que-hora-sale/).
+El precio en cada país está en [GTA 6 en España y Latinoamérica](/guias/gta-6-precio-latinoamerica/).
 
 ## Si todavía no te deja jugar
 
@@ -61,7 +61,7 @@ Todos los fallos conocidos y cómo se arreglan están en [GTA 6 no funciona: pro
 - [Todo lo que sabemos de GTA 6](/guias/gta-6-todo-lo-que-sabemos/)
 - [El mapa de Leonida](/guias/gta-6-mapa-leonida/)
 - [Los personajes](/guias/gta-6-personajes/)
-- [Coches y vehículos confirmados](/guias/gta-6-coches-vehiculos-confirmados/)
+- [Coches y vehículos confirmados](/guias/gta-6-mejores-coches/)
 - [Controles en PS5 y Xbox](/guias/gta-6-controles-ps5-xbox/)
 - [Consejos para tus primeras horas](/guias/gta-6-consejos-primeras-horas/)
 - [Ajustes gráficos](/guias/gta-6-ajustes-calidad-rendimiento/)

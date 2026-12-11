@@ -42,9 +42,9 @@ const path = Astro.url.pathname;
   <meta property="og:type" content={type} />
   <meta property="og:site_name" content={SITE.name} />
   <meta property="og:locale" content={en ? 'en_US' : SITE.locale} />
-  {alternates?.es && <link rel="alternate" hreflang="es" href={abs(alternates.es)} />}
-  {alternates?.en && <link rel="alternate" hreflang="en" href={abs(alternates.en)} />}
-  {alternates?.es && <link rel="alternate" hreflang="x-default" href={abs(alternates.es)} />}
+  {!noindex && alternates?.es && <link rel="alternate" hreflang="es" href={abs(alternates.es)} />}
+  {!noindex && alternates?.en && <link rel="alternate" hreflang="en" href={abs(alternates.en)} />}
+  {!noindex && alternates?.es && <link rel="alternate" hreflang="x-default" href={abs(alternates.es)} />}
   <meta property="og:title" content={title} />
   <meta property="og:description" content={description} />
   <meta property="og:url" content={canonical} />
@@ -96,7 +96,6 @@ const path = Astro.url.pathname;
         <a href="/personajes/" aria-current={path.startsWith('/personajes/') ? 'page' : undefined}>Personajes</a>
         <a href="/trailers/" aria-current={path.startsWith('/trailers/') ? 'page' : undefined}>Tráilers</a>
         <a href="/imagenes-oficiales/" aria-current={path.startsWith('/imagenes-oficiales/') ? 'page' : undefined}>Imágenes</a>
-        <a href={alternates?.en ?? '/en/'} lang="en">English</a>
       </nav>
       )}
     </div>
@@ -155,7 +154,7 @@ const path = Astro.url.pathname;
           <a href="/mapa/">Mapa</a>
         </nav>
         <nav aria-label="Lo más consultado"><h2>Lo más consultado</h2>
-          <a href="/guias/gta-6-a-que-hora-sale/">¿A qué hora sale GTA 6?</a>
+          <a href="/guias/gta-6-precio-latinoamerica/">Precio en tu país</a>
           <a href="/guias/gta-6-precarga-como-descargar/">Cómo precargarlo</a>
           <a href="/guias/te-cabe-gta-6/">¿Te cabe GTA 6?</a>
           <a href="/guias/gta-6-precio-ediciones-reservas/">Precio y ediciones</a>
@@ -167,8 +166,7 @@ const path = Astro.url.pathname;
           <a href="/politica-editorial/">Política editorial</a>
           <a href="/envia-tu-captura/">Envía tu captura</a>
           <a href="/contacto/">Contacto</a>
-          <a href={alternates?.en ?? '/en/'} lang="en">English</a>
-        </nav>
+          </nav>
         <nav aria-label="Legal"><h2>Legal</h2>
           <a href="/aviso-legal/">Aviso legal</a>
           <a href="/privacidad/">Privacidad</a>

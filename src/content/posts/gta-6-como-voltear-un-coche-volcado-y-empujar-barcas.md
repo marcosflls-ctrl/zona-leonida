@@ -41,4 +41,4 @@ Si la barca está en tierra, la misma acción te sirve para devolverla al agua.
 
 GamesRadar solo menciona los botones de PS5 y Xbox, y habla de coches y barcas. No concreta si funciona igual con otros tipos de vehículo ni indica el control exacto en otras plataformas. Si lo pruebas con algo distinto, puede que el resultado cambie.
 
-Para situarte mejor en el resto de mecánicas, repasa [todo lo confirmado sobre la jugabilidad](/guias/gta-6-jugabilidad-todo-lo-confirmado/) y la lista de [coches y vehículos confirmados](/guias/gta-6-coches-vehiculos-confirmados/). Un coche volcado en mitad de una persecución ya no tiene por qué ser el final de tu huida, siempre que tengas un momento para darle la vuelta.
+Para situarte mejor en el resto de mecánicas, repasa [todo lo confirmado sobre la jugabilidad](/guias/gta-6-jugabilidad-todo-lo-confirmado/) y la lista de [coches y vehículos confirmados](/guias/gta-6-mejores-coches/). Un coche volcado en mitad de una persecución ya no tiene por qué ser el final de tu huida, siempre que tengas un momento para darle la vuelta.
