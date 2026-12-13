@@ -2,13 +2,15 @@
 title: "Secretos y easter eggs de GTA 6: lo que han descubierto los jugadores"
 description: "Bigfoot, el piso de Dexter, el huevo de la torre de radio, ovnis y guiños a GTA 5 y Red Dead: los secretos de GTA 6 que ya han encontrado los jugadores."
 date: 2026-11-19T14:30:00+01:00
-updated: 2026-12-11T18:02:18+00:00
+updated: 2026-12-13T20:01:33+00:00
 category: descubrimientos
 tags: [secretos, easter-eggs, descubrimientos]
 image: /img/oficial/monte-kalaga-1.webp
 imageAlt: "Parque nacional del monte Kalaga, imagen oficial de GTA 6"
 imageCredit: "Rockstar Games"
 sources:
+  - name: "VGC: Torres del Hombre Planeador y código del cobertizo (69185)"
+    url: "https://www.videogameschronicle.com/guide/gta-6-gliding-man-mystery-all-fire-tower-locations-clues-and-shed-code-explained/"
   - name: "GTA Boom: The Legends of Ratface: 36 cartas coleccionables (parodia de Batman)"
     url: "https://www.gtaboom.com/gta-6-is-hiding-a-36-card-batman-parody-called-the-legends-of-ratface-634d"
   - name: "YouTube: Criatura de sombra en el faro de Leonida (reto Break the Fourth Wall)"
@@ -48,6 +50,18 @@ sources:
 GTA 6 lleva unas horas en la calle y los jugadores ya están encontrando secretos por todo Leonida: criaturas míticas, guiños a otros juegos de Rockstar y escenas que solo salen si haces algo raro. Estos son los que ya están comprobados.
 
 ## Últimos descubrimientos
+
+### Torres del Hombre Planeador y código del cobertizo (69185)
+
+En el Parque Nacional Monte Kalaga hay varias torres de vigilancia de incendios relacionadas con el misterio del "Hombre Planeador":
+
+- **Torre Switchback**: diario naranja en la parte superior de la torre.
+- **Torre Kalaga**: diario en lo alto de la torre.
+- **Torre Stone Hills**: además de la cabaña principal, hay un cobertizo cerrado con otro diario. El código de acceso al cobertizo es **69185**.
+
+La torre Moreau está quemada, pero según el artículo todavía se puede escalar. Los diarios se mencionan entre sí, así que conviene visitarlas todas. Un helicóptero facilita los desplazamientos.
+
+*Descubierto por VGC en [VGC](https://www.videogameschronicle.com/guide/gta-6-gliding-man-mystery-all-fire-tower-locations-clues-and-shed-code-explained/) · 13 de diciembre · ⚠️ Sin comprobar*
 
 ### The Legends of Ratface: 36 cartas coleccionables (parodia de Batman)
 
