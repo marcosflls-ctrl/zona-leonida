@@ -2,7 +2,7 @@
 title: "Mapa de GTA 6: zonas de Leonida, tamaño y ubicaciones clave"
 description: "Vice City, Leonida Keys, Grassrivers, Port Gellhorn, Ambrosia y Mount Kalaga: así es el mapa de GTA 6 según lo que ha mostrado Rockstar."
 date: 2026-10-09T12:15:00+02:00
-updated: 2026-12-11T18:02:07+00:00
+updated: 2026-12-13T16:01:50+00:00
 category: guias
 pilar: true
 orden: 10
@@ -11,6 +11,8 @@ image: /img/oficial/vice-city-4.webp
 imageAlt: "Vice City, imagen oficial de GTA 6"
 imageCredit: "Rockstar Games"
 sources:
+  - name: "YouTube: Pecios de Kenton: dónde están los tesoros submarinos"
+    url: "https://www.youtube.com/watch?v=UGUvQMJ4u7k"
   - name: "GTA BOOM: Cómo volver a encontrar a Kyle en Farm Fix (Belville)"
     url: "https://www.gtaboom.com/gta-6-second-sighting-kyle-farm-fix-d8b6"
   - name: "YouTube: Kitty Litter: las 20 ubicaciones de los laboratorios"
@@ -30,6 +32,19 @@ sources:
 GTA 6 transcurre en **Leonida**, el estado ficticio inspirado en Florida, y su gran ciudad es **Vice City**. Estas son las zonas que Rockstar ha mostrado oficialmente antes del lanzamiento. Puedes explorarlas también en nuestro **[mapa interactivo de Leonida](/mapa/)**. Cuando salga el juego, esta página se convertirá en la guía completa del mapa.
 
 ## Últimos descubrimientos
+
+### Pecios de Kenton: dónde están los tesoros submarinos
+
+Kenton ofrece el equipo de buceo al empezar la misión *Island Dreams*. Después aparecen varios pecios hundidos con tesoros que recoger bajo el agua:
+
+- **Nuestra Señora de la Noche**: gema púrpura, candelabro antiguo, estatua de serpentina, pipa de dragón, santo de marfil, guantelete de peltre y doblón manchado.
+- **Nuestra Señora de la Ética Laxa**: cáliz dorado, colgante dorado, doblón machacado, cuchara ceremonial y tabaquera antigua.
+- **Urca de Cinco Torres**: doblón oxidado, máscara ceremonial, guante dorado, plato ceremonial, copa de ojos de jade y collar sagrado.
+- **Bobcat Dive Site**: hebilla de pirata, silbato del capitán, reloj de sol de marfil, reloj de arena naval, plato de cerámica y astrolabio.
+
+<figure class="yt-guia" data-id="UGUvQMJ4u7k" data-autor="IGN"></figure>
+
+*Descubierto por IGN en [YouTube](https://www.youtube.com/watch?v=UGUvQMJ4u7k) · 13 de diciembre · ✅ Comprobado*
 
 ### Cómo volver a encontrar a Kyle en Farm Fix (Belville)
 
