@@ -1,9 +1,5 @@
 {
  "urls": [
-  "https://vandal.elespanol.com/noticia/2026314022/el-ceo-de-taketwo-afirma-que-gta-se-disfruta-igual-en-consolas-que-en-pc-tienden-a-ser-lo-mismo/",
-  "https://vandal.elespanol.com/noticia/2026314021/tendremos-que-esperar-otros-13-anos-para-gta-7-taketwo-habla-del-futuro-de-la-saga-tras-gta-6/",
-  "https://www.rockstargames.com/es/newswire/article/89834o94713o21/pre-load-grand-theft-auto-vi-now",
-  "https://vandal.elespanol.com/noticia/2026314025/taketwo-resucitara-algunas-de-sus-sagas-olvidadas-anuncia-strauss-zelnick/",
   "https://insider-gaming.com/gta-6-might-be-the-most-pre-ordered-game-ever-according-to-data/",
   "https://www.eurogamer.es/grand-theft-auto-6-ira-a-30-fps-en-todas-las-consolas-rockstar-detalla-las-mejoras-en-ps5-pro",
   "https://www.hobbyconsolas.com/videojuegos/gta-6-estrena-nuevo-trailer-confirmando-pssr-ray-tracing-ps5-pro-disponibilidad-xbox-cloud-gaming-precarga-ya-disponible_7059376_0.html",
@@ -2999,12 +2995,13 @@
   "https://www.videogameschronicle.com/guide/gta-6-kitty-litter-lab-locations/",
   "https://www.youtube.com/watch?v=ewU_aYnhr4E",
   "https://www.youtube.com/watch?v=XAcDV9baIQc",
-  "https://vandal.elespanol.com/noticia/2026348004/the-witcher-4-consigue-su-primer-hito-mas-de-1-millon-en-listas-de-deseados-en-las-primeras-24-horas/"
+  "https://vandal.elespanol.com/noticia/2026348004/the-witcher-4-consigue-su-primer-hito-mas-de-1-millon-en-listas-de-deseados-en-las-primeras-24-horas/",
+  "https://rockstarintel.com/how-to-create-tommy-vercettis-iconic-outfits-in-gta-vi/",
+  "https://www.ign.com/articles/microsoft-issues-statement-after-ai-moderation-incorrectly-banned-xbox-users-for-unlocking-profanity-riddled-gta-6-achievement",
+  "https://rockstarintel.com/the-psychological-effect-gta-vi-is-having-on-players/",
+  "https://rockstarintel.com/a-taiwanese-flag-in-gta-vi-has-angered-chinese-players/"
  ],
  "titles": [
-  "habra un apago n mundial justo antes de gta 6 esto es todo lo que sabemos del supuesto apago n del 17 de noviembre",
-  "juega gratis a la temporada 3 de nba 2k27 por ser miembro de gta como parte de la colaboracio n con gta 6",
-  "el formato fi sico agoniza pero nintendo ha conseguido un hito con zelda ocarina of time remake que no se vei a en an os",
   "devolver digital vuelve a tirar de simpati a para promocionar el lanzamiento ma s deseado del 19 de noviembre y te lo regala si borras tu precarga de gta 6",
   "roban los carteles de gta 6 que rockstar puso en marquesinas y los venden por hasta 60 euros en wallapop",
   "gta vi is making gta v sell more copies this month",
@@ -4501,13 +4498,12 @@
   "gta 6 drove red dead redemption 2 gta 4 to new peak player counts",
   "gta 6 spin on this walkthrough tyrone s final kitty litter mission",
   "gta 6 all kitty litter lab locations where to find all drug labs north balsero code",
-  "the witcher 4 consigue su primer hito ma s de 1 millo n en listas de deseados en las primeras 24 horas"
+  "the witcher 4 consigue su primer hito ma s de 1 millo n en listas de deseados en las primeras 24 horas",
+  "microsoft issues statement after ai moderation incorrectly banned xbox users for unlocking profanity riddled gta 6 achievement",
+  "the psychological effect gta vi is having on players",
+  "a taiwanese flag in gta vi has angered chinese players"
  ],
  "escritos": [
-  {
-   "title": "GTA 6 en Xbox Series: el glitch no da 60 fps, solo 36",
-   "url": "/noticias/gta-6-en-xbox-series-el-glitch-no-da-60-fps-solo-36/"
-  },
   {
    "title": "GTA 6 llega a la nube de PS Plus Premium en PS5 y PS Portal",
    "url": "/noticias/gta-6-llega-a-la-nube-de-ps-plus-premium-en-ps5-y-ps-portal/"
@@ -4823,6 +4819,10 @@
   {
    "title": "GTA 6 gana el Game of the Year de The Game Awards 2026",
    "url": "/noticias/gta-6-gana-el-game-of-the-year-de-the-game-awards-2026/"
+  },
+  {
+   "title": "GTA 6: una bandera de Taiwán indigna a jugadores chinos",
+   "url": "/noticias/gta-6-una-bandera-de-taiwan-indigna-a-jugadores-chinos/"
   }
  ],
  "feeds_iniciados": [
