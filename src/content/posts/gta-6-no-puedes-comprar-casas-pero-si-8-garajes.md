@@ -56,7 +56,7 @@ El más barato es Mitchell Auto Center. Si los compras todos, el total sale a 16
 
 ### Ojo con registrar el coche
 
-Aparcar un vehículo en un garaje no basta para que cuente como coche guardado. Tienes que registrarlo con el sistema de registro de vehículos del juego, o no podrás recuperarlo después. Puedes hacerlo en un Pay 'N' Spray o en casa de Moses.
+Aparcar un vehículo en un garaje no basta para que cuente como coche guardado. Tienes que registrarlo con el sistema de registro de vehículos del juego, o no podrás recuperarlo después. Puedes hacerlo en un Pay 'N' Spray o en casa de Moses: te explicamos los pasos y los precios en [cómo registrar un coche o una moto](/guias/gta-6-como-registrar-y-recuperar-tu-vehiculo-personal/).
 
 Si te interesa llenar los garajes, consulta nuestra guía de [coches y vehículos confirmados](/guias/gta-6-mejores-coches/) y el [mapa de Leonida](/guias/gta-6-mapa-leonida/) para situar cada zona.
 
