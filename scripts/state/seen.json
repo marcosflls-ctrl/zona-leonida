@@ -1,10 +1,5 @@
 {
  "urls": [
-  "https://insider-gaming.com/gta-6-might-be-the-most-pre-ordered-game-ever-according-to-data/",
-  "https://www.eurogamer.es/grand-theft-auto-6-ira-a-30-fps-en-todas-las-consolas-rockstar-detalla-las-mejoras-en-ps5-pro",
-  "https://www.hobbyconsolas.com/videojuegos/gta-6-estrena-nuevo-trailer-confirmando-pssr-ray-tracing-ps5-pro-disponibilidad-xbox-cloud-gaming-precarga-ya-disponible_7059376_0.html",
-  "https://vandal.elespanol.com/noticia/2026314026/gta-6-ira-a-30-fps-en-todas-las-consolas-y-rockstar-confirma-estas-mejoras-en-ps5-pro/",
-  "https://www.gamesradar.com/games/grand-theft-auto/gta-6-wont-run-at-60fps-even-on-ps5-pro-but-sonys-console-does-have-an-exclusive-ray-traced-shadows-and-pssr/",
   "https://www.hobbyconsolas.com/videojuegos/gta-6-estrena-nuevo-trailer-confirmando-pssr-ray-tracing-ps5-pro-disponibilidad-xbox-cloud-gaming-precarga-ya-disponible_7059376_0.html",
   "https://www.dexerto.com/gta/gta-6-boss-sends-warning-to-pirates-who-make-ai-generated-pc-version-before-official-release-3426850/",
   "https://www.dexerto.com/gta/rockstar-made-a-real-life-gta-6-vice-city-supercar-you-can-actually-buy-for-1m-3426772/",
@@ -2999,13 +2994,14 @@
   "https://rockstarintel.com/how-to-create-tommy-vercettis-iconic-outfits-in-gta-vi/",
   "https://www.ign.com/articles/microsoft-issues-statement-after-ai-moderation-incorrectly-banned-xbox-users-for-unlocking-profanity-riddled-gta-6-achievement",
   "https://rockstarintel.com/the-psychological-effect-gta-vi-is-having-on-players/",
-  "https://rockstarintel.com/a-taiwanese-flag-in-gta-vi-has-angered-chinese-players/"
+  "https://rockstarintel.com/a-taiwanese-flag-in-gta-vi-has-angered-chinese-players/",
+  "https://www.hobbyconsolas.com/videojuegos/descubren-que-forma-hacer-un-atraco-perfecto-limpio-gta-6-es-tambien-forma-mas-sucia-tirando-estiercol-su-interior_7073024_0.html",
+  "https://www.3djuegos.com/seleccion/noticias/algunos-mejores-juegos-ano-estan-a-minimo-historico-dia-iva-mediamarkt-gta-vi-ocarina-of-time",
+  "https://www.hobbyconsolas.com/videojuegos/descubren-que-forma-hacer-un-atraco-perfecto-limpio-gta-6-es-tambien-forma-mas-sucia-tirando-estiercol-su-interior_7073024_0.html",
+  "https://www.dexerto.com/gta/xbox-responds-as-gta-6-players-get-banned-for-completing-missions-3436383/",
+  "https://www.rockstargames.com/es/newswire/article/89834o94713o21/pre-load-grand-theft-auto-vi-now"
  ],
  "titles": [
-  "devolver digital vuelve a tirar de simpati a para promocionar el lanzamiento ma s deseado del 19 de noviembre y te lo regala si borras tu precarga de gta 6",
-  "roban los carteles de gta 6 que rockstar puso en marquesinas y los venden por hasta 60 euros en wallapop",
-  "gta vi is making gta v sell more copies this month",
-  "gta 6 mete miedo a ea madden nfl 27 pide que no lo borres para hacer espacio a los 200 gb del juego de rockstar",
   "nunca lo habi amos visto gabe newell no trata como esclavos a la tripulacio n de su millonario yate y hay quien lo ve como una rareza",
   "gta 6 global release times confirmed here s how to play early via the new zealand trick",
   "gta 6 revela su impresionante sistema meteorolo gico tormentas tropicales niebla y un clima que cambia segu n la regio n",
@@ -4501,13 +4497,13 @@
   "the witcher 4 consigue su primer hito ma s de 1 millo n en listas de deseados en las primeras 24 horas",
   "microsoft issues statement after ai moderation incorrectly banned xbox users for unlocking profanity riddled gta 6 achievement",
   "the psychological effect gta vi is having on players",
-  "a taiwanese flag in gta vi has angered chinese players"
+  "a taiwanese flag in gta vi has angered chinese players",
+  "algunos de los mejores juegos del an o esta n a mi nimo histo rico en el di a sin iva de mediamarkt gta vi ocarina of time y ma s",
+  "descubren que la forma de hacer un atraco perfecto o limpio en gta 6 es tambie n la forma ma s sucia tirando estie rcol a su interior",
+  "xbox responds as gta 6 players get banned for completing missions",
+  "precarga ya grand theft auto vi"
  ],
  "escritos": [
-  {
-   "title": "GTA 6 llega a la nube de PS Plus Premium en PS5 y PS Portal",
-   "url": "/noticias/gta-6-llega-a-la-nube-de-ps-plus-premium-en-ps5-y-ps-portal/"
-  },
   {
    "title": "GTA 6 PC: Rockstar cierra el servidor de un port no oficial",
    "url": "/noticias/gta-6-pc-rockstar-cierra-el-servidor-de-un-port-no-oficial/"
@@ -4823,6 +4819,10 @@
   {
    "title": "GTA 6: una bandera de Taiwán indigna a jugadores chinos",
    "url": "/noticias/gta-6-una-bandera-de-taiwan-indigna-a-jugadores-chinos/"
+  },
+  {
+   "title": "GTA 6 ya se puede precargar para el 19 de noviembre",
+   "url": "/noticias/gta-6-ya-se-puede-precargar-para-el-19-de-noviembre/"
   }
  ],
  "feeds_iniciados": [
