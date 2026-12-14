@@ -117,7 +117,7 @@ Con sus 3.790 millones, Rockstar asegura que GTA 6 supera a *Vengadores: Endgame
 ## El efecto en otros juegos y en las tiendas
 
 - **Call of Duty** perdió un 42 % de jugadores diarios el fin de semana del estreno, de 7,6 a 4,4 millones, según Alinea Analytics. Es una estimación, no un dato de Activision.
-- **Los GTA antiguos** batieron sus récords en Steam: GTA 4 llegó a 14.457 jugadores a la vez, según SteamDB. En móviles, las descargas de juegos de GTA pasaron de 590.000 a 2,3 millones en una semana, según AppMagic.
+- **Los GTA antiguos** batieron sus récords en Steam: GTA 4 llegó a 14.457 jugadores a la vez, según SteamDB. En móviles, las descargas de juegos de GTA pasaron de 590.000 a 2,3 millones en una semana, según AppMagic. Para comparar con otra época, mira [cuánto costó y cuánto vendió GTA San Andreas](/guias/gta-san-andreas-cuanto-costo-presupuesto-precio-ventas/).
 - **Las PS5 siguen agotadas en España:** ninguna de las ocho grandes cadenas que sigue [Chollo Consolas](https://cholloconsolas.es/precio/ps5-stock.html) tenía PS5 ni PS5 Pro tras el estreno, coincidiendo con el Black Friday, y el 10 de diciembre seguían sin ninguna, ni la Digital, ni la de lector, ni la Pro. Desde el 29 de noviembre ha vuelto 19 veces, casi siempre durante unos minutos: la última, el lunes 7 en GAME, como mucho dos minutos. Si aún no tienes consola, mira [qué consola comprar para GTA 6](/noticias/gta-6-que-consola-comprar-y-por-que-no-hay-ofertas/).
 - **El primer Platino:** lo consiguió Danpool85 en PS5 a los pocos días, según PSNProfiles, con la ventaja de haber tenido el juego antes del lanzamiento. Si vas a por él, tienes la [lista de trofeos y logros](/guias/gta-6-trofeos-logros/).
 

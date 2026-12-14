@@ -63,6 +63,6 @@ GTA 6 cambia el planteamiento: hay **dos protagonistas**, [Jason](/personajes/ja
 
 ## ¿Hace falta jugar al Vice City original?
 
-No. La historia de GTA 6 es independiente y no hace falta conocer la de Tommy Vercetti. Pero si quieres reconocer los guiños, *GTA: The Trilogy – The Definitive Edition* incluye Vice City remasterizado para las consolas actuales, y salió en noviembre de 2021.
+No. La historia de GTA 6 es independiente y no hace falta conocer la de Tommy Vercetti. Pero si quieres reconocer los guiños, *GTA: The Trilogy – The Definitive Edition* incluye Vice City remasterizado para las consolas actuales, y salió en noviembre de 2021. La trilogía trae también San Andreas: aquí tienes [cuánto costó hacerlo y cuánto vendió](/guias/gta-san-andreas-cuanto-costo-presupuesto-precio-ventas/).
 
 ¿Quieres saber más de la nueva Vice City? Repasa [todo lo que sabemos de GTA 6](/guias/gta-6-todo-lo-que-sabemos/) y mira [todas las imágenes oficiales](/imagenes-oficiales/).

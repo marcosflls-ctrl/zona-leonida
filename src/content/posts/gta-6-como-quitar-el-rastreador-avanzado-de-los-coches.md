@@ -51,7 +51,7 @@ Puedes robar un coche con rastreador avanzado y conducirlo sin límite. El incon
 
 ## Cómo quitar los rastreadores amarillos (estándar)
 
-Aquí no hay que esperar. Lleva el coche a cualquier Pay 'N' Spray y regístralo.
+Aquí no hay que esperar. Lleva el coche a cualquier Pay 'N' Spray y regístralo. Tienes los precios y el paso a paso en [cómo registrar un coche o una moto](/guias/gta-6-como-registrar-y-recuperar-tu-vehiculo-personal/).
 
 Mientras lo tengas puesto, la policía recibirá aviso si dejas el vehículo parado. Por eso conviene no detenerte. Según la fuente, estos coches suelen ser menos lujosos y rápidos que los que llevan el rastreador rojo, así que son la opción más práctica al principio.
 

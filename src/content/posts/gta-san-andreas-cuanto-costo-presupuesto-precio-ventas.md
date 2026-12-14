@@ -2,6 +2,7 @@
 title: "¿Cuánto costó GTA San Andreas? Presupuesto, precio y ventas frente a GTA 6"
 description: "GTA San Andreas costó menos de 10 millones de dólares, se vendía a 50 y ha superado los 27,5 millones de copias. Todas sus cifras, comparadas con las de GTA 6."
 date: 2026-12-11T15:00:00+01:00
+updated: 2026-12-14T12:00:00+01:00
 category: guias
 tags: [san-andreas, historia, presupuesto, ventas, desarrollo]
 image: /img/banco/dinero-1.webp
@@ -19,6 +20,8 @@ sources:
     url: "https://gamedeveloper.com/press-release/rockstar-games-ships-grand-theft-auto-san-andreas-for-playstation2"
   - name: "3DJuegos: GTA San Andreas (fecha de PC y Xbox)"
     url: "https://www.3djuegos.com/juegos/grand-theft-auto-san-andreas/"
+  - name: "Fox News (Reuters): ventas de videojuegos en EE. UU. en octubre de 2004, según NPD"
+    url: "https://www.foxnews.com/story/video-game-sales-up-35-percent-in-october"
   - name: "Kotaku: lo que ha costado cada GTA y su consola de lanzamiento"
     url: "https://kotaku.com/this-is-the-most-expensive-its-ever-been-to-buy-a-new-gta-and-a-playstation-to-play-it-on-2000712281"
 ---
@@ -32,12 +35,13 @@ sources:
 | Presupuesto de desarrollo | Menos de 10 millones de dólares | The Wall Street Journal (diciembre de 2004), recogido por Vandal y VGChartz |
 | Equipo | Unas 75 personas durante casi dos años | Wikipedia |
 | Precio de salida en EE. UU. | Unos 50 dólares (PS2) | Vandal |
+| Ventas en sus primeros días en EE. UU. | Unos 2,1 millones de copias y más de 100 millones de dólares, del 26 al 31 de octubre de 2004 | NPD, recogido por Reuters |
 | Ventas en los primeros 16 meses | Más de 12 millones de copias | Vandal |
 | Ingresos en esos 16 meses | Unos 600 millones de dólares (estimación) | Vandal |
 | Ventas totales | Más de 27,5 millones de copias | Take-Two (septiembre de 2011), según VGChartz |
 | Lanzamiento | 26 de octubre de 2004 en EE. UU. y 29 de octubre en Europa (PS2) | Rockstar |
 
-## ¿Cuánto costó hacer GTA San Andreas?
+## ¿Cuánto costó hacer GTA San Andreas? Su presupuesto
 
 La cifra más citada es **menos de 10 millones de dólares**, publicada por The Wall Street Journal en diciembre de 2004, dos meses después del lanzamiento. Ajustado a la inflación, serían unos **17 o 18 millones de dólares de hoy**. Para hacerte una idea, Vandal lo compara con lo que costó Clair Obscur: Expedition 33, un juego de un estudio pequeño.
 
@@ -45,19 +49,30 @@ No es un dato oficial: Rockstar nunca ha publicado el presupuesto. Hay quien da 
 
 Lo que sí se sabe es cómo se hizo: lo desarrolló **Rockstar North**, en Escocia, con un equipo de **unas 75 personas** durante casi dos años, apenas dos años después de Vice City. Rockstar llegó a retrasar otro de sus juegos, The Warriors, para dedicar más gente a San Andreas.
 
+### Por qué verás cifras distintas
+
+Si buscas el presupuesto de GTA San Andreas encontrarás desde «menos de 10 millones» hasta «más de 20». Suele deberse a tres cosas:
+
+- **No hay dato oficial.** Todas las cifras vienen de la prensa, no de Rockstar ni de Take-Two.
+- **Se mezclan dólares de 2004 y de hoy.** Diez millones de entonces son unos 17 o 18 de ahora.
+- **No siempre se cuenta lo mismo.** Desarrollar el juego es una cosa; anunciarlo, fabricar los discos y distribuirlos es otra.
+
 ## ¿Cuánto costaba GTA San Andreas cuando salió?
 
 En Estados Unidos salió a **50 dólares**, el precio estándar de los grandes juegos de PS2 de la época (GTA 3 había salido al mismo precio en 2001, según Kotaku). Con la inflación, esos 50 dólares equivalen hoy a **unos 85 dólares**, según nuestro cálculo aproximado: algo más que los 79,99 de la edición estándar de GTA 6.
 
 Salió primero en **PS2**: el **26 de octubre de 2004** en Estados Unidos y el **29 de octubre** en España y el resto de Europa. Las versiones de **PC y Xbox** llegaron el **10 de junio de 2005**. Después ha salido en PS3, Xbox 360, móviles y en la Definitive Edition de 2021 para las consolas actuales.
 
-## ¿Cuánto vendió y cuánto dinero generó?
+¿Y en España o en Latinoamérica? No hemos encontrado una fuente fiable con el precio de 2004 en esos mercados, así que preferimos no dar una cifra.
 
+## ¿Cuánto vendió y cuánto dinero recaudó?
+
+- **Unos 2,1 millones de copias en sus primeros días en Estados Unidos**, del 26 al 31 de octubre de 2004, con **más de 100 millones de dólares** en las tiendas, según los datos de NPD que recogió Reuters. Es decir, en menos de una semana y en un solo país recaudó diez veces lo que se calcula que costó desarrollarlo.
 - **Más de 12 millones de copias en sus primeros 16 meses.** A 50 dólares cada una, salen **unos 600 millones de dólares**, según el cálculo que recoge Vandal. Es una estimación de lo que pagaron los jugadores: no descuenta rebajas ni lo que se quedan tiendas y distribuidores, así que lo que ingresó Take-Two fue menos.
 - **Más de 27,5 millones de copias en total**, la última cifra oficial de Take-Two, de septiembre de 2011, sumando todas las plataformas. Con las reediciones posteriores, Vandal calcula que ronda ya los 30 millones, aunque no hay un dato oficial nuevo.
 - Fue el **juego más vendido de 2004** y sigue siendo **el más vendido de PS2**.
 
-Dicho de otra forma: por cada dólar que costó desarrollarlo, generó decenas en ventas, y sin DLC, sin modo online de pago y sin microtransacciones.
+Dicho de otra forma: si costó 10 millones y generó 600, son **unos 60 dólares en ventas por cada dólar de desarrollo** (cuenta nuestra con esas dos estimaciones), y sin DLC, sin modo online de pago y sin microtransacciones.
 
 ## GTA San Andreas frente a GTA 6
 
@@ -79,6 +94,8 @@ En presupuesto, GTA 6 está en otra liga: aunque Rockstar no ha dado la cifra, t
 
 **¿Cuántas copias ha vendido GTA San Andreas?** Más de 27,5 millones, según la última cifra oficial de Take-Two (2011).
 
-**¿Cuánto dinero generó?** Unos 600 millones de dólares en sus primeros 16 meses, según una estimación a partir de sus ventas y su precio.
+**¿Cuánto dinero recaudó GTA San Andreas?** Más de 100 millones de dólares en sus primeros días en Estados Unidos, según NPD, y unos 600 millones en sus primeros 16 meses, según una estimación a partir de sus ventas y su precio.
+
+**¿Cuánto tardaron en hacer GTA San Andreas?** Casi dos años, con un equipo de unas 75 personas.
 
 ¿Quieres ver qué queda de aquella época en el juego nuevo? Mira [cómo ha cambiado Vice City de 2002 a GTA 6](/guias/gta-6-vice-city-2002-vs-gta-6/).
