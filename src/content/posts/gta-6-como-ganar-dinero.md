@@ -2,7 +2,7 @@
 title: "Cómo ganar dinero rápido en GTA 6: los mejores métodos por capítulo"
 description: "Cómo ganar dinero en GTA 6 por capítulos: de atracos a tiendas al golpe a una cámara acorazada que, según Meristation, deja unos 200.000 dólares."
 date: 2026-11-19T01:05:38+01:00
-updated: 2026-12-01T00:05:53+00:00
+updated: 2026-12-16T10:01:25+00:00
 category: guias
 draft: false
 tags: [dinero, guia, golpes, negocios]
@@ -10,6 +10,8 @@ image: /img/oficial/jason-duval-6.webp
 imageAlt: "Jason Duval, imagen oficial de GTA 6"
 imageCredit: "Rockstar Games"
 sources:
+  - name: "Dexerto: Atraco a joyerías con esparcidor de estiércol sin alertar a la policía"
+    url: "https://www.dexerto.com/gta/gta-6-players-are-using-overpowered-poop-to-pull-off-perfect-heists-without-cops-showing-up-3437083/"
   - name: "YouTube: Robo de cajeros automáticos: botín y mejora clave"
     url: "https://www.youtube.com/watch?v=gCmnaPvU070"
   - name: "YouTube: Vender cartas de NINE1NINE Dancers en casas de empeño"
@@ -41,6 +43,18 @@ Rockstar ha explicado que en GTA 6 el dinero importa más que en anteriores entr
 Según GamesRadar, la mejor forma de ganar dinero rápido es arriesgarte con el crimen, y las opciones cambian capítulo a capítulo. Al empezar, lo más práctico es robar tiendas. A largo plazo, según Meristation, lo más rentable es el golpe a la cámara acorazada de un banco al final del capítulo 4, que puede dejar unos 200.000 dólares.
 
 ## Últimos descubrimientos
+
+### Atraco a joyerías con esparcidor de estiércol sin alertar a la policía
+
+Un método de robo poco convencional. Según Dexerto, si enganchas un esparcidor de estiércol a un tractor y rocías la entrada de una joyería, clientes, empleados e incluso guardias de seguridad huyen. Al parecer, el juego no considera esto un delito, así que no sube el nivel de búsqueda. Después, Jason o Lucia pueden romper las vitrinas, vaciar las cajas registradoras y abrir las cajas fuertes sin testigos que avisen.
+
+**Dónde conseguir el equipo:**
+- Encuentro aleatorio al este del Starlet Motel (a partir del Capítulo 2).
+- Tractores y esparcidores en granjas al norte de Belville.
+
+**Limitaciones:** las alarmas siguen funcionando y los guardias de las salas traseras que no hayan recibido el estiércol seguirán presentes.
+
+*Descubierto por Millzaa (citado por Dexerto) en [Dexerto](https://www.dexerto.com/gta/gta-6-players-are-using-overpowered-poop-to-pull-off-perfect-heists-without-cops-showing-up-3437083/) · 16 de diciembre · ⚠️ Sin comprobar*
 
 ### Robo de cajeros automáticos: botín y mejora clave
 
