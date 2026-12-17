@@ -1,13 +1,5 @@
 {
  "urls": [
-  "https://vandal.elespanol.com/noticia/2026316006/rockstar-comparte-nuevo-gameplay-de-gta-6-en-primera-persona-y-es-facil-confundir-sus-graficos-con-la-vida-real/",
-  "https://www.hobbyconsolas.com/videojuegos/rockstar-empieza-hablar-futuros-gta-tras-gta-6-no-descarta-ambientarse-fuera-america-aunque-por-ahora-parece-poco-probable_7060052_0.html",
-  "https://www.hobbyconsolas.com/videojuegos/rockstar-empieza-hablar-futuros-gta-tras-gta-6-no-descarta-ambientarse-fuera-america-aunque-por-ahora-parece-poco-probable_7060052_0.html",
-  "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/jugar-no-perdida-tiempo-empresa-dara-dia-libre-pagado-a-sus-trabajadores-todo-mundo-para-jugar-a-gta-6",
-  "https://vandal.elespanol.com/noticia/2026316016/resident-evil-requiem-es-el-juego-del-ano-en-los-golden-joystick-awards-2026/",
-  "https://vandal.elespanol.com/noticia/2026316013/gta-6-provoca-una-insolita-decision-una-empresa-dara-un-dia-libre-a-sus-7000-trabajadores-para-jugar/",
-  "https://www.dexerto.com/gta/new-gta-6-gameplay-is-so-realistic-fans-cant-believe-its-not-real-life-3427610/",
-  "https://vandal.elespanol.com/noticia/2026316019/rockstar-no-descarta-futuros-juegos-de-gta-ambientados-fuera-de-estados-unidos-tras-gta-6-nunca-digas-nunca/",
   "https://www.3djuegos.com/juegos/the-elder-scrolls-v-skyrim/noticias/uno-mejores-mods-skyrim-se-actualiza-10-anos-fin-llega-a-ps4-ps5-gratis-grande-que-dlc-oficial",
   "https://www.gamesradar.com/games/grand-theft-auto/gta-6-boss-says-never-say-never-when-it-comes-to-a-new-grand-theft-auto-game-set-outside-america-but-theres-still-so-much-to-do-with-the-us/",
   "https://as.com/meristation/noticias/necesitas-internet-ps-plus-o-game-pass-para-jugar-a-gta-6-todo-lo-que-se-sabe-de-sus-requisitos-online-f202611-n/",
@@ -2999,12 +2991,17 @@
   "https://www.hobbyconsolas.com/videojuegos/todo-sobre-los-meteoritos-gta-6-cuantos-hay-para-que-sirven-como-investigar-misterio-que-los-rodea_7074507_0.html",
   "https://www.youtube.com/watch?v=L9iwuHERIT0",
   "https://www.ign.com/articles/nexus-mods-encourages-gta-6-pc-patience",
-  "https://www.ign.com/articles/gta-6-peggy-actor-steals-her-own-mobility-scooter"
+  "https://www.ign.com/articles/gta-6-peggy-actor-steals-her-own-mobility-scooter",
+  "https://www.gamesradar.com/games/grand-theft-auto/gta-6-vectre/",
+  "https://www.gamesradar.com/games/grand-theft-auto/gta-6-pegassi-tempesta/",
+  "https://www.hobbyconsolas.com/videojuegos/garaje-vehiculo-unico-que-puedes-conseguir-gratis-gta-6-casi-desde-principio-que-muchos-jugadores-se-estan-perdiendo_7073796_0.html",
+  "https://vandal.elespanol.com/noticia/2026351032/gta-6-ya-tiene-un-speedrun-de-menos-de-24-horas-casi-un-mes-desde-su-lanzamiento/",
+  "https://www.hobbyconsolas.com/videojuegos/garaje-vehiculo-unico-que-puedes-conseguir-gratis-gta-6-casi-desde-principio-que-muchos-jugadores-se-estan-perdiendo_7073796_0.html",
+  "https://www.dexerto.com/gta/gta-6-players-uncover-more-cut-locations-that-were-removed-before-launch-3437682/",
+  "https://www.youtube.com/watch?v=x_4L9Fp7TWE",
+  "https://www.youtube.com/shorts/e_O-TtwMSJA"
  ],
  "titles": [
-  "metacritic predice la nota de gta 6 empatari a como mejor juego del an o junto a zelda ocarina of time remake",
-  "co mo cambiar la ubicacio n a nueva zelanda para jugar antes a gta 6",
-  "gta 6 launch live blog",
   "we re getting gta 6 first new zealand trick celebrated by country s official tourist board",
   "gta 6 u ltima hora de su lanzamiento en directo a que hora se puede jugar co mo descargarlo y todas las novedades y reacciones antes de su salida",
   "gta 6 llega a la nba co mo ver el partido a night in vice city crossover con nba 2k27 y primer vistazo a la nueva pista de los miami heat",
@@ -4501,7 +4498,10 @@
   "how to find a golden fox in gta 6",
   "todo sobre los meteoritos de gta 6 cua ntos hay para que sirven y co mo investigar el misterio que los rodea",
   "sit tight for the official pc version nexus mods calls for patience as gta 6 mod clips go viral across social media",
-  "gta 6 peggy actor steals her own mobility scooter and gets scared by an iguana"
+  "gta 6 peggy actor steals her own mobility scooter and gets scared by an iguana",
+  "gta 6 ya tiene un speedrun de menos de 24 horas casi un mes desde su lanzamiento",
+  "el garaje y vehi culo u nico que puedes conseguir gratis en gta 6 casi desde el principio y que muchos jugadores se esta n perdiendo",
+  "gta 6 players uncover more cut locations that were removed before launch"
  ],
  "escritos": [
   {
@@ -5012,6 +5012,6 @@
  },
  "comunidad_hoy": {
   "fecha": "2026-12-17",
-  "n": 1
+  "n": 2
  }
 }
