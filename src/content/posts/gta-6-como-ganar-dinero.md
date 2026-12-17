@@ -2,7 +2,7 @@
 title: "Cómo ganar dinero rápido en GTA 6: los mejores métodos por capítulo"
 description: "Cómo ganar dinero en GTA 6 por capítulos: de atracos a tiendas al golpe a una cámara acorazada que, según Meristation, deja unos 200.000 dólares."
 date: 2026-11-19T01:05:38+01:00
-updated: 2026-12-16T10:01:25+00:00
+updated: 2026-12-17T15:01:27+00:00
 category: guias
 draft: false
 tags: [dinero, guia, golpes, negocios]
@@ -10,6 +10,8 @@ image: /img/oficial/jason-duval-6.webp
 imageAlt: "Jason Duval, imagen oficial de GTA 6"
 imageCredit: "Rockstar Games"
 sources:
+  - name: "YouTube: Vender cartas de coleccionable en las casas de empeño"
+    url: "https://www.youtube.com/watch?v=x_4L9Fp7TWE"
   - name: "Dexerto: Atraco a joyerías con esparcidor de estiércol sin alertar a la policía"
     url: "https://www.dexerto.com/gta/gta-6-players-are-using-overpowered-poop-to-pull-off-perfect-heists-without-cops-showing-up-3437083/"
   - name: "YouTube: Robo de cajeros automáticos: botín y mejora clave"
@@ -43,6 +45,14 @@ Rockstar ha explicado que en GTA 6 el dinero importa más que en anteriores entr
 Según GamesRadar, la mejor forma de ganar dinero rápido es arriesgarte con el crimen, y las opciones cambian capítulo a capítulo. Al empezar, lo más práctico es robar tiendas. A largo plazo, según Meristation, lo más rentable es el golpe a la cámara acorazada de un banco al final del capítulo 4, que puede dejar unos 200.000 dólares.
 
 ## Últimos descubrimientos
+
+### Vender cartas de coleccionable en las casas de empeño
+
+GTA VI tiene 480 cartas coleccionables repartidas en 18 colecciones por Leonida. Puedes guardarlas en tu escondite (safehouse) o vender cartas sueltas en las casas de empeño (Pawn Shops). El precio de cada carta depende de su color y su rareza. También puedes completar un set y venderlo en estas tiendas. Ten en cuenta que esta información procede de la descripción de un vídeo de la comunidad y no está comprobada.
+
+<figure class="yt-guia" data-id="x_4L9Fp7TWE" data-autor="GTA Series Videos"></figure>
+
+*Descubierto por GTA Series Videos en [YouTube](https://www.youtube.com/watch?v=x_4L9Fp7TWE) · 17 de diciembre · ⚠️ Sin comprobar*
 
 ### Atraco a joyerías con esparcidor de estiércol sin alertar a la policía
 
