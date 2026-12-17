@@ -2,7 +2,7 @@
 title: "Mapa de GTA 6: zonas de Leonida, tamaño y ubicaciones clave"
 description: "Vice City, Leonida Keys, Grassrivers, Port Gellhorn, Ambrosia y Mount Kalaga: así es el mapa de GTA 6 según lo que ha mostrado Rockstar."
 date: 2026-10-09T12:15:00+02:00
-updated: 2026-12-13T16:01:50+00:00
+updated: 2026-12-17T10:01:32+00:00
 category: guias
 pilar: true
 orden: 10
@@ -11,6 +11,8 @@ image: /img/oficial/vice-city-4.webp
 imageAlt: "Vice City, imagen oficial de GTA 6"
 imageCredit: "Rockstar Games"
 sources:
+  - name: "YouTube: Las 45 revistas de estilo: ubicaciones y desbloqueos"
+    url: "https://www.youtube.com/watch?v=Rrq0QTm6nF8"
   - name: "YouTube: Pecios de Kenton: dónde están los tesoros submarinos"
     url: "https://www.youtube.com/watch?v=UGUvQMJ4u7k"
   - name: "GTA BOOM: Cómo volver a encontrar a Kyle en Farm Fix (Belville)"
@@ -32,6 +34,21 @@ sources:
 GTA 6 transcurre en **Leonida**, el estado ficticio inspirado en Florida, y su gran ciudad es **Vice City**. Estas son las zonas que Rockstar ha mostrado oficialmente antes del lanzamiento. Puedes explorarlas también en nuestro **[mapa interactivo de Leonida](/mapa/)**. Cuando salga el juego, esta página se convertirá en la guía completa del mapa.
 
 ## Últimos descubrimientos
+
+### Las 45 revistas de estilo: ubicaciones y desbloqueos
+
+Las **45 revistas de estilo** repartidas por Leonida desbloquean 13 peinados de Jason (incluido vello facial), 15 de Lucia (peinados y maquillaje) y 17 tatuajes. Hay que escanear cada revista con la app **WAiNK**. Algunas puertas cerradas requieren la **snap gun** y en los interiores oscuros conviene llevar linterna.
+
+Ejemplos:
+- **#1 Mile Zero Beach Shack** (extremo sur de los Cayos): tatuaje *The Freedom Raft*.
+- **#21 Annabelle Hotel, azotea**: peinado *Spiky Bun & Framing*.
+- **#45 Capri, casa moderna**: peinado *High Bun & Mymy Clip*.
+
+La ruta completa recorre el mapa dando la vuelta a Leonida.
+
+<figure class="yt-guia" data-id="Rrq0QTm6nF8" data-autor="GTA BOOM"></figure>
+
+*Descubierto por GTA BOOM en [YouTube](https://www.youtube.com/watch?v=Rrq0QTm6nF8) · 17 de diciembre · ✅ Comprobado*
 
 ### Pecios de Kenton: dónde están los tesoros submarinos
 
