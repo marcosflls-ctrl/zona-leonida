@@ -2,7 +2,7 @@
 title: "Coches de GTA 6: los mejores, los exclusivos y dónde encontrarlos"
 description: "Los coches confirmados de GTA 6: Cheetah, Dominator Buggy, Elegy y más, en qué capítulo los desbloqueas y qué edición o suscripción necesitas."
 date: 2026-11-19T00:06:07+01:00
-updated: 2026-12-06T22:02:40+00:00
+updated: 2026-12-18T16:23:27+00:00
 category: guias
 draft: false
 tags: [coches, vehiculos, guia]
@@ -10,6 +10,8 @@ image: /img/oficial/grotti-cheetah-1.webp
 imageAlt: "Grotti Cheetah del 95 (edición Ultimate), imagen oficial de GTA 6"
 imageCredit: "Rockstar Games"
 sources:
+  - name: "GamesRadar: Cómo conseguir el Truffade Thrax para Randy en Dalton Island"
+    url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-truffade-thrax/"
   - name: "YouTube: Randy's Wish List: ubicaciones de los 16 coches"
     url: "https://www.youtube.com/watch?v=69ejzwBQ070"
   - name: "YouTube: Truffade Thrax de Andrew Node: cómo conseguir el coche más rápido"
@@ -31,6 +33,14 @@ Leonida está llena de coches, lanchas y motos, y no todos se pueden robar igual
 > **Antes de robar:** según Rockstar, algunos coches necesitan herramientas que se consiguen avanzando en la historia, y la app WAiNK te dice qué seguridad tiene cada uno y cuánto vale. Más en [así funciona WAiNK](/guias/gta-6-jugabilidad-todo-lo-confirmado/).
 
 ## Últimos descubrimientos
+
+### Cómo conseguir el Truffade Thrax para Randy en Dalton Island
+
+Para obtener el Truffade Thrax que encarga Randy, primero completa 'Photo/Shoot' en el Capítulo 4. Después, reúne todos los coches de su lista excepto el Thrax (incluido el Mamba GT). Randy te dará entonces la misión 'Mansion Thrax'.
+
+Ve a Waxman Island, toma el ferry a Dalton Island y dirígete al Dalton Island Club. En el aparcamiento del Spa Splendido, escóndete tras el coche aparcado junto al Thrax, noquea al guardia que está a su lado y roba el vehículo con el duplicador de llaves. No te acerques demasiado al coche antes de tiempo, porque el guardia sospechará. Vuelve al ferry, despista a la policía y lleva el Thrax al garaje. Randy paga 20.635 $.
+
+*Descubierto por GamesRadar en [GamesRadar](https://www.gamesradar.com/games/grand-theft-auto/gta-6-truffade-thrax/) · 18 de diciembre · ⚠️ Sin comprobar*
 
 ### Randy's Wish List: ubicaciones de los 16 coches
 
