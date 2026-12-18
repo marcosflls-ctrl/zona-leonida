@@ -2,7 +2,7 @@
 title: "Coches de GTA 6: los mejores, los exclusivos y dónde encontrarlos"
 description: "Los coches confirmados de GTA 6: Cheetah, Dominator Buggy, Elegy y más, en qué capítulo los desbloqueas y qué edición o suscripción necesitas."
 date: 2026-11-19T00:06:07+01:00
-updated: 2026-12-18T16:23:27+00:00
+updated: 2026-12-18T19:01:43+00:00
 category: guias
 draft: false
 tags: [coches, vehiculos, guia]
@@ -10,6 +10,8 @@ image: /img/oficial/grotti-cheetah-1.webp
 imageAlt: "Grotti Cheetah del 95 (edición Ultimate), imagen oficial de GTA 6"
 imageCredit: "Rockstar Games"
 sources:
+  - name: "GamesRadar: Cómo conseguir el Truffade Thrax de Andrew Node"
+    url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-no-flusher-tags/"
   - name: "GamesRadar: Cómo conseguir el Truffade Thrax para Randy en Dalton Island"
     url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-truffade-thrax/"
   - name: "YouTube: Randy's Wish List: ubicaciones de los 16 coches"
@@ -33,6 +35,17 @@ Leonida está llena de coches, lanchas y motos, y no todos se pueden robar igual
 > **Antes de robar:** según Rockstar, algunos coches necesitan herramientas que se consiguen avanzando en la historia, y la app WAiNK te dice qué seguridad tiene cada uno y cuánto vale. Más en [así funciona WAiNK](/guias/gta-6-jugabilidad-todo-lo-confirmado/).
 
 ## Últimos descubrimientos
+
+### Cómo conseguir el Truffade Thrax de Andrew Node
+
+El Truffade Thrax de Andrew Node se obtiene con la misión de las No Flusher Tags:
+
+- **Escanea 10 de las 15 etiquetas** No Flusher con la app WAiNK. Son las que están más cerca entre sí, en el centro y sur de Ocean Beach. Aparecen en Progreso > Colecciones > Ubicaciones WAiNK.
+- **Ve a la sede de CANTCLONETHIS89**, en el oeste de Ocean Beach. Dentro del garaje, el código del teclado es **8554013**, que está escrito en una nota al dorso de otra nota junto al teclado.
+- **Llega a la isla Starfish** con un RydeMe hasta el punto marcado para evitar la seguridad de la entrada principal.
+- **Neutraliza a los guardias** y abre uno de los grandes garajes de la mansión.
+
+*Descubierto por GamesRadar en [GamesRadar](https://www.gamesradar.com/games/grand-theft-auto/gta-6-no-flusher-tags/) · 18 de diciembre · ⚠️ Sin comprobar*
 
 ### Cómo conseguir el Truffade Thrax para Randy en Dalton Island
 
