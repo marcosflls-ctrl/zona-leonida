@@ -2,13 +2,15 @@
 title: "Secretos y easter eggs de GTA 6: lo que han descubierto los jugadores"
 description: "Bigfoot, el piso de Dexter, el huevo de la torre de radio, ovnis y guiños a GTA 5 y Red Dead: los secretos de GTA 6 que ya han encontrado los jugadores."
 date: 2026-11-19T14:30:00+01:00
-updated: 2026-12-16T11:01:18+00:00
+updated: 2026-12-19T21:01:29+00:00
 category: descubrimientos
 tags: [secretos, easter-eggs, descubrimientos]
 image: /img/oficial/monte-kalaga-1.webp
 imageAlt: "Parque nacional del monte Kalaga, imagen oficial de GTA 6"
 imageCredit: "Rockstar Games"
 sources:
+  - name: "3DJuegos: Morir como rana en la última misión de Kirk muestra \"Croando malvas\""
+    url: "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/gta-6-rockstar-ha-incluido-pantalla-muerte-exclusiva-para-sola-mision-que-no-veras-ningun-otro-lugar"
   - name: "HobbyConsolas: Vaciar el embalse de Kalaga y sus recompensas secretas"
     url: "https://www.hobbyconsolas.com/videojuegos/como-vaciar-lago-monte-kalaga-gta-6-que-recompensas-puedes-conseguir-hacerlo_7073936_0.html"
   - name: "VGC: Torres del Hombre Planeador y código del cobertizo (69185)"
@@ -52,6 +54,12 @@ sources:
 GTA 6 lleva unas horas en la calle y los jugadores ya están encontrando secretos por todo Leonida: criaturas míticas, guiños a otros juegos de Rockstar y escenas que solo salen si haces algo raro. Estos son los que ya están comprobados.
 
 ## Últimos descubrimientos
+
+### Morir como rana en la última misión de Kirk muestra "Croando malvas"
+
+En la misión secundaria final de la cadena de Kirk (la búsqueda del Monomofeta), tu personaje se transforma en rana durante una secuencia. Si mueres mientras eres rana, en lugar del mensaje habitual ("Has muerto", "Eliminado" o "Misión fallida") aparece **"Croando malvas"** en la versión en castellano. En inglés el mensaje es "Croaked", un juego de palabras con croar y morir. Es un detalle fácil de pasar por alto incluso si completas la misión.
+
+*Descubierto por laviejadegta6 (X/Twitter), según 3DJuegos en [3DJuegos](https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/gta-6-rockstar-ha-incluido-pantalla-muerte-exclusiva-para-sola-mision-que-no-veras-ningun-otro-lugar) · 19 de diciembre · ⚠️ Sin comprobar*
 
 ### Vaciar el embalse de Kalaga y sus recompensas secretas
 
