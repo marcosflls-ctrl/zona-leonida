@@ -2,7 +2,7 @@
 title: "Cómo ganar dinero rápido en GTA 6: los mejores métodos por capítulo"
 description: "Cómo ganar dinero en GTA 6 por capítulos: de atracos a tiendas al golpe a una cámara acorazada que, según Meristation, deja unos 200.000 dólares."
 date: 2026-11-19T01:05:38+01:00
-updated: 2026-12-17T15:01:27+00:00
+updated: 2026-12-19T15:01:20+00:00
 category: guias
 draft: false
 tags: [dinero, guia, golpes, negocios]
@@ -10,6 +10,8 @@ image: /img/oficial/jason-duval-6.webp
 imageAlt: "Jason Duval, imagen oficial de GTA 6"
 imageCredit: "Rockstar Games"
 sources:
+  - name: "HobbyConsolas: Glitch del maletero en Port Gellhorn para farmear dinero"
+    url: "https://www.hobbyconsolas.com/videojuegos/los-dos-mejores-metodos-para-conseguir-dinero-infinito-gta-6-manera-muy-facil-tras-ultima-actualizacion-version-930-087-001_7075354_0.html"
   - name: "YouTube: Vender cartas de coleccionable en las casas de empeño"
     url: "https://www.youtube.com/watch?v=x_4L9Fp7TWE"
   - name: "Dexerto: Atraco a joyerías con esparcidor de estiércol sin alertar a la policía"
@@ -45,6 +47,20 @@ Rockstar ha explicado que en GTA 6 el dinero importa más que en anteriores entr
 Según GamesRadar, la mejor forma de ganar dinero rápido es arriesgarte con el crimen, y las opciones cambian capítulo a capítulo. Al empezar, lo más práctico es robar tiendas. A largo plazo, según Meristation, lo más rentable es el golpe a la cámara acorazada de un banco al final del capítulo 4, que puede dejar unos 200.000 dólares.
 
 ## Últimos descubrimientos
+
+### Glitch del maletero en Port Gellhorn para farmear dinero
+
+Glitch de dinero en el aparcamiento detrás de una iglesia de Port Gellhorn. Según HobbyConsolas, sigue funcionando tras la última actualización.
+
+1. Consigue un coche (mejor si es tuyo) y llama a Jason o Lucía, según el personaje que controles.
+2. Ve al aparcamiento de Port Gellhorn, donde aparecen todoterrenos o camionetas con botín. Lo ideal es que haya dos o tres.
+3. Abre el maletero (triángulo en PS5 / Y en Xbox) y coge el botín.
+4. Aléjate hasta donde haya gente, date la vuelta, abre el móvil con la cruceta hacia arriba y espera unos segundos.
+5. Vuelve a las camionetas: el botín se habrá reiniciado y conservarás lo que ya cogiste.
+
+Puedes repetirlo las veces que quieras y luego vender la mercancía. El método de duplicar bolsas no ha sido confirmado por el propio medio.
+
+*Descubierto por HobbyConsolas en [HobbyConsolas](https://www.hobbyconsolas.com/videojuegos/los-dos-mejores-metodos-para-conseguir-dinero-infinito-gta-6-manera-muy-facil-tras-ultima-actualizacion-version-930-087-001_7075354_0.html) · 19 de diciembre · ⚠️ Sin comprobar*
 
 ### Vender cartas de coleccionable en las casas de empeño
 
