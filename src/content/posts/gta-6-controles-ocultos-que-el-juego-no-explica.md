@@ -2,13 +2,15 @@
 title: "GTA 6: controles ocultos que el juego no te explica"
 description: "Dejar el motor en marcha, esconderte en el coche, conducción automática, primera persona, estrangular o dar órdenes a tu compañero: los controles ocultos de GTA 6."
 date: 2026-11-23T16:03:01+00:00
-updated: 2026-12-19T11:01:21+00:00
+updated: 2026-12-20T03:01:24+00:00
 category: guias
 tags: [controles, consejos, conduccion, combate, guia]
 image: /img/oficial/vice-city-2.webp
 imageAlt: "Vice City, imagen oficial de GTA 6"
 imageCredit: "Rockstar Games"
 sources:
+  - name: "YouTube: Movimientos de lucha ocultos: suplex, estrangulamiento y más"
+    url: "https://www.youtube.com/watch?v=-yqQtox3Wbc"
   - name: "HobbyConsolas: Saltarse el trayecto de RydeMe con una combinación de botones"
     url: "https://www.hobbyconsolas.com/videojuegos/como-teletransportarte-viajar-rapido-tu-casa-gta-6-sin-gastar-dinero-todos-los-metodos-posibles-cual-es-mas-rapido_7075418_0.html"
   - name: "IGN: The Secret Controls GTA 6 Doesn't Tell You About"
@@ -22,6 +24,27 @@ GTA 6 tiene decenas de acciones con botón propio que el juego no enseña: el tu
 Los imprescindibles para el día a día son cuatro: **dejar el motor en marcha** al bajarte, **agacharte en el coche** para que la policía no te vea, la **conducción automática** y la **orden a tu compañero** para que te siga en otro vehículo. Todos los botones normales están en [controles de GTA 6 en PS5 y Xbox](/guias/gta-6-controles-ps5-xbox/).
 
 ## Últimos descubrimientos
+
+### Movimientos de lucha ocultos: suplex, estrangulamiento y más
+
+El juego tiene movimientos de lucha que no se explican en ningún momento. Según el vídeo, con Jason y Lucia se pueden hacer:
+
+- **Suplex** contra los peatones.
+- **Estrangulamiento** (choke).
+- **Rotura de brazos**.
+- **Estrellar al rival contra un coche**.
+
+Consejos del creador:
+
+- La fuerza de los NPC influye en el resultado.
+- Puedes reiniciar un combo.
+- Puedes volver a levantar a un rival caído.
+- Hay un consejo sobre cómo usar la adrenalina en el combate.
+- Las patadas son aleatorias.
+
+Los botones aparecen en pantalla en el vídeo, tanto para PS5 como para Xbox.
+
+*Descubierto por GTA BOOM en [YouTube](https://www.youtube.com/watch?v=-yqQtox3Wbc) · 20 de diciembre · ⚠️ Sin comprobar*
 
 <!-- El robot añade aquí lo que descubre la comunidad, lo más nuevo arriba. Revisa y pasa a su sección lo que se confirme. -->
 
