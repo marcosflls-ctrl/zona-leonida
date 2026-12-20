@@ -4,6 +4,7 @@ import PostCard from '../../components/PostCard.astro';
 import AdSlot from '../../components/AdSlot.astro';
 import { CATEGORIES, SITE, type CategoryKey } from '../../config';
 import { getPublishedPosts } from '../../lib/posts';
+import { codigosConocidos, GUIA_TRUCOS } from '../../lib/trucos';
 
 export function getStaticPaths() {
   return Object.keys(CATEGORIES).map((category) => ({ params: { category } }));
@@ -11,6 +12,9 @@ export function getStaticPaths() {
 const category = Astro.params.category as CategoryKey;
 const meta = CATEGORIES[category];
 const posts = (await getPublishedPosts()).filter((p) => p.data.category === category);
+// En Trucos, la portada responde directamente: cómo se activan y los códigos ya conocidos (leídos de la guía)
+const codigos = category === 'trucos' ? codigosConocidos() : [];
+const guia = `/trucos/${GUIA_TRUCOS}/`;
 const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'BreadcrumbList',
@@ -22,8 +26,30 @@ const jsonLd = {
 ---
 <Base title={`${meta.label} de GTA 6`} description={meta.desc} jsonLd={jsonLd}>
   <nav class="breadcrumbs"><a href="/">Inicio</a> › {meta.label}</nav>
-  <h1>{meta.label} de GTA VI</h1>
+  <h1>{meta.label} de GTA 6</h1>
   <p class="muted intro">{meta.desc}</p>
+  {codigos.length > 0 && (
+    <section class="prose trucos-resumen">
+      <p><strong>GTA 6 tiene 61 trucos para PS5 y Xbox Series</strong>, pero ninguno funciona hasta que terminas la historia de Jason y Lucía. Después, cada truco se desbloquea al superar un reto, y con uno activo los trofeos y logros se desactivan durante esa sesión y no puedes guardar.</p>
+      <h2>Cómo se activan</h2>
+      <ol>
+        <li>Termina todas las misiones principales.</li>
+        <li>Abre el menú de pausa y ve a la pestaña <strong>Progreso</strong> (R1 en PS5, RB en Xbox): ahí están los trucos que tienes desbloqueados.</li>
+        <li>En el juego, pulsa <strong>arriba en la cruceta</strong> para sacar el móvil.</li>
+        <li>Mantén <strong>L1 y R1</strong> (LB y RB en Xbox) y mete el código con la cruceta.</li>
+      </ol>
+      <h2>Los {codigos.length} códigos que ya se conocen</h2>
+      <p class="muted">Se leen así: ↑ arriba, → derecha, ↓ abajo, ← izquierda. Son los mismos en PS5 y Xbox.</p>
+      <table>
+        <thead><tr><th>Truco</th><th>Qué hace</th><th>Cómo se desbloquea</th><th>Código</th></tr></thead>
+        <tbody>
+          {codigos.map((c) => <tr><td>{c.nombre}</td><td>{c.efecto}</td><td>{c.reto}</td><td class="codigo">{c.codigo}</td></tr>)}
+        </tbody>
+      </table>
+      <p>Los otros trucos, con el reto que pide cada uno, están en <a href={guia}>la lista completa de los 61 trucos de GTA 6</a>.</p>
+      <h2>Todas las guías de trucos</h2>
+    </section>
+  )}
   {posts.length ? (
     <div class="grid">
       {posts.map((p, i) => (
@@ -38,4 +64,6 @@ const jsonLd = {
 <style>
   h1 { font-size: clamp(2.2rem, 6vw, 3.4rem); margin: 8px 0; }
   .intro { max-width: 680px; margin-bottom: 28px; }
+  .trucos-resumen { margin-bottom: 28px; }
+  .trucos-resumen .codigo { white-space: nowrap; letter-spacing: .05em; }
 </style>
