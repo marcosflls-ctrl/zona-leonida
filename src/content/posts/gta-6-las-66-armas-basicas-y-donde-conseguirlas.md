@@ -9,11 +9,29 @@ image: /img/oficial/electric-fang-tattoo-4.webp
 imageAlt: "Estudio Electric Fang Tattoo (edición Ultimate), imagen oficial de GTA 6"
 imageCredit: "Rockstar Games"
 sources:
+  - name: "HobbyConsolas: Cinco armas únicas de Leonida y dónde conseguirlas"
+    url: "https://www.hobbyconsolas.com/videojuegos/como-conseguir-las-5-mejores-armas-silenciadas-gta-6-ideales-para-atracos-oportunidades-robo-donde-es-mejor-pasar-desapercibido_7075585_0.html"
   - name: "Meristation: Todas las armas de GTA 6: lista completa de armas de fuego, cuerpo a cuerpo, explosivos y"
     url: "https://as.com/meristation/guia_pagina/todas-las-armas-de-gta-6-lista-completa-de-armas-de-fuego-cuerpo-a-cuerpo-explosivos-y-variantes-unicas-y-donde-conseguirlas-f202611-n/"
 ---
 
 Meristation ha publicado su guía de armas de GTA 6. Resume cómo se organiza el arsenal, dónde conseguirlo y qué debes hacer para no perder ejemplares únicos. La lista de modelos aún está incompleta: la propia guía marca muchas entradas como «en construcción». Aun así, ya deja claras las reglas del sistema. Te las resumimos.
+
+## Últimos descubrimientos
+
+<!-- El robot añade aquí lo que descubre la comunidad, lo más nuevo arriba. Revisa y pasa a su sección lo que se confirme. -->
+
+### Cinco armas únicas de Leonida y dónde conseguirlas
+
+Según HobbyConsolas, estas cinco armas únicas de Leonida son útiles para atracos y robos discretos:
+
+- **Black Eagle TMR**: en Black Eagle (Port Gellhorn), entra por el acceso lateral, retira los dos contenedores con la carretilla elevadora y recoge el Black Eagle Import en el espacio de detrás.
+- **Copperhead W14**: en el contenedor de chatarra de Lummox County, ábrelo con las cizallas.
+- **Cockroach Xtreme 556**: en Vice City, zona de Tempesta, rodea por el lateral derecho el edificio situado al norte.
+- **Little Friend W10**: en Vice Beach, junto al gimnasio, entre las 12:00 y las 13:00. Entra al motel para activar un encuentro especial, baja las escaleras y recorre el pasillo hasta el final.
+- **La Polilla Negra VF-G1**: en el almacén de Black Eagle, maneja la maquinaria industrial para despejar la mercancía apilada y subir al escondite.
+
+*Descubierto por HobbyConsolas en [HobbyConsolas](https://www.hobbyconsolas.com/videojuegos/como-conseguir-las-5-mejores-armas-silenciadas-gta-6-ideales-para-atracos-oportunidades-robo-donde-es-mejor-pasar-desapercibido_7075585_0.html) · 20 de diciembre · ⚠️ Sin comprobar*
 
 ## Cuatro categorías de armas
 
