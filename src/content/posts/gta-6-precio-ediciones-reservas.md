@@ -2,7 +2,7 @@
 title: "Precio de GTA 6: 79,99 € la estándar y 99,99 € la Ultimate"
 description: "GTA 6 cuesta 79,99 € (estándar) y 99,99 € (Ultimate) en PS5 y Xbox Series. Qué incluye cada edición, los bonus por reservar y qué trae la caja."
 date: 2026-10-09T12:00:00+02:00
-updated: 2026-11-12T00:30:00+01:00
+updated: 2026-12-20T21:00:00+00:00
 category: guias
 pilar: true
 orden: 4
@@ -36,7 +36,7 @@ sources:
     url: "https://www.ibtimes.co.uk/rockstar-games-gta-vi-pre-order-bonuses-1804927"
 ---
 
-**GTA 6 cuesta 79,99 € en su edición estándar y 99,99 € en la edición Ultimate**, tanto en PS5 como en Xbox Series X|S. Las reservas están abiertas desde el 25 de junio de 2026 y el juego sale el **19 de noviembre de 2026**.
+**GTA 6 cuesta 79,99 € en su edición estándar y 99,99 € en la edición Ultimate**, tanto en PS5 como en Xbox Series X|S. Las reservas abrieron el 25 de junio de 2026 y el juego salió a la venta el **19 de noviembre de 2026**.
 
 Esta página se actualiza cada vez que Rockstar confirma algo nuevo sobre precios o ediciones.
 
@@ -67,7 +67,7 @@ Si dudas, puedes comprar la estándar y mejorar más adelante: todo apunta a que
 
 ## Bonus por reservar
 
-Hay dos regalos por reservar o comprar el juego **antes del 20 de noviembre de 2026**:
+Hubo dos regalos para quien reservó o compró el juego **antes del 20 de noviembre de 2026**. Esa fecha ya pasó, así que si lo compras ahora no los recibes:
 
 ### Pack Vintage Vice City
 
@@ -81,7 +81,7 @@ Se consigue con cualquier edición, física o digital. Es un guiño a la Vice Ci
 
 ### Un mes de GTA+
 
-Las reservas digitales incluyen un mes de GTA+, el servicio de suscripción de Rockstar. Ojo, porque **se renueva automáticamente** si no lo cancelas, y hay que canjearlo antes del 31 de marzo de 2027.
+Las reservas digitales incluían un mes de GTA+, el servicio de suscripción de Rockstar. Ojo, porque **se renueva automáticamente** si no lo cancelas, y hay que canjearlo antes del 31 de marzo de 2027.
 
 ## ¿Merece la pena la edición física?
 
@@ -89,9 +89,9 @@ La caja física **no trae disco, sino un código de descarga**. Tiene sentido si
 
 Las tiendas españolas que lo venden a 79,99 € son, entre otras, GAME, Amazon, MediaMarkt, PcComponentes, Fnac y Xtralife.
 
-## Precarga: ¿cuándo se puede descargar?
+## Precarga y descarga
 
-Si reservas, puedes **precargar el juego desde el 10 de noviembre de 2026**, nueve días antes del lanzamiento. Así el 19 de noviembre solo tendrás que encender la consola y jugar. Prepara espacio: te lo contamos en [cuánto ocupa GTA 6](/guias/gta-6-cuanto-ocupa/).
+Quien reservó pudo **precargar el juego desde el 10 de noviembre de 2026**, nueve días antes del lanzamiento. Ahora que ya está a la venta, se descarga en cuanto lo compras. Prepara espacio: te lo contamos en [cuánto ocupa GTA 6](/guias/gta-6-cuanto-ocupa/).
 
 ## La caja de coleccionista "Vice City Collection"
 

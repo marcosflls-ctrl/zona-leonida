@@ -1,5 +1,5 @@
 ---
-title: "¿Cuánto costó GTA San Andreas? Presupuesto, precio y ventas frente a GTA 6"
+title: "¿Cuánto costó GTA San Andreas? Presupuesto, precio y ventas"
 description: "GTA San Andreas costó menos de 10 millones de dólares, se vendía a 50 y ha superado los 27,5 millones de copias. Todas sus cifras, comparadas con las de GTA 6."
 date: 2026-12-11T15:00:00+01:00
 updated: 2026-12-14T12:00:00+01:00

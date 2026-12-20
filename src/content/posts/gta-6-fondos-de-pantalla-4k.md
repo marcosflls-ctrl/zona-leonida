@@ -1,5 +1,5 @@
 ---
-title: "Fondos de pantalla de GTA 6 en 4K: dónde descargar los oficiales y cómo ponerlos"
+title: "Fondos de pantalla de GTA 6 en 4K: descarga los oficiales"
 description: "Rockstar ofrece gratis 27 ilustraciones y fondos de GTA 6 y 138 capturas. Dónde descargarlos y cómo ponerlos en el móvil, el PC o el Mac."
 date: 2026-11-14T20:30:00+01:00
 category: guias

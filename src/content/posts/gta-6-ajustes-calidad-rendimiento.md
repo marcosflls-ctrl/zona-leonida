@@ -1,5 +1,5 @@
 ---
-title: "Ajustes gráficos de GTA 6: 30 FPS en todas las consolas y qué versión elegir"
+title: "Ajustes gráficos de GTA 6: 30 FPS en todas las consolas"
 description: "GTA 6 apunta a 30 FPS en PS5, PS5 Pro y Xbox Series. Según Digital Foundry, PS5 Pro es la más nítida y Series S rinde peor, con caídas a unos 25 FPS."
 date: 2026-11-19T01:07:05+01:00
 updated: 2026-12-06T10:30:00+01:00

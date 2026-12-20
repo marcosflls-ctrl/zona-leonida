@@ -1,5 +1,5 @@
 ---
-title: "Desafíos de GTA 6: los 80, y cuántos necesitas para el 100 % y el Platino"
+title: "Desafíos de GTA 6: los 80 y cuántos necesitas para el Platino"
 description: "Los 80 desafíos de GTA 6 en ocho categorías: qué pide cada uno, por qué bastan 70 para el 100 % y el Platino, dónde ver tu progreso y cuáles dejar para el final."
 date: 2026-11-22T14:03:08+00:00
 updated: 2026-12-11T15:30:00+01:00

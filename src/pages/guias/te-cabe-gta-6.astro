@@ -61,7 +61,7 @@ const compras = [
       <p class="descarga" id="descarga"></p>
     </section>
 
-    <p class="aviso"><strong>Cómo calculamos:</strong> Rockstar pide hasta {TAMANO.max} GB, y recomendamos dejar {TAMANO.conParche} GB para el parche del primer día. El tiempo de descarga es orientativo: la velocidad real suele ser menor que la contratada, sobre todo por wifi, y los primeros días los servidores van más cargados. La velocidad de la consola la ves en PS5 en <em>Ajustes → Red → Ver estado de la conexión</em> y en Xbox en <em>Configuración → General → Configuración de red → Probar velocidad de red</em>. Todos los detalles, en <a href="/guias/gta-6-cuanto-ocupa/">cuánto ocupa GTA 6</a>.</p>
+    <p class="aviso"><strong>Cómo calculamos:</strong> Rockstar pide hasta {TAMANO.max} GB, y recomendamos dejar {TAMANO.conParche} GB para las actualizaciones del juego. El tiempo de descarga es orientativo: la velocidad real suele ser menor que la contratada, sobre todo por wifi, y los primeros días los servidores van más cargados. La velocidad de la consola la ves en PS5 en <em>Ajustes → Red → Ver estado de la conexión</em> y en Xbox en <em>Configuración → General → Configuración de red → Probar velocidad de red</em>. Todos los detalles, en <a href="/guias/gta-6-cuanto-ocupa/">cuánto ocupa GTA 6</a>.</p>
 
     <Compartir url={url} title={title} />
 
@@ -95,8 +95,8 @@ const compras = [
     const libre = Math.max(0, Math.min(util, +(form.libre as HTMLInputElement).value || 0));
     const ocupado = util - libre;
     let veredicto: string, clase: string;
-    if (libre >= T.conParche) { veredicto = '✅ Te cabe de sobra, incluso con el parche del primer día.'; clase = 'bien'; }
-    else if (libre >= T.max) { veredicto = `⚠️ Te cabe, pero justo. Libera unos ${gb(T.conParche - libre)} más para el parche del primer día.`; clase = 'medio'; }
+    if (libre >= T.conParche) { veredicto = '✅ Te cabe de sobra, incluso con las actualizaciones.'; clase = 'bien'; }
+    else if (libre >= T.max) { veredicto = `⚠️ Te cabe, pero justo. Libera unos ${gb(T.conParche - libre)} más para las actualizaciones.`; clase = 'medio'; }
     else { veredicto = `❌ No te cabe. Necesitas liberar al menos ${gb(T.max - libre)}, y mejor ${gb(T.conParche - libre)}.`; clase = 'mal'; }
     const v = $('veredicto'); v.textContent = veredicto; v.className = `veredicto ${clase}`;
     const pct = (n: number) => `${Math.max(0, Math.min(100, (n / util) * 100)).toFixed(1)}%`;

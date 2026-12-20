@@ -1,8 +1,8 @@
 ---
 title: "Mapa de GTA 6: zonas de Leonida, tamaño y ubicaciones clave"
-description: "Vice City, Leonida Keys, Grassrivers, Port Gellhorn, Ambrosia y Mount Kalaga: así es el mapa de GTA 6 según lo que ha mostrado Rockstar."
+description: "Vice City, Leonida Keys, Grassrivers, Port Gellhorn, Ambrosia y Mount Kalaga: así es el mapa de GTA 6 y dónde descargar el oficial."
 date: 2026-10-09T12:15:00+02:00
-updated: 2026-12-17T10:01:32+00:00
+updated: 2026-12-20T21:00:00+00:00
 category: guias
 pilar: true
 orden: 10
@@ -31,7 +31,7 @@ sources:
     url: "https://vandal.elespanol.com/noticia/2026323037/el-mapa-oficial-de-gta-6-ya-se-puede-descargar-rockstar-publica-el-plano-y-el-poster-en-formato-imprimible/"
 ---
 
-GTA 6 transcurre en **Leonida**, el estado ficticio inspirado en Florida, y su gran ciudad es **Vice City**. Estas son las zonas que Rockstar ha mostrado oficialmente antes del lanzamiento. Puedes explorarlas también en nuestro **[mapa interactivo de Leonida](/mapa/)**. Cuando salga el juego, esta página se convertirá en la guía completa del mapa.
+GTA 6 transcurre en **Leonida**, el estado ficticio inspirado en Florida, y su gran ciudad es **Vice City**. Aquí tienes sus zonas principales y, justo debajo, los últimos descubrimientos de los jugadores. Puedes explorarlas también en nuestro **[mapa interactivo de Leonida](/mapa/)**.
 
 ## Últimos descubrimientos
 
@@ -151,7 +151,7 @@ Un parque natural en el norte del estado, famoso por la caza, la pesca y las rut
 
 ## ¿Cómo de grande es el mapa?
 
-Rockstar no ha dado cifras oficiales. Por lo mostrado en los tráilers, parece el mapa más variado de la saga, con ciudad, costa, islas, pantanos y montaña. Desconfía de las cifras exactas de kilómetros cuadrados: hasta que salga el juego, son cálculos de fans.
+Rockstar no ha dado cifras oficiales. Es el mapa más variado de la saga, con ciudad, costa, islas, pantanos y montaña. Desconfía de las cifras exactas de kilómetros cuadrados que circulan: son cálculos de fans.
 
 ## Descarga el mapa oficial
 

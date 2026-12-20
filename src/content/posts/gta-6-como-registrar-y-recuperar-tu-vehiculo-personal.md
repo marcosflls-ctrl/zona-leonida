@@ -1,5 +1,5 @@
 ---
-title: "Cómo registrar un coche o una moto en GTA 6 y recuperarlos si los pierdes"
+title: "Cómo registrar y recuperar tu coche o moto en GTA 6"
 description: "Dónde registrar un coche o una moto en GTA 6, cuánto cuesta, cuántos puedes tener y cómo recuperarlos con ScooterBros o del depósito de la policía."
 date: 2026-11-19T00:02:30+00:00
 updated: 2026-12-14T12:00:00+01:00

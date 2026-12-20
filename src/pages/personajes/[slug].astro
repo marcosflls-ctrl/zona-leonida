@@ -3,7 +3,7 @@ import Base from '../../layouts/Base.astro';
 import AdSlot from '../../components/AdSlot.astro';
 import Compartir from '../../components/Compartir.astro';
 import Siguenos from '../../components/Siguenos.astro';
-import { SITE } from '../../config';
+import { SITE, SAME_AS, ORG_ID } from '../../config';
 import { srcset } from '../../lib/img';
 import { PERSONAJES, bySlug, type Personaje } from '../../data/personajes';
 import GALERIA from '../../../scripts/galeria.json';
@@ -34,8 +34,11 @@ const jsonLd = [
     inLanguage: 'es',
     mainEntityOfPage: url,
     image: [new URL(img(hero), SITE.url).href],
-    author: { '@type': 'Organization', name: SITE.author, url: SITE.url },
-    publisher: { '@type': 'Organization', name: SITE.name, url: SITE.url },
+    author: { '@type': 'Organization', name: SITE.author, url: `${SITE.url}/sobre-nosotros/` },
+    publisher: {
+      '@type': 'Organization', '@id': ORG_ID, sameAs: SAME_AS, name: SITE.name, url: SITE.url, publishingPrinciples: `${SITE.url}/politica-editorial/`,
+      logo: { '@type': 'ImageObject', url: `${SITE.url}/icon-512.png`, width: 512, height: 512 },
+    },
     about: { '@type': 'VideoGame', name: 'Grand Theft Auto VI' },
   },
   {
