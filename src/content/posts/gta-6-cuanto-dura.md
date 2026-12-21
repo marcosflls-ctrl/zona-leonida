@@ -1,5 +1,5 @@
 ---
-title: "¿Cuánto dura GTA 6? Entre 42 y 70 horas de historia, según los análisis"
+title: "¿Cuánto dura GTA 6? Entre 42 y 70 horas de historia"
 description: "Cuánto se tarda en pasar GTA 6: de 42 horas yendo a saco a unas 70 jugando con calma, según Pure Xbox, ScreenRant, Vandal, Eurogamer e IGN. Y el 100 %."
 date: 2026-10-11T17:30:00+02:00
 updated: 2026-11-20T10:30:00+01:00

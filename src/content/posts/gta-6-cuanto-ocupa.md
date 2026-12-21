@@ -2,7 +2,7 @@
 title: "¿Cuánto ocupa GTA 6? Espacio en PS5 y Xbox y cómo descargarlo"
 description: "GTA 6 pide hasta 212 GB libres en PS5 y Xbox Series, también con la caja física. Cuánto ocupa en cada consola, cómo descargarlo y cómo hacer sitio."
 date: 2026-10-09T12:10:00+02:00
-updated: 2026-12-11T15:30:00+01:00
+updated: 2026-12-20T21:00:00+00:00
 category: guias
 pilar: true
 orden: 3
@@ -32,7 +32,7 @@ sources:
     url: "https://vandal.elespanol.com/noticia/1350791112/guia-de-reserva-de-gta-6-precio-hora-ediciones-y-todas-las-novedades-confirmadas-por-rockstar/"
 ---
 
-**Ya es oficial: GTA 6 necesita hasta 212 GB libres.** Rockstar lo confirmó al anunciar la precarga, que se abrió el **10 de noviembre**, y avisa de que la cifra varía un poco según la consola. En las primeras descargas, la PS5 marca unos 210 GB, y en Xbox la tienda indica 225 GB, que la consola muestra como unos 210 GB porque cuenta los gigas de otra forma. Deja **algo más de 212 GB** para el parche del primer día.
+**Ya es oficial: GTA 6 necesita hasta 212 GB libres.** Rockstar lo confirmó al anunciar la precarga, que se abrió el **10 de noviembre**, y avisa de que la cifra varía un poco según la consola. En las primeras descargas, la PS5 marca unos 210 GB, y en Xbox la tienda indica 225 GB, que la consola muestra como unos 210 GB porque cuenta los gigas de otra forma. Deja **algo más de 212 GB** para las actualizaciones.
 
 ## Tamaño oficial
 
@@ -54,7 +54,7 @@ Lo mismo, **hasta 212 GB**. En la **Series X** (unos 802 GB útiles) no debería
 
 ## ¿Cuánto espacio libre necesito?
 
-Rockstar pide **hasta 212 GB**. Para ir sobre seguro, deja **unos 250 GB**: hay que contar con el parche del primer día, habitual en los grandes lanzamientos, y con las actualizaciones posteriores.
+Rockstar pide **hasta 212 GB**. Para ir sobre seguro, deja **unos 250 GB**: hay que contar con los parches que Rockstar va publicando, como el 1.003.001.
 
 **¿Te cabe en tu consola?** Pon el espacio libre que te marca en la calculadora [¿Te cabe GTA 6?](/guias/te-cabe-gta-6/) y te decimos cuánto tienes que liberar.
 

@@ -1,5 +1,5 @@
 ---
-title: "Por qué GTA 6 no tiene dardos, motosierras ni repetir misiones: lo que explica Rockstar"
+title: "Por qué GTA 6 no tiene dardos ni motosierras: lo que explica Rockstar"
 description: "Por qué no se pueden repetir misiones, por qué no hay dardos, tenis ni motosierras, por qué el capítulo 1 es lento y cómo se hicieron los NPC, según Rockstar."
 date: 2026-12-06T10:20:00+01:00
 category: guias

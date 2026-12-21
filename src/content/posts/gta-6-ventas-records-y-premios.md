@@ -1,5 +1,5 @@
 ---
-title: "Ventas de GTA 6: copias vendidas, récords y premios, con los datos oficiales"
+title: "Ventas de GTA 6: copias vendidas, récords y premios oficiales"
 description: "Cuántas copias ha vendido GTA 6 en el mundo y en España, qué es oficial y qué es estimación, sus récords en Twitch, sus nominaciones en los TGA y los productos oficiales."
 date: 2026-12-06T10:00:00+01:00
 updated: 2026-12-10T16:00:00+01:00
