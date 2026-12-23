@@ -2,13 +2,15 @@
 title: "Trofeos de GTA 6: lista completa y guía del platino"
 description: "GTA 6 tiene 55 trofeos en PS5 con platino y 54 logros en Xbox que suman 1.000 G. La lista completa traducida, los ocultos sin spoilers y qué piden para el 100 %."
 date: 2026-11-18T15:20:00+01:00
-updated: 2026-12-06T16:02:40+00:00
+updated: 2026-12-23T16:01:56+00:00
 category: guias
 tags: [trofeos, logros, platino, ps5, xbox]
 image: /img/oficial/lucia-caminos-2.webp
 imageAlt: "Lucía Caminos, imagen oficial de GTA 6"
 imageCredit: "Rockstar Games"
 sources:
+  - name: "YouTube: Strangers and Freaks: completa 8 de las 9 misiones de personaje"
+    url: "https://www.youtube.com/watch?v=8XZfg_oqnW4"
   - name: "YouTube: Reto de bici Southwind: Grayson a Chicky's en menos de 22 min"
     url: "https://www.youtube.com/watch?v=yHXdhvxgDZk"
   - name: "YouTube: Desafío del puente levadizo: salta 3 veces con un vehículo"
@@ -60,6 +62,26 @@ sources:
 Los nombres van en inglés, como los ha publicado la prensa. En la versión española del juego pueden aparecer traducidos.
 
 ## Últimos descubrimientos
+
+### Strangers and Freaks: completa 8 de las 9 misiones de personaje
+
+Para desbloquear el trofeo o logro **Strangers and Freaks** hay que completar **ocho misiones de personajes opcionales**. El juego no indica cuáles cuentan, y la guía de IGN recoge nueve posibles:
+
+- Skunk Apeology 101
+- Kyle McKittrick
+- Gellhorn's Missing Tourists
+- Yago Jiménez
+- Papa Audacity
+- Pilot Pete
+- No Flushers
+- Freddie the Doomsday Prepper
+- Dodos Rising
+
+El vídeo explica dónde empieza cada una, en qué capítulo se desbloquea y cómo activar las misiones siguientes.
+
+<figure class="yt-guia" data-id="8XZfg_oqnW4" data-autor="IGN"></figure>
+
+*Descubierto por IGN en [YouTube](https://www.youtube.com/watch?v=8XZfg_oqnW4) · 23 de diciembre · ⚠️ Sin comprobar*
 
 ### Reto de bici Southwind: Grayson a Chicky's en menos de 22 min
 
