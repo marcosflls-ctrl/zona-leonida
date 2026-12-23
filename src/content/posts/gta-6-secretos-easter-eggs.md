@@ -2,13 +2,15 @@
 title: "Secretos y easter eggs de GTA 6: lo que han descubierto los jugadores"
 description: "Bigfoot, el piso de Dexter, el huevo de la torre de radio, ovnis y guiños a GTA 5 y Red Dead: los secretos de GTA 6 que ya han encontrado los jugadores."
 date: 2026-11-19T14:30:00+01:00
-updated: 2026-12-23T15:02:01+00:00
+updated: 2026-12-23T20:01:26+00:00
 category: descubrimientos
 tags: [secretos, easter-eggs, descubrimientos]
 image: /img/oficial/monte-kalaga-1.webp
 imageAlt: "Parque nacional del monte Kalaga, imagen oficial de GTA 6"
 imageCredit: "Rockstar Games"
 sources:
+  - name: "3DJuegos: Bad Bunny aparece en la emisora Cocoteo FM"
+    url: "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/gta-6-no-solo-gran-mundo-abierto-tambien-mina-oro-secretos-guinos-estos-100-detalles-ocultos-nuevo-rockstar"
   - name: "HobbyConsolas: Triple asesinato del francotirador: cómo iniciarlo y los 3 rifles"
     url: "https://www.hobbyconsolas.com/videojuegos/como-resolver-misterio-triple-asesinato-francotirador-gta-6-modo-iniciar-este-desafio_7076929_0.html"
   - name: "3DJuegos: Morir como rana en la última misión de Kirk muestra \"Croando malvas\""
@@ -56,6 +58,14 @@ sources:
 GTA 6 lleva unas horas en la calle y los jugadores ya están encontrando secretos por todo Leonida: criaturas míticas, guiños a otros juegos de Rockstar y escenas que solo salen si haces algo raro. Estos son los que ya están comprobados.
 
 ## Últimos descubrimientos
+
+### Bad Bunny aparece en la emisora Cocoteo FM
+
+Según 3DJuegos, Bad Bunny aparece en la emisora de radio **Cocoteo FM** de Leonida. Es uno de los guiños a la cultura pop real que el juego esconde entre sus canciones y programas.
+
+El artículo no detalla cómo se activa ni en qué momento de la partida suena, así que conviene escuchar esta emisora mientras conduces por la ciudad para encontrarlo.
+
+*Descubierto por 3DJuegos en [3DJuegos](https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/gta-6-no-solo-gran-mundo-abierto-tambien-mina-oro-secretos-guinos-estos-100-detalles-ocultos-nuevo-rockstar) · 23 de diciembre · ⚠️ Sin comprobar*
 
 ### Triple asesinato del francotirador: cómo iniciarlo y los 3 rifles
 
