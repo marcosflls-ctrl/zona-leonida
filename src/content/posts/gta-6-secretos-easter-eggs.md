@@ -2,13 +2,15 @@
 title: "Secretos y easter eggs de GTA 6: lo que han descubierto los jugadores"
 description: "Bigfoot, el piso de Dexter, el huevo de la torre de radio, ovnis y guiños a GTA 5 y Red Dead: los secretos de GTA 6 que ya han encontrado los jugadores."
 date: 2026-11-19T14:30:00+01:00
-updated: 2026-12-19T21:01:29+00:00
+updated: 2026-12-23T15:02:01+00:00
 category: descubrimientos
 tags: [secretos, easter-eggs, descubrimientos]
 image: /img/oficial/monte-kalaga-1.webp
 imageAlt: "Parque nacional del monte Kalaga, imagen oficial de GTA 6"
 imageCredit: "Rockstar Games"
 sources:
+  - name: "HobbyConsolas: Triple asesinato del francotirador: cómo iniciarlo y los 3 rifles"
+    url: "https://www.hobbyconsolas.com/videojuegos/como-resolver-misterio-triple-asesinato-francotirador-gta-6-modo-iniciar-este-desafio_7076929_0.html"
   - name: "3DJuegos: Morir como rana en la última misión de Kirk muestra \"Croando malvas\""
     url: "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/gta-6-rockstar-ha-incluido-pantalla-muerte-exclusiva-para-sola-mision-que-no-veras-ningun-otro-lugar"
   - name: "HobbyConsolas: Vaciar el embalse de Kalaga y sus recompensas secretas"
@@ -54,6 +56,17 @@ sources:
 GTA 6 lleva unas horas en la calle y los jugadores ya están encontrando secretos por todo Leonida: criaturas míticas, guiños a otros juegos de Rockstar y escenas que solo salen si haces algo raro. Estos son los que ya están comprobados.
 
 ## Últimos descubrimientos
+
+### Triple asesinato del francotirador: cómo iniciarlo y los 3 rifles
+
+**Inicio del desafío:** ve de noche (desde las 21:30) a un aparcamiento al norte de Washington Beach, junto a Aichi Condominiums. Sube a la azotea y comprueba si aparece un coche azul con un hombre dentro. Si no aparece, baja y vuelve a subir hasta que se active el encuentro. Tras los disparos al conductor, registra el maletero para coger la droga, con prisa, porque la policía puede llegar.
+
+**Los tres francotiradores muertos (azoteas):**
+- **Wash Haus** (esquina de Northside Avenue y Atlantic Avenue): rifle FIB SM-69.
+- **Crimson Palms Condominium** (junto a las barandillas): rifle Internal Affairs FF-SR, con silenciador.
+- **Aichi Condominiums** (zona más elevada, al que se sube en ascensor): rifle legendario IAA SMS-01.
+
+*Descubierto por HobbyConsolas en [HobbyConsolas](https://www.hobbyconsolas.com/videojuegos/como-resolver-misterio-triple-asesinato-francotirador-gta-6-modo-iniciar-este-desafio_7076929_0.html) · 23 de diciembre · ⚠️ Sin comprobar*
 
 ### Morir como rana en la última misión de Kirk muestra "Croando malvas"
 
