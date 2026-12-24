@@ -9,6 +9,8 @@ image: /img/oficial/electric-fang-tattoo-4.webp
 imageAlt: "Estudio Electric Fang Tattoo (edición Ultimate), imagen oficial de GTA 6"
 imageCredit: "Rockstar Games"
 sources:
+  - name: "HobbyConsolas: Búnker secreto en una caravana de Balsero con un subfusil legendario"
+    url: "https://www.hobbyconsolas.com/videojuegos/lugares-ocultos-poco-conocidos-gta-6-que-mayoria-los-jugadores-nunca-llegan-ver_7076919_0.html"
   - name: "HobbyConsolas: Cinco armas únicas de Leonida y dónde conseguirlas"
     url: "https://www.hobbyconsolas.com/videojuegos/como-conseguir-las-5-mejores-armas-silenciadas-gta-6-ideales-para-atracos-oportunidades-robo-donde-es-mejor-pasar-desapercibido_7075585_0.html"
   - name: "Meristation: Todas las armas de GTA 6: lista completa de armas de fuego, cuerpo a cuerpo, explosivos y"
@@ -18,6 +20,16 @@ sources:
 Meristation ha publicado su guía de armas de GTA 6. Resume cómo se organiza el arsenal, dónde conseguirlo y qué debes hacer para no perder ejemplares únicos. La lista de modelos aún está incompleta: la propia guía marca muchas entradas como «en construcción». Aun así, ya deja claras las reglas del sistema. Te las resumimos.
 
 ## Últimos descubrimientos
+
+### Búnker secreto en una caravana de Balsero con un subfusil legendario
+
+En la zona de Balsero, junto al campo de tiro, hay una caravana que esconde un búnker secreto. Por fuera parece una caravana normal, pero su interior tiene una entrada oculta con mucho botín.
+
+Dentro encontrarás un lanzacohetes, un subfusil legendario y provisiones como granadas, Zombix y adrenalina.
+
+La ubicación exacta aparece marcada en el mapa del artículo original.
+
+*Descubierto por HobbyConsolas en [HobbyConsolas](https://www.hobbyconsolas.com/videojuegos/lugares-ocultos-poco-conocidos-gta-6-que-mayoria-los-jugadores-nunca-llegan-ver_7076919_0.html) · 24 de diciembre · ⚠️ Sin comprobar*
 
 <!-- El robot añade aquí lo que descubre la comunidad, lo más nuevo arriba. Revisa y pasa a su sección lo que se confirme. -->
 
