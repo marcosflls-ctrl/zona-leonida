@@ -2,13 +2,15 @@
 title: "Secretos y easter eggs de GTA 6: lo que han descubierto los jugadores"
 description: "Bigfoot, el piso de Dexter, el huevo de la torre de radio, ovnis y guiños a GTA 5 y Red Dead: los secretos de GTA 6 que ya han encontrado los jugadores."
 date: 2026-11-19T14:30:00+01:00
-updated: 2026-12-23T20:01:26+00:00
+updated: 2026-12-25T11:01:38+00:00
 category: descubrimientos
 tags: [secretos, easter-eggs, descubrimientos]
 image: /img/oficial/monte-kalaga-1.webp
 imageAlt: "Parque nacional del monte Kalaga, imagen oficial de GTA 6"
 imageCredit: "Rockstar Games"
 sources:
+  - name: "HobbyConsolas: Cómo conseguir los calzoncillos blindados de Jason"
+    url: "https://www.hobbyconsolas.com/videojuegos/como-conseguir-los-calzoncillos-blindados-gta-6-otras-mejoras-curiosidades-que-casi-nadie-conoce_7077355_0.html"
   - name: "3DJuegos: Bad Bunny aparece en la emisora Cocoteo FM"
     url: "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/gta-6-no-solo-gran-mundo-abierto-tambien-mina-oro-secretos-guinos-estos-100-detalles-ocultos-nuevo-rockstar"
   - name: "HobbyConsolas: Triple asesinato del francotirador: cómo iniciarlo y los 3 rifles"
@@ -58,6 +60,20 @@ sources:
 GTA 6 lleva unas horas en la calle y los jugadores ya están encontrando secretos por todo Leonida: criaturas míticas, guiños a otros juegos de Rockstar y escenas que solo salen si haces algo raro. Estos son los que ya están comprobados.
 
 ## Últimos descubrimientos
+
+### Cómo conseguir los calzoncillos blindados de Jason
+
+Los **calzoncillos blindados** de Jason son una prenda oculta que se desbloquea así:
+
+1. Ve al **campo de tiro Griffin**, en el barrio de Balsero, y apúntate a uno de los desafíos de tiro.
+2. Consigue la **medalla de oro** en cualquiera de ellos. Sin ella no aparece el encuentro.
+3. Espera el encuentro aleatorio con **Jackson**, que te pedirá ayuda con un encargo. Puede no aparecer a la primera.
+4. Acepta el trato con su socio. Recibirás dinero y los calzoncillos quedarán desbloqueados.
+5. Cómpralos en la tienda **Ropa de baño De'Luge**, en Vice Beach.
+
+Ojo: según la fuente, solo protegen por la parte delantera.
+
+*Descubierto por HobbyConsolas en [HobbyConsolas](https://www.hobbyconsolas.com/videojuegos/como-conseguir-los-calzoncillos-blindados-gta-6-otras-mejoras-curiosidades-que-casi-nadie-conoce_7077355_0.html) · 25 de diciembre · ⚠️ Sin comprobar*
 
 ### Bad Bunny aparece en la emisora Cocoteo FM
 
