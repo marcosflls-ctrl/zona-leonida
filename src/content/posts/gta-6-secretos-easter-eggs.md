@@ -2,13 +2,15 @@
 title: "Secretos y easter eggs de GTA 6: lo que han descubierto los jugadores"
 description: "Bigfoot, el piso de Dexter, el huevo de la torre de radio, ovnis y guiños a GTA 5 y Red Dead: los secretos de GTA 6 que ya han encontrado los jugadores."
 date: 2026-11-19T14:30:00+01:00
-updated: 2026-12-25T11:01:38+00:00
+updated: 2026-12-26T13:01:31+00:00
 category: descubrimientos
 tags: [secretos, easter-eggs, descubrimientos]
 image: /img/oficial/monte-kalaga-1.webp
 imageAlt: "Parque nacional del monte Kalaga, imagen oficial de GTA 6"
 imageCredit: "Rockstar Games"
 sources:
+  - name: "YouTube: Las 125 estatuas de flamenco de cocaína y dónde están"
+    url: "https://www.youtube.com/watch?v=qfjPGvB05Gc"
   - name: "HobbyConsolas: Cómo conseguir los calzoncillos blindados de Jason"
     url: "https://www.hobbyconsolas.com/videojuegos/como-conseguir-los-calzoncillos-blindados-gta-6-otras-mejoras-curiosidades-que-casi-nadie-conoce_7077355_0.html"
   - name: "3DJuegos: Bad Bunny aparece en la emisora Cocoteo FM"
@@ -60,6 +62,23 @@ sources:
 GTA 6 lleva unas horas en la calle y los jugadores ya están encontrando secretos por todo Leonida: criaturas míticas, guiños a otros juegos de Rockstar y escenas que solo salen si haces algo raro. Estos son los que ya están comprobados.
 
 ## Últimos descubrimientos
+
+### Las 125 estatuas de flamenco de cocaína y dónde están
+
+Hay **125 estatuas de flamenco de cocaína** repartidas por el mapa. Son coleccionables necesarios para el 100 %, y al reunirlas todas se desbloquea el truco del flamenco hinchable.
+
+Zonas con más estatuas:
+- **Port Gellhorn**: 10 (de la 99 a la 108).
+- **Belpoint**: 10 (de la 110 a la 119).
+- **Watson Bay**: 6 (14 a 18 y la 20).
+- **Ambrosia**: 6 (de la 75 a la 80).
+- **Capri**: 6 (de la 120 a la 125).
+
+También hay estatuas en Riquezas Keys, Mile Zero Air Station, Hamlet, Balsero y otras zonas. El vídeo indica la ubicación exacta de cada una con marcas de tiempo.
+
+<figure class="yt-guia" data-id="qfjPGvB05Gc" data-autor="GTA Series Videos"></figure>
+
+*Descubierto por GTA Series Videos en [YouTube](https://www.youtube.com/watch?v=qfjPGvB05Gc) · 26 de diciembre · ✅ Comprobado*
 
 ### Cómo conseguir los calzoncillos blindados de Jason
 
