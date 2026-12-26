@@ -2,7 +2,7 @@
 title: "Misiones de GTA 6: lista por capítulos de la historia (más de 90)"
 description: "GTA 6 tiene más de 90 misiones principales, según GamesRadar. Aquí tienes los nombres de las de los capítulos 1 a 3, sin spoilers de la trama."
 date: 2026-11-19T04:04:55+01:00
-updated: 2026-12-07T21:02:49+00:00
+updated: 2026-12-26T12:01:23+00:00
 category: guias
 draft: false
 tags: [misiones, historia, capitulos, guia]
@@ -10,6 +10,8 @@ image: /img/oficial/jason-y-lucia-3.webp
 imageAlt: "Jason y Lucía, imagen oficial de GTA 6"
 imageCredit: "Rockstar Games"
 sources:
+  - name: "HobbyConsolas: Set de protección química de Kyle (máscara, guantes y botas)"
+    url: "https://www.hobbyconsolas.com/videojuegos/como-conseguir-un-set-prendas-proteccion-contra-sustancias-peligrosas-gta-6_7077409_0.html"
   - name: "YouTube: Misión secundaria de Kyle McKittrick (Stranger & Freak)"
     url: "https://www.youtube.com/watch?v=pzAIvq4jUxw"
   - name: "YouTube: Misión secundaria: los turistas desaparecidos de Gellhorn"
@@ -37,6 +39,24 @@ La historia de GTA 6 se cuenta por capítulos, como anticipó Rockstar. Según G
 Las fuentes consultadas no indican cuántos capítulos hay en total. Por eso aquí tienes los tres primeros, con sus misiones en orden. Iremos añadiendo el resto.
 
 ## Últimos descubrimientos
+
+### Set de protección química de Kyle (máscara, guantes y botas)
+
+Para iniciar la cadena de Kyle, llega al **capítulo 2** y lee el anuncio de trabajo para pilotos junto al Starlet Motel. Esta misión forma parte de la actividad secundaria **«Extraños y locos»**.
+
+**Preparación previa:**
+- Compra un chaleco antibalas en cualquier Ammu-Nation.
+- Equipa un atuendo personalizado y guárdalo.
+- Usa tu vehículo personal, ya que necesitarás su maletero.
+
+**Pasos:**
+1. En el encuentro final, «¿Colega?», sube a la furgoneta del agente para recibir el traje químico.
+2. Ataca al agente para que Kyle salga del granero y véncelo.
+3. Abre el maletero, cambia al conjunto guardado y abandona la zona policial.
+4. En la tienda de ropa más cercana, selecciona de nuevo el traje químico desde la opción de vestimenta sin guardar.
+5. Equipa el chaleco antibalas y entra en la tienda sin cambiarte. Desde allí guarda el conjunto y conserva la máscara antigás, los guantes y las botas.
+
+*Descubierto por HobbyConsolas en [HobbyConsolas](https://www.hobbyconsolas.com/videojuegos/como-conseguir-un-set-prendas-proteccion-contra-sustancias-peligrosas-gta-6_7077409_0.html) · 26 de diciembre · ⚠️ Sin comprobar*
 
 ### Misión secundaria de Kyle McKittrick (Stranger & Freak)
 
