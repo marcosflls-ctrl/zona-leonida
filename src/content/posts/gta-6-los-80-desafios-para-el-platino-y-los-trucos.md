@@ -2,7 +2,7 @@
 title: "Desafíos de GTA 6: los 80 y cuántos necesitas para el Platino"
 description: "Los 80 desafíos de GTA 6 en ocho categorías: qué pide cada uno, por qué bastan 70 para el 100 % y el Platino, dónde ver tu progreso y cuáles dejar para el final."
 date: 2026-11-22T14:03:08+00:00
-updated: 2026-12-11T15:30:00+01:00
+updated: 2026-12-27T13:41:02+00:00
 category: guias
 tags: [gta-6, desafios, platino, 100, guia]
 rumor: false
@@ -10,6 +10,8 @@ image: /img/oficial/rideout-customs-3.webp
 imageAlt: "Taller Rideout Customs (edición Ultimate), imagen oficial de GTA 6"
 imageCredit: "Rockstar Games"
 sources:
+  - name: "YouTube: Los 40 Knife Flights: en qué zona está cada uno"
+    url: "https://www.youtube.com/watch?v=WVtMtZd5qZM"
   - name: "GamesRadar: GTA 6 Challenges – all 80 challenges to complete"
     url: "https://www.gamesradar.com/games/grand-theft-auto/all-gta-6-challenges/"
   - name: "Meristation: todos los desafíos de GTA 6, lista completa y recompensas"
@@ -19,6 +21,27 @@ sources:
 Los desafíos de GTA 6 son 80 y se reparten en ocho categorías: combate, crimen, exploración, forma física, compras, deportes, supervivencia y vehículos. Según recoge GamesRadar, son clave para llegar al 100 %. Necesitas completar al menos 70 para el Platino en PlayStation o los 1000 G en Xbox, y además son la vía para desbloquear todos los trucos del juego.
 
 Aquí tienes la lista completa, con lo que pide cada desafío. Los nombres van en inglés, tal como aparecen en la fuente, y las distancias, velocidades y pesos llevan su equivalente aproximado en unidades métricas.
+
+## Últimos descubrimientos
+
+<!-- El robot añade aquí lo que descubre la comunidad, lo más nuevo arriba. Revisa y pasa a su sección lo que se confirme. -->
+
+### Los 40 Knife Flights: en qué zona está cada uno
+
+Los **Knife Flights** son 40 desafíos necesarios para llegar al 100 % en GTA VI. Según la guía, se reparten así por zona:
+
+- **Peacock Bay:** Knife Flights 1 a 6.
+- **Tequesta:** Knife Flights 7 a 14.
+- **Downtown:** Knife Flights 15 a 28.
+- **Bayside:** Knife Flights 29 a 31.
+- **Ocean Beach:** Knife Flights 32 a 34.
+- **Washington Beach:** Knife Flights 35 a 40.
+
+El vídeo también explica cuál es el mejor avión para estos desafíos y cómo desbloquear el Black Dragon Mallard, un vehículo destacado con librea exclusiva.
+
+<figure class="yt-guia" data-id="WVtMtZd5qZM" data-autor="GTA Series Videos"></figure>
+
+*Descubierto por GTA Series Videos en [YouTube](https://www.youtube.com/watch?v=WVtMtZd5qZM) · 27 de diciembre · ⚠️ Sin comprobar*
 
 ## ¿Para qué sirven y cuántos necesitas?
 
