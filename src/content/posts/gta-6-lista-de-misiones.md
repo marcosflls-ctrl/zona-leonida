@@ -2,7 +2,7 @@
 title: "Misiones de GTA 6: lista por capítulos de la historia (más de 90)"
 description: "GTA 6 tiene más de 90 misiones principales, según GamesRadar. Aquí tienes los nombres de las de los capítulos 1 a 3, sin spoilers de la trama."
 date: 2026-11-19T04:04:55+01:00
-updated: 2026-12-26T12:01:23+00:00
+updated: 2026-12-28T12:01:47+00:00
 category: guias
 draft: false
 tags: [misiones, historia, capitulos, guia]
@@ -10,6 +10,8 @@ image: /img/oficial/jason-y-lucia-3.webp
 imageAlt: "Jason y Lucía, imagen oficial de GTA 6"
 imageCredit: "Rockstar Games"
 sources:
+  - name: "Insider Gaming: Misión de Kyle McKittrick: fresa mutante y bonus de aguante"
+    url: "https://insider-gaming.com/mutated-strawberry-gta-6/"
   - name: "HobbyConsolas: Set de protección química de Kyle (máscara, guantes y botas)"
     url: "https://www.hobbyconsolas.com/videojuegos/como-conseguir-un-set-prendas-proteccion-contra-sustancias-peligrosas-gta-6_7077409_0.html"
   - name: "YouTube: Misión secundaria de Kyle McKittrick (Stranger & Freak)"
@@ -39,6 +41,17 @@ La historia de GTA 6 se cuenta por capítulos, como anticipó Rockstar. Según G
 Las fuentes consultadas no indican cuántos capítulos hay en total. Por eso aquí tienes los tres primeros, con sus misiones en orden. Iremos añadiendo el resto.
 
 ## Últimos descubrimientos
+
+### Misión de Kyle McKittrick: fresa mutante y bonus de aguante
+
+Durante la línea de misiones de Kyle McKittrick, en un punto de la historia se te ofrecerá una **fresa mutante**. Tienes que decidir si la comes.
+
+- **Si la comes:** obtienes un aumento permanente de la barra de **aguante** (resistencia).
+- **Si la rechazas:** no ocurre nada malo. Solo pierdes el aumento de aguante.
+
+La misión sigue igual en ambos casos.
+
+*Descubierto por Insider Gaming en [Insider Gaming](https://insider-gaming.com/mutated-strawberry-gta-6/) · 28 de diciembre · ⚠️ Sin comprobar*
 
 ### Set de protección química de Kyle (máscara, guantes y botas)
 
