@@ -1,8 +1,5 @@
 {
  "urls": [
-  "https://www.ign.com/articles/sony-issues-official-ps5-firmware-update-warning-confirms-gta-6-requirement",
-  "https://www.hobbyconsolas.com/videojuegos/rockstar-ha-regalado-ps5-pro-personalizadas-con-gta-6-juego-dentro-una-maleta-los-jugadores-miami-heat-equipo-basquet-que-sera-vice-city_7062433_0.html",
-  "https://www.hobbyconsolas.com/videojuegos/rockstar-ha-regalado-ps5-pro-personalizadas-con-gta-6-juego-dentro-una-maleta-los-jugadores-miami-heat-equipo-basquet-que-sera-vice-city_7062433_0.html",
   "https://as.com/meristation/noticias/a-que-hora-se-podra-jugar-a-gta-6-en-espana-horarios-de-lanzamiento-y-desbloqueo-f202611-n-2/",
   "https://www.hobbyconsolas.com/videojuegos/llegada-gta-6-dispara-entre-los-trabajadores-peticion-vacaciones-coloca-espana-como-cuarto-pais-donde-mas-gente-ha-pedido-dia-libre-para-jugar_7062461_0.html",
   "https://vandal.elespanol.com/noticia/2026322013/cual-es-el-juego-con-mas-nominaciones-en-the-game-awards-2026-estos-son-los-candidatos-mas-nominados/",
@@ -2999,12 +2996,12 @@
   "https://www.youtube.com/shorts/BVF4d5Teu5o",
   "https://www.hobbyconsolas.com/videojuegos/un-modder-convierte-una-xbox-series-s-una-consola-portatil-para-jugar-gta-6-le-anade-pantalla-amoled-dos-ssd-un-diseno-tan-bueno-que-parece-oficial_7078554_0.html",
   "https://www.hobbyconsolas.com/videojuegos/un-modder-convierte-una-xbox-series-s-una-consola-portatil-para-jugar-gta-6-le-anade-pantalla-amoled-dos-ssd-un-diseno-tan-bueno-que-parece-oficial_7078554_0.html",
-  "https://www.youtube.com/shorts/TvvL9_NDdgE"
+  "https://www.youtube.com/shorts/TvvL9_NDdgE",
+  "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/ha-pasado-tres-anos-trabajando-gta-6-cree-que-ser-adulto-jugar-a-videojuegos-perder-tiempo",
+  "https://www.gamesradar.com/games/grand-theft-auto/rpg-dev-hopes-gta-6-lead-jason-seriously-helps-some-young-men-learn-to-respect-women/",
+  "https://vandal.elespanol.com/noticia/2026363004/un-actor-de-gta-6-demanda-a-rockstar-games-defiende-que-han-usado-su-apariencia-sin-permiso/"
  ],
  "titles": [
-  "ubisoft vuelve a sacar la guadan a y confirma otra sangri a los padres de assassin s creed golpean a dos de sus estudios con una nueva ola de despidos",
-  "siete an os despue s valve le ha devuelto a counter strike una de sus sen as de identidad",
-  "el creador de deus ex critica duramente el caro desarrollo de grand theft auto vi",
   "gta 6 the optional missions you won t want to miss",
   "rockstar publishes full gta 6 credits but beware they contain major spoilers",
   "assassin s creed maker ubisoft confirms further layoffs with 166 jobs lost from 2 major studios",
@@ -4501,13 +4498,12 @@
   "gta 6 actor calls gaming wasted time and has no plans to play rockstar s latest title himself",
   "all safehouses places to sleep in gta 6",
   "actor sues rockstar games alleges dev used his likeness for gta 6 character boobie",
-  "un modder convierte una xbox series s en una consola porta til para jugar a gta 6 y le an ade pantalla amoled dos ssd y un disen o tan bueno que parece oficial"
+  "un modder convierte una xbox series s en una consola porta til para jugar a gta 6 y le an ade pantalla amoled dos ssd y un disen o tan bueno que parece oficial",
+  "ha pasado tres an os trabajando en gta 6 pero cree que ser adulto y jugar a videojuegos es perder el tiempo",
+  "rpg dev hopes gta 6 lead jason seriously helps some young men learn to respect women",
+  "un actor de gta 6 demanda a rockstar games defiende que han usado su apariencia sin permiso"
  ],
  "escritos": [
-  {
-   "title": "GTA 6: glitch de la furgoneta Teddy, 100.000 $ en 10 min",
-   "url": "/trucos/gta-6-glitch-de-la-furgoneta-teddy-100-000-en-10-min/"
-  },
   {
    "title": "GTA 6 tiene 3 canales de TV con series de 6 a 8 minutos",
    "url": "/descubrimientos/gta-6-tiene-3-canales-de-tv-con-series-de-6-a-8-minutos/"
@@ -4823,6 +4819,10 @@
   {
    "title": "GTA 6: Take-Two registra la marca SixM, similar a FiveM",
    "url": "/noticias/gta-6-take-two-registra-la-marca-sixm-similar-a-fivem/"
+  },
+  {
+   "title": "GTA 6: un actor demanda a Rockstar por el físico de Boobie",
+   "url": "/noticias/gta-6-un-actor-demanda-a-rockstar-por-el-fisico-de-boobie/"
   }
  ],
  "feeds_iniciados": [
