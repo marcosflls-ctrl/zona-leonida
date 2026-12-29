@@ -2,13 +2,15 @@
 title: "Secretos y easter eggs de GTA 6: lo que han descubierto los jugadores"
 description: "Bigfoot, el piso de Dexter, el huevo de la torre de radio, ovnis y guiños a GTA 5 y Red Dead: los secretos de GTA 6 que ya han encontrado los jugadores."
 date: 2026-11-19T14:30:00+01:00
-updated: 2026-12-26T13:01:31+00:00
+updated: 2026-12-29T21:01:25+00:00
 category: descubrimientos
 tags: [secretos, easter-eggs, descubrimientos]
 image: /img/oficial/monte-kalaga-1.webp
 imageAlt: "Parque nacional del monte Kalaga, imagen oficial de GTA 6"
 imageCredit: "Rockstar Games"
 sources:
+  - name: "Dexerto: Oficina oculta de estafadores con granja de bots en Ambrosia"
+    url: "https://www.dexerto.com/gta/gta-6-players-discover-hidden-scam-call-center-bot-farm-but-cant-get-revenge-3440108/"
   - name: "YouTube: Las 125 estatuas de flamenco de cocaína y dónde están"
     url: "https://www.youtube.com/watch?v=qfjPGvB05Gc"
   - name: "HobbyConsolas: Cómo conseguir los calzoncillos blindados de Jason"
@@ -62,6 +64,12 @@ sources:
 GTA 6 lleva unas horas en la calle y los jugadores ya están encontrando secretos por todo Leonida: criaturas míticas, guiños a otros juegos de Rockstar y escenas que solo salen si haces algo raro. Estos son los que ya están comprobados.
 
 ## Últimos descubrimientos
+
+### Oficina oculta de estafadores con granja de bots en Ambrosia
+
+En Ambrosia hay una oficina aparentemente normal que esconde un centro de llamadas fraudulentas. Dentro hay cubículos con ordenadores y auriculares, una granja de bots formada por decenas de smartphones conectados entre sí, una pizarra con las ganancias y una pared titulada «Top Targets» con fotos de 16 personas, la mayoría de edad avanzada. La oficina está vacía y no hay ninguna misión para cerrar la operación. Podría estar relacionada con las llamadas de spam que recibe Lucia, aunque no está confirmado.
+
+*Descubierto por GTA VI Centre (vía Dexerto) en [Dexerto](https://www.dexerto.com/gta/gta-6-players-discover-hidden-scam-call-center-bot-farm-but-cant-get-revenge-3440108/) · 29 de diciembre · ⚠️ Sin comprobar*
 
 ### Las 125 estatuas de flamenco de cocaína y dónde están
 
