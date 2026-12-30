@@ -2,7 +2,7 @@
 title: "Mapa de GTA 6: zonas de Leonida, tamaño y ubicaciones clave"
 description: "Vice City, Leonida Keys, Grassrivers, Port Gellhorn, Ambrosia y Mount Kalaga: así es el mapa de GTA 6 y dónde descargar el oficial."
 date: 2026-10-09T12:15:00+02:00
-updated: 2026-12-20T21:00:00+00:00
+updated: 2026-12-30T08:02:01+00:00
 category: guias
 pilar: true
 orden: 10
@@ -11,6 +11,8 @@ image: /img/oficial/vice-city-4.webp
 imageAlt: "Vice City, imagen oficial de GTA 6"
 imageCredit: "Rockstar Games"
 sources:
+  - name: "YouTube: Los 34 relojes de lujo: ubicaciones y recompensas"
+    url: "https://www.youtube.com/watch?v=QhFIiPCmhlU"
   - name: "YouTube: Las 45 revistas de estilo: ubicaciones y desbloqueos"
     url: "https://www.youtube.com/watch?v=Rrq0QTm6nF8"
   - name: "YouTube: Pecios de Kenton: dónde están los tesoros submarinos"
@@ -34,6 +36,22 @@ sources:
 GTA 6 transcurre en **Leonida**, el estado ficticio inspirado en Florida, y su gran ciudad es **Vice City**. Aquí tienes sus zonas principales y, justo debajo, los últimos descubrimientos de los jugadores. Puedes explorarlas también en nuestro **[mapa interactivo de Leonida](/mapa/)**.
 
 ## Últimos descubrimientos
+
+### Los 34 relojes de lujo: ubicaciones y recompensas
+
+Hay **34 relojes de lujo** repartidos por el mapa. 17 están pensados para Jason y 17 para Lucia, pero los puedes recoger con cualquiera de los dos.
+
+- **Mariana County (1-9):** Key Lento Party House, casa de VR Gamer (6 puntos), La Polilla Negra, almacén de pesca Palmer, villa de Ravella Dr, Clovis Way, dos casas en Coconut Cove Ct y el yate hundido (con código de caja fuerte).
+- **Kelly County:** Kingpin Bowling.
+- **El resto:** Vice-Dale, Leonard y Lummox County, con lugares como Marbelle Hotel (código de caja fuerte) o Casanova Island.
+
+Con **10 relojes** se desbloquea el truco «Mover la hora hacia delante» y con **20**, «Pausar la hora del día».
+
+⚠️ No recojas el reloj de la Terminal E (parada 24) durante la misión *Doggie Bag*: algunos jugadores reportan que desaparece para siempre.
+
+<figure class="yt-guia" data-id="QhFIiPCmhlU" data-autor="GTA BOOM"></figure>
+
+*Descubierto por GTA BOOM en [YouTube](https://www.youtube.com/watch?v=QhFIiPCmhlU) · 30 de diciembre · ⚠️ Sin comprobar*
 
 ### Las 45 revistas de estilo: ubicaciones y desbloqueos
 
