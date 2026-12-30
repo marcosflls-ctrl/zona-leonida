@@ -2,13 +2,15 @@
 title: "Secretos y easter eggs de GTA 6: lo que han descubierto los jugadores"
 description: "Bigfoot, el piso de Dexter, el huevo de la torre de radio, ovnis y guiños a GTA 5 y Red Dead: los secretos de GTA 6 que ya han encontrado los jugadores."
 date: 2026-11-19T14:30:00+01:00
-updated: 2026-12-29T21:01:25+00:00
+updated: 2026-12-30T20:01:39+00:00
 category: descubrimientos
 tags: [secretos, easter-eggs, descubrimientos]
 image: /img/oficial/monte-kalaga-1.webp
 imageAlt: "Parque nacional del monte Kalaga, imagen oficial de GTA 6"
 imageCredit: "Rockstar Games"
 sources:
+  - name: "HobbyConsolas: Atropellar a Gil Reynolds en la misión «Palabra de seguridad»"
+    url: "https://www.hobbyconsolas.com/videojuegos/gta-6-permite-liquidar-un-personaje-clave-historia-pero-muchos-jugadores-han-pasado-por-alto_7079292_0.html"
   - name: "Dexerto: Oficina oculta de estafadores con granja de bots en Ambrosia"
     url: "https://www.dexerto.com/gta/gta-6-players-discover-hidden-scam-call-center-bot-farm-but-cant-get-revenge-3440108/"
   - name: "YouTube: Las 125 estatuas de flamenco de cocaína y dónde están"
@@ -64,6 +66,12 @@ sources:
 GTA 6 lleva unas horas en la calle y los jugadores ya están encontrando secretos por todo Leonida: criaturas míticas, guiños a otros juegos de Rockstar y escenas que solo salen si haces algo raro. Estos son los que ya están comprobados.
 
 ## Últimos descubrimientos
+
+### Atropellar a Gil Reynolds en la misión «Palabra de seguridad»
+
+En la misión **Palabra de seguridad** (capítulo 3), Lucía y Jason asaltan la mansión de Gil Reynolds para robarle la caja fuerte. Durante el robo, Reynolds está rodando una escena en la piscina. Si vuelves a entrar en la misión sin bajar del vehículo, puedes atropellarlo, aunque no forme parte de los objetivos de la misión. Es un secreto poco conocido que el juego no señala.
+
+*Descubierto por xGarbett (X) en [HobbyConsolas](https://www.hobbyconsolas.com/videojuegos/gta-6-permite-liquidar-un-personaje-clave-historia-pero-muchos-jugadores-han-pasado-por-alto_7079292_0.html) · 30 de diciembre · ⚠️ Sin comprobar*
 
 ### Oficina oculta de estafadores con granja de bots en Ambrosia
 
