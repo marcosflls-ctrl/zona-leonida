@@ -9,6 +9,8 @@ image: /img/oficial/electric-fang-tattoo-4.webp
 imageAlt: "Estudio Electric Fang Tattoo (edición Ultimate), imagen oficial de GTA 6"
 imageCredit: "Rockstar Games"
 sources:
+  - name: "HobbyConsolas: Convict Kinga 50: pistola legendaria en el túnel de la prisión"
+    url: "https://www.hobbyconsolas.com/videojuegos/11-localizaciones-gta-6-que-no-estan-indicadas-mapa-estan-petadas-dinero-facil-coches-coleccionables-armas-unicas_7078765_0.html"
   - name: "HobbyConsolas: Búnker secreto en una caravana de Balsero con un subfusil legendario"
     url: "https://www.hobbyconsolas.com/videojuegos/lugares-ocultos-poco-conocidos-gta-6-que-mayoria-los-jugadores-nunca-llegan-ver_7076919_0.html"
   - name: "HobbyConsolas: Cinco armas únicas de Leonida y dónde conseguirlas"
@@ -20,6 +22,20 @@ sources:
 Meristation ha publicado su guía de armas de GTA 6. Resume cómo se organiza el arsenal, dónde conseguirlo y qué debes hacer para no perder ejemplares únicos. La lista de modelos aún está incompleta: la propia guía marca muchas entradas como «en construcción». Aun así, ya deja claras las reglas del sistema. Te las resumimos.
 
 ## Últimos descubrimientos
+
+### Convict Kinga 50: pistola legendaria en el túnel de la prisión
+
+En el túnel de escape bajo la prisión estatal de Leonida (Kelly County) está la pistola legendaria **Convict Kinga 50**, una Desert Eagle con mira que permite apuntar en primera persona.
+
+**Cómo llegar:**
+1. Busca un granero rojo cerca de la prisión. Sus puertas principales están cerradas con una cadena, así que rodéalo hasta encontrar una puerta lateral.
+2. Dentro, mira el plano de la prisión colgado en la pared y busca el agujero del suelo con una escalera.
+3. Baja y avanza por el túnel, parcialmente inundado, hasta el extremo opuesto.
+4. La pistola está junto a una bolsa de un recluso.
+
+Para salir, dispara contra los tablones que bloquean la escalera.
+
+*Descubierto por HobbyConsolas en [HobbyConsolas](https://www.hobbyconsolas.com/videojuegos/11-localizaciones-gta-6-que-no-estan-indicadas-mapa-estan-petadas-dinero-facil-coches-coleccionables-armas-unicas_7078765_0.html) · 1 de enero · ⚠️ Sin comprobar*
 
 ### Búnker secreto en una caravana de Balsero con un subfusil legendario
 
