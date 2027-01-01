@@ -2,7 +2,7 @@
 title: "Coches de GTA 6: los mejores, los exclusivos y dónde encontrarlos"
 description: "Los coches confirmados de GTA 6: Cheetah, Dominator Buggy, Elegy y más, en qué capítulo los desbloqueas y qué edición o suscripción necesitas."
 date: 2026-11-19T00:06:07+01:00
-updated: 2026-12-18T19:01:43+00:00
+updated: 2027-01-01T12:01:22+00:00
 category: guias
 draft: false
 tags: [coches, vehiculos, guia]
@@ -10,6 +10,8 @@ image: /img/oficial/grotti-cheetah-1.webp
 imageAlt: "Grotti Cheetah del 95 (edición Ultimate), imagen oficial de GTA 6"
 imageCredit: "Rockstar Games"
 sources:
+  - name: "HobbyConsolas: Clon rosa del Porsche 911 gratis: contraseña y garaje (capítulo 3)"
+    url: "https://www.hobbyconsolas.com/videojuegos/como-conseguir-contrasena-portatil-apartamento-capitulo-3-gta-6-que-nos-permite-conseguir-gratis-un-clon-rosa-porsche-911_7079326_0.html"
   - name: "GamesRadar: Cómo conseguir el Truffade Thrax de Andrew Node"
     url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-no-flusher-tags/"
   - name: "GamesRadar: Cómo conseguir el Truffade Thrax para Randy en Dalton Island"
@@ -35,6 +37,16 @@ Leonida está llena de coches, lanchas y motos, y no todos se pueden robar igual
 > **Antes de robar:** según Rockstar, algunos coches necesitan herramientas que se consiguen avanzando en la historia, y la app WAiNK te dice qué seguridad tiene cada uno y cuánto vale. Más en [así funciona WAiNK](/guias/gta-6-jugabilidad-todo-lo-confirmado/).
 
 ## Últimos descubrimientos
+
+### Clon rosa del Porsche 911 gratis: contraseña y garaje (capítulo 3)
+
+Durante el capítulo 3, en el portátil del dormitorio de Boobie (apartamentos Bayside), necesitas la contraseña **Muffins - Reina - 15**. Las pistas están en la casa: una foto enmarcada de un perro llamado Muffins junto a la cocina, un dibujo de un perro con corona (Reina) en el dormitorio y, al darle la vuelta al dibujo, el número 15 (promoción de 2015). Dentro del portátil, en la aplicación WhatUp, el contacto «Unknown» indica la ubicación de un garaje y su código: 92665.
+
+El garaje está en Del Rio Boulevard, al sur de La Perle (Vice City), detrás de Auntie's Place. Busca la puerta gris con un lazo rosa pintado al lado, introduce el código y podrás sacar gratis el Pfister Vanessa's Growler, un clon rosa del Porsche 911.
+
+**Ojo:** el coche desaparece si completas el capítulo 3 sin recogerlo. Hazlo antes de iniciar la misión «El golpe del cartel».
+
+*Descubierto por HobbyConsolas en [HobbyConsolas](https://www.hobbyconsolas.com/videojuegos/como-conseguir-contrasena-portatil-apartamento-capitulo-3-gta-6-que-nos-permite-conseguir-gratis-un-clon-rosa-porsche-911_7079326_0.html) · 1 de enero · ⚠️ Sin comprobar*
 
 ### Cómo conseguir el Truffade Thrax de Andrew Node
 
